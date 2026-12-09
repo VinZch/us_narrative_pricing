@@ -8,8 +8,10 @@ import exchange_calendars as xcals
 import numpy as np
 import pandas as pd
 
+from cpu_events import duplicate_rows
 
-def verify(directory):
+
+def verify(directory, strict_issuer_dates=False):
     manifest = json.loads((directory / "gpu_run.json").read_text(encoding="utf-8"))
     size = manifest["calls"]
     events = pd.read_parquet(directory / "aligned_events.parquet")
@@ -59,6 +61,12 @@ def verify(directory):
             offset = end
     if offset != size:
         raise ValueError("Chunk shards do not cover all events")
+    duplicates = duplicate_rows(events)
+    if len(duplicates):
+        message = f"{len(duplicates):,} duplicate issuer/date rows in GPU handoff"
+        if strict_issuer_dates:
+            raise ValueError(message)
+        print(f"{message}; CPU panel removes them using retained share-class rules.")
     print(f"Verified {size:,} unique calls, two {size:,} x 768 matrices, FinBERT and all chunk shards.")
 
 
@@ -66,4 +74,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("directory", nargs="?", type=Path,
                         default=Path(__file__).resolve().parents[1] / "data/interim")
-    verify(parser.parse_args().directory)
+    parser.add_argument("--strict-issuer-dates", action="store_true")
+    args = parser.parse_args()
+    verify(args.directory, args.strict_issuer_dates)

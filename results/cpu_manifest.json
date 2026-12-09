@@ -1,0 +1,2728 @@
+{
+  "status": "PASS",
+  "checks": {
+    "calls": 9210,
+    "bge_chunks": 288727,
+    "market_events": 8548,
+    "pricing_common_n": 6622,
+    "network_edges": 89024,
+    "representation_arms": 14,
+    "pricing_estimates": 54,
+    "robustness_estimates": 40,
+    "figures_pdf_png": 8
+  },
+  "python": "3.11.15",
+  "software": {
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "shap": "0.48.0",
+    "econml": "0.16.0",
+    "lightgbm": "4.7.0",
+    "matplotlib": "3.11.2",
+    "exchange-calendars": "4.13.4"
+  },
+  "stage_seconds": {},
+  "inputs": {
+    "data/cache/bge-tokenizer/tokenizer.json": {
+      "bytes": 711396,
+      "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+    },
+    "data/cache/market/facts/CIK0000001800.json": {
+      "bytes": 3473581,
+      "sha256": "07c6a6a73334630e83560b643ca9721fbf092ef2c843cb8fb0d449ffb8bfacf8"
+    },
+    "data/cache/market/facts/CIK0000002488.json": {
+      "bytes": 3733700,
+      "sha256": "dcde3491321ccee802ee64ede0c7253ea4f7e4708709122b685ba2a1d7488be8"
+    },
+    "data/cache/market/facts/CIK0000002969.json": {
+      "bytes": 5324668,
+      "sha256": "ad9c3f3a3496ab24ada1be40adbc5bdab770fce772efaf0dd98125924597e000"
+    },
+    "data/cache/market/facts/CIK0000004127.json": {
+      "bytes": 3320428,
+      "sha256": "19d4019e53d42dd8b457d2911434fccd6e38ebe0771da6fda281f4a0b3013f43"
+    },
+    "data/cache/market/facts/CIK0000004281.json": {
+      "bytes": 5023129,
+      "sha256": "efb7515e04b3b23ecffca457a089bee7d554020bd6bb4e6aad539b9637ba1ec5"
+    },
+    "data/cache/market/facts/CIK0000004904.json": {
+      "bytes": 5279111,
+      "sha256": "c9040e99381d768142f28e73688dbd888766a5619dd7f701d653a7905d17b84d"
+    },
+    "data/cache/market/facts/CIK0000004962.json": {
+      "bytes": 4834968,
+      "sha256": "e0f88341930d943f34039276fcd1ff8650219870001b035dc6e107e7f74d87a9"
+    },
+    "data/cache/market/facts/CIK0000004977.json": {
+      "bytes": 5378605,
+      "sha256": "a6bcc64e6d8c4b7254ced5e6ec327c8bb8a4c53042cab0c93d2a63cd68d779e0"
+    },
+    "data/cache/market/facts/CIK0000005272.json": {
+      "bytes": 7000408,
+      "sha256": "4fbf21830f4f9cee54491ce97d823e332c1de00043e3911b40fe611106c66c66"
+    },
+    "data/cache/market/facts/CIK0000005513.json": {
+      "bytes": 5201828,
+      "sha256": "872ce673661b1eb07fd3006222128d16ff2140c402bdabc143717f8fbfd231fb"
+    },
+    "data/cache/market/facts/CIK0000006201.json": {
+      "bytes": 3454589,
+      "sha256": "57ab99cb72b28b57c1ae035a687bc1bf9c3cedcf872d599409534047904fa0a7"
+    },
+    "data/cache/market/facts/CIK0000006281.json": {
+      "bytes": 4529542,
+      "sha256": "79536334886d063310079ce5b7f391648060e9116e6051de10a3eeeba3609c56"
+    },
+    "data/cache/market/facts/CIK0000006769.json": {
+      "bytes": 4286220,
+      "sha256": "9bf9d8d2efb5572ac51dcedb255019da3f6f7237aaad93dc1cea7178e4c0140a"
+    },
+    "data/cache/market/facts/CIK0000006951.json": {
+      "bytes": 4552943,
+      "sha256": "65ecfedd5bfd3768d30286b52badee080c655cc8d1077524bdb6ca8928380fa7"
+    },
+    "data/cache/market/facts/CIK0000007084.json": {
+      "bytes": 4696002,
+      "sha256": "147bc815eca3608ebd4be6fb40c6f4ec365d95b556d1c4a3a62543df769e1554"
+    },
+    "data/cache/market/facts/CIK0000008670.json": {
+      "bytes": 4946996,
+      "sha256": "07750ac1435f5c4569011de779d0c4e42bd293b9355eba6b28d62fac77c68a6d"
+    },
+    "data/cache/market/facts/CIK0000008818.json": {
+      "bytes": 3358901,
+      "sha256": "3e67c2dbdb5e797f3794910b62dd3438e836862513789e95b3e07b8041318b4e"
+    },
+    "data/cache/market/facts/CIK0000009389.json": {
+      "bytes": 3986827,
+      "sha256": "2f05c914613781de32f880389dc92eb1e3ee9421a716a29b49ce44ad781b04e4"
+    },
+    "data/cache/market/facts/CIK0000010456.json": {
+      "bytes": 4771919,
+      "sha256": "85e24f003ab1700a62f81d0481b482becf2c74f1d6c56b26ee9561c274fd531c"
+    },
+    "data/cache/market/facts/CIK0000010795.json": {
+      "bytes": 3565819,
+      "sha256": "83230dbe21b0d5b98f1ae6f444c8d8837e362c4b40ef1deedf47ebf1e8dd182d"
+    },
+    "data/cache/market/facts/CIK0000011544.json": {
+      "bytes": 4575154,
+      "sha256": "3854c8dd4d54fd7ef4b53522c8daa6445a4b53d403bd6b64ce032a9f609ba797"
+    },
+    "data/cache/market/facts/CIK0000012208.json": {
+      "bytes": 4087408,
+      "sha256": "f5f0a4f388fecd238a934aca18343ea93406a60c81f943e79b4863e8ea12a12f"
+    },
+    "data/cache/market/facts/CIK0000012927.json": {
+      "bytes": 5248494,
+      "sha256": "794d5fb4c83e163b258afbc6828a6d9ce6657f3dae28d5fce0c29623619a957d"
+    },
+    "data/cache/market/facts/CIK0000014272.json": {
+      "bytes": 5765929,
+      "sha256": "6f5d8ef98f7142e3ee53f4559aa773a4265f795075575fb6fddc8bfb02168b90"
+    },
+    "data/cache/market/facts/CIK0000014693.json": {
+      "bytes": 3166955,
+      "sha256": "b0915789165d8d3a71f6baf4635cc40598ef3e40c00c4afc6d6c9b80ce6f940c"
+    },
+    "data/cache/market/facts/CIK0000016732.json": {
+      "bytes": 4759728,
+      "sha256": "b483e3fd094fce5d9a09afcd2b172a08c6e8483cc76649e83f2fd27cd9731a75"
+    },
+    "data/cache/market/facts/CIK0000016918.json": {
+      "bytes": 3852689,
+      "sha256": "353e727136ceadadc684b9c5e2a2a452acd9ee01b6e0b6a48a6afe74f90d7a1c"
+    },
+    "data/cache/market/facts/CIK0000018230.json": {
+      "bytes": 5937122,
+      "sha256": "0fe50d57bf90ee91f2997ca309353b4b86c2adc192ba9c469623ea7c2f52cfb7"
+    },
+    "data/cache/market/facts/CIK0000018926.json": {
+      "bytes": 3832336,
+      "sha256": "3495b5d0dc1f1c4272bd17242f998e2ac5df6b46197628ddc3133e9d9e3e95c0"
+    },
+    "data/cache/market/facts/CIK0000019617.json": {
+      "bytes": 8180406,
+      "sha256": "4eaac53f6f5a9174b215455c0d3e451eabe5125823980e3782014f43ca0ba99d"
+    },
+    "data/cache/market/facts/CIK0000020286.json": {
+      "bytes": 4298152,
+      "sha256": "0427b07e354714688cf419f01cb9ef9648af5fd04eaf54f6fcf57bc07c905efe"
+    },
+    "data/cache/market/facts/CIK0000021076.json": {
+      "bytes": 3751554,
+      "sha256": "f9b61f8b3fed2f3b2a75c062d778ff639e9a9467fbd186d3c1bf3d23d90ce5ce"
+    },
+    "data/cache/market/facts/CIK0000021344.json": {
+      "bytes": 5206922,
+      "sha256": "87a4173fcd3d662d18d19e0e885095aa5e3812b74c54d1ee55808ff1540a8081"
+    },
+    "data/cache/market/facts/CIK0000021665.json": {
+      "bytes": 3623652,
+      "sha256": "334b53709b5e5d67c058029e4f6c27a8a6395c46b4e707b248e1f5b0b8fb49b2"
+    },
+    "data/cache/market/facts/CIK0000023217.json": {
+      "bytes": 4886843,
+      "sha256": "900d101a9bcf39f363d19108a72eb39fdd309bd01c3a97e09410868b50c71331"
+    },
+    "data/cache/market/facts/CIK0000024545.json": {
+      "bytes": 4522232,
+      "sha256": "7cc55043ab085a4e2e6c172260e287bfa74649354225475f1f2ed8fa5757be7a"
+    },
+    "data/cache/market/facts/CIK0000024741.json": {
+      "bytes": 4255040,
+      "sha256": "76e82ad0d8b2fcae3cd6b14cf5d75f950c0f5be54a6cb744127592faa8cc93fb"
+    },
+    "data/cache/market/facts/CIK0000026172.json": {
+      "bytes": 4946653,
+      "sha256": "1ed2cf4f4734876ae16db0f19431cf8e0d62534b76d10443ac6428753b111449"
+    },
+    "data/cache/market/facts/CIK0000027419.json": {
+      "bytes": 3806418,
+      "sha256": "d95c8313e8b4cd5355b753a1075c2831b3fe213abb307daff05fccabff7d879b"
+    },
+    "data/cache/market/facts/CIK0000027904.json": {
+      "bytes": 3414070,
+      "sha256": "08a05d5964c562d66d720308669e646ae9c84b3cacb5b467c59b9db1947e04ba"
+    },
+    "data/cache/market/facts/CIK0000029534.json": {
+      "bytes": 2541962,
+      "sha256": "794f536d6c3b8838ad834903fe210c84fa3582f48d73dad012cf9147d64166b8"
+    },
+    "data/cache/market/facts/CIK0000029905.json": {
+      "bytes": 4994645,
+      "sha256": "8390be6428f137ceedf65142a76a027053c178f806f7dec9ab88375404378cb2"
+    },
+    "data/cache/market/facts/CIK0000029989.json": {
+      "bytes": 3803087,
+      "sha256": "51cefbf639f8e8453b2cb0a1304bd4f17a61e3d078407f7630386fa6ed08c3ce"
+    },
+    "data/cache/market/facts/CIK0000030625.json": {
+      "bytes": 4125714,
+      "sha256": "15d9bf9d4170b9ba6bdd023a56bd0c545c50d2b9df1bda840beb8a4a61a9f4a2"
+    },
+    "data/cache/market/facts/CIK0000031462.json": {
+      "bytes": 4489410,
+      "sha256": "2e70dce750294cadaabba4ff96b04c9774d29050442107417aac334c83de4986"
+    },
+    "data/cache/market/facts/CIK0000031791.json": {
+      "bytes": 4290863,
+      "sha256": "322a824a1e793fa7adb869a4c71ae9df6512729dcbcd06050d3ee351fcded01f"
+    },
+    "data/cache/market/facts/CIK0000032604.json": {
+      "bytes": 3779418,
+      "sha256": "516aba0bb970685d2b11a13bf25f08e6f6929fb4c7df421b74f6a2239dda51f5"
+    },
+    "data/cache/market/facts/CIK0000033185.json": {
+      "bytes": 3680945,
+      "sha256": "fa133e3ed2ee80a4aee1b4d0377dc8dfe7d245533c3b9a9fab2a71df6f5a43d7"
+    },
+    "data/cache/market/facts/CIK0000033213.json": {
+      "bytes": 4058287,
+      "sha256": "b06f02151b263f2dca8ae6592eeafb378661ae79358f5d12328608edc7e91985"
+    },
+    "data/cache/market/facts/CIK0000034088.json": {
+      "bytes": 3122723,
+      "sha256": "9b95535419e5662e3deed01de803e83deead477a4c81316e1c45186368fdd8b8"
+    },
+    "data/cache/market/facts/CIK0000034903.json": {
+      "bytes": 3169186,
+      "sha256": "bf677f94049e0a06afbe2ecf5240415023bcc5c4d41abc69861db83fa679874f"
+    },
+    "data/cache/market/facts/CIK0000035527.json": {
+      "bytes": 7411706,
+      "sha256": "787381ab6f1dbedc72ce929344c5294105f8dc763d2d2a1de9ca33fb666566c3"
+    },
+    "data/cache/market/facts/CIK0000036104.json": {
+      "bytes": 6813048,
+      "sha256": "59599d686ca53baedfc17fafd741f64104bba16649c1664651d18d53655502d0"
+    },
+    "data/cache/market/facts/CIK0000036270.json": {
+      "bytes": 6174944,
+      "sha256": "6a66e2337559b7bee16e321507854117d17150649ab2604753853aa3283ab483"
+    },
+    "data/cache/market/facts/CIK0000037785.json": {
+      "bytes": 5645067,
+      "sha256": "57bec3e74ffd9d53d58d5bd397b77d31baa0fea9069dbaeeb2a29e08eaef8083"
+    },
+    "data/cache/market/facts/CIK0000037996.json": {
+      "bytes": 3776300,
+      "sha256": "a572be781d554ea39f47c7b478d31b137f91b87d769f044ce2cb922ac7d36189"
+    },
+    "data/cache/market/facts/CIK0000038777.json": {
+      "bytes": 4458398,
+      "sha256": "7d8e5f7d4ee6428b936b2931852ac23bcd1927e83a43424833b90adab831db5b"
+    },
+    "data/cache/market/facts/CIK0000040533.json": {
+      "bytes": 3681573,
+      "sha256": "83cb3ecff7ec6855f24d2198a1ae9e4e4963bf61c4d6af223a88db413eb15afa"
+    },
+    "data/cache/market/facts/CIK0000040545.json": {
+      "bytes": 6167993,
+      "sha256": "95ed2ee4383e17c8c50ea84b475a90b8172dc9d1728a330787ec0b7fada60216"
+    },
+    "data/cache/market/facts/CIK0000040704.json": {
+      "bytes": 4499420,
+      "sha256": "3dd0552f7e909fcef40d3d99b413e9fa360fd1110ebbce0ce507ed71e611aeda"
+    },
+    "data/cache/market/facts/CIK0000040987.json": {
+      "bytes": 3455713,
+      "sha256": "956bf62f8f6a8b2b2d1a3728de57c5937a7ca28a5d2c7af95ec098e67fa11a0b"
+    },
+    "data/cache/market/facts/CIK0000045012.json": {
+      "bytes": 3256763,
+      "sha256": "ab1e3695455db5eff9863c3bc49deb01932753b1ddec1d00cbacd4d129f0f13e"
+    },
+    "data/cache/market/facts/CIK0000046080.json": {
+      "bytes": 4048374,
+      "sha256": "30d3e0f50432c374da4aa0c841c67dd8689f4eb9c8d9d165fc618b36cc1ceeb0"
+    },
+    "data/cache/market/facts/CIK0000047111.json": {
+      "bytes": 4594265,
+      "sha256": "eda9c4b82fe8dfa45bce49e7c37d28940fd5f7496cfb8b37e3e6bb93ca61f9e3"
+    },
+    "data/cache/market/facts/CIK0000047217.json": {
+      "bytes": 5048531,
+      "sha256": "95ce51b43b7d49a115d42227847f59ef11a19112cc7d7c52260f582a9768f4b3"
+    },
+    "data/cache/market/facts/CIK0000048465.json": {
+      "bytes": 3525644,
+      "sha256": "7486eaabd09fced83c2d469a62afb2ab14ebb629fcae17654934853de4c91b13"
+    },
+    "data/cache/market/facts/CIK0000048898.json": {
+      "bytes": 3860102,
+      "sha256": "f000f6d6d946646ac30f474ba7936c0fe09f588082cdace8379a79ad15903e2f"
+    },
+    "data/cache/market/facts/CIK0000049071.json": {
+      "bytes": 4478015,
+      "sha256": "dbcb26838f1989b01eb88689b3a05b886d700bb8cf8ab0c70cd060228699b0e9"
+    },
+    "data/cache/market/facts/CIK0000049196.json": {
+      "bytes": 6466818,
+      "sha256": "67d0c435fd385a098e353981e7d68f77e1ce47e291381f2bc90d7627ca9fecb3"
+    },
+    "data/cache/market/facts/CIK0000049826.json": {
+      "bytes": 3568817,
+      "sha256": "849bbcb9ef5868b505ee92e7e87e427eced4fced4dbb4db6d931fc507a581833"
+    },
+    "data/cache/market/facts/CIK0000050863.json": {
+      "bytes": 4363467,
+      "sha256": "9c568557a91cfbc234c999183d6434f8bbf7b8ebf2f29577f28d761a9becb59d"
+    },
+    "data/cache/market/facts/CIK0000051143.json": {
+      "bytes": 5720236,
+      "sha256": "1bfd701ddbd3a171d7e1279a78f8ba305d85784ff0335a3c736ffec460750ab2"
+    },
+    "data/cache/market/facts/CIK0000051253.json": {
+      "bytes": 3971630,
+      "sha256": "b851711cffac9c08bab1fb59d51f7185f6cd4a1f466a4b9cc78defad6bf00efa"
+    },
+    "data/cache/market/facts/CIK0000051434.json": {
+      "bytes": 4901407,
+      "sha256": "f275d7b0302d7945198de128259ac2c0b45ff963df0e1812bf79ff9295c7e083"
+    },
+    "data/cache/market/facts/CIK0000052988.json": {
+      "bytes": 4445875,
+      "sha256": "fb0d023d50551493a66f9b441b3b03e06102bc5221b91a4087bbdf199847c22e"
+    },
+    "data/cache/market/facts/CIK0000055785.json": {
+      "bytes": 3622552,
+      "sha256": "1017f427c12ec6bab41cfa7a0ca09c7b47af1410aae13397a649b394109f2686"
+    },
+    "data/cache/market/facts/CIK0000056873.json": {
+      "bytes": 3898297,
+      "sha256": "f960cd5977a109fbba07f6fbb5da02280c3c4b71e4f89e01f7e46bd4610fe1a0"
+    },
+    "data/cache/market/facts/CIK0000059478.json": {
+      "bytes": 3550873,
+      "sha256": "72ec001637e16887021c76251eaf05056bdaaf9a4e68ef62316b9be99861dbdc"
+    },
+    "data/cache/market/facts/CIK0000059558.json": {
+      "bytes": 4872369,
+      "sha256": "ae2e12bff5c4c92835b182572ac9cfe63f0f0f543a392827cfe021c7be81affb"
+    },
+    "data/cache/market/facts/CIK0000060667.json": {
+      "bytes": 3768814,
+      "sha256": "728985d8461419111c2bb51a7092f1c3e858910a505eee0f37ed4e2b857e5da2"
+    },
+    "data/cache/market/facts/CIK0000062996.json": {
+      "bytes": 4415173,
+      "sha256": "96b6d405e5298e6a07a80226ef655717a09ce3a41cac07bf97a1fc994f36937a"
+    },
+    "data/cache/market/facts/CIK0000063754.json": {
+      "bytes": 3345315,
+      "sha256": "4512b6af93c37526ee245f356c5867ef2822a185a8bacf8e487f6a954dd6b308"
+    },
+    "data/cache/market/facts/CIK0000063908.json": {
+      "bytes": 3634145,
+      "sha256": "426688e51562a0bf08a4ede782fbaa7ff97eed5c18477bcffab165b3d5743359"
+    },
+    "data/cache/market/facts/CIK0000064040.json": {
+      "bytes": 4421158,
+      "sha256": "79c39e9f5b0efda9d851cb0a6ecf629f958360bd47c71a80a5430574773587bb"
+    },
+    "data/cache/market/facts/CIK0000064803.json": {
+      "bytes": 4523266,
+      "sha256": "e2151290dfbb08cd7846cdaae3910d145e6181d2dba3320e0fa67461ae013589"
+    },
+    "data/cache/market/facts/CIK0000065984.json": {
+      "bytes": 4823074,
+      "sha256": "3cdbcdab9c4a521e3553beabfe831051557f6e8d8ca564305e945f1a6da04a7c"
+    },
+    "data/cache/market/facts/CIK0000066740.json": {
+      "bytes": 5302901,
+      "sha256": "f386e2155c94359b4e3f3a688c4b1d008d8082be0f87279cea40c15d6a04d209"
+    },
+    "data/cache/market/facts/CIK0000068505.json": {
+      "bytes": 5365506,
+      "sha256": "638927485cb4ee563e18fc325d6d0408ff5975a669967edd885b052d3ff697dc"
+    },
+    "data/cache/market/facts/CIK0000070858.json": {
+      "bytes": 7028130,
+      "sha256": "befdd0ffa33b4f92a1b5e68a212907f8abdc00a5e8f59a1e88bd70b9f7ba7d73"
+    },
+    "data/cache/market/facts/CIK0000072331.json": {
+      "bytes": 3296476,
+      "sha256": "9782d1eab6bdd78c49f6ab6de3749a577fe54cd33d3afd29bd105474f124eb2e"
+    },
+    "data/cache/market/facts/CIK0000072741.json": {
+      "bytes": 3792139,
+      "sha256": "e188d2e3ec734e7bf2f7e3a2e3d8480ccb2e9ea02ac405e33bc2bc16b6680ad5"
+    },
+    "data/cache/market/facts/CIK0000072903.json": {
+      "bytes": 4385058,
+      "sha256": "485b042553a1813247b9ec918659b1138e814c97a6394fb89a581e22c6fe2799"
+    },
+    "data/cache/market/facts/CIK0000072971.json": {
+      "bytes": 7921321,
+      "sha256": "9473c999f12f167890e25f80df928df4c48f8dc9d9e07b4dd6b292292b78a838"
+    },
+    "data/cache/market/facts/CIK0000073124.json": {
+      "bytes": 5957611,
+      "sha256": "38eb730cef595d46316715eec564bfac1616c1f3b759c67a9053c1596b6b191d"
+    },
+    "data/cache/market/facts/CIK0000073309.json": {
+      "bytes": 3988185,
+      "sha256": "7a8ed4a66082eb2d497764f546f99a4ce5238e6d6155508da84d359dd0f6113e"
+    },
+    "data/cache/market/facts/CIK0000074208.json": {
+      "bytes": 4168985,
+      "sha256": "c86a01aaa729d429a7cd3eef739d1221db47430fd8a9f4f5a79dd4459ca14ffc"
+    },
+    "data/cache/market/facts/CIK0000075362.json": {
+      "bytes": 3178123,
+      "sha256": "175b5d91142bbefcd93dde4e72eba7c09cad99aaadb2fdce31da70a4a91b87f0"
+    },
+    "data/cache/market/facts/CIK0000075677.json": {
+      "bytes": 3635470,
+      "sha256": "57264bed3cdbf4c1c90e4892d2ead5c8acf1d9e0e6be39c4bb443562f399e20a"
+    },
+    "data/cache/market/facts/CIK0000076334.json": {
+      "bytes": 4000233,
+      "sha256": "a5cfe8c9b3de17b8376cab3fa20a3b8645511ae2b313aeefa17592a74d336390"
+    },
+    "data/cache/market/facts/CIK0000077360.json": {
+      "bytes": 4915302,
+      "sha256": "718bdaaaa4dbb773f15f8beb0bbfb4ec85f7c58095a6688bb6ee80faa362dd5f"
+    },
+    "data/cache/market/facts/CIK0000077476.json": {
+      "bytes": 5006738,
+      "sha256": "a764921d09591614e55f734fd3e5f3532319c68fab9d691c61c17fc03b8a396b"
+    },
+    "data/cache/market/facts/CIK0000078003.json": {
+      "bytes": 5107152,
+      "sha256": "8f379293683cf844f7305fbf11e15716090a9cfe2a2af9cc0ef35bb4d77c6bce"
+    },
+    "data/cache/market/facts/CIK0000078239.json": {
+      "bytes": 3949542,
+      "sha256": "69a1f139b2274de2692ed84a144695b9110124ce77ed8fd6161831777278847f"
+    },
+    "data/cache/market/facts/CIK0000079282.json": {
+      "bytes": 3928268,
+      "sha256": "18f7d48a25b7f5444a96d7e33052fc8ec7cf2205f47814270e42ba9b1d85819d"
+    },
+    "data/cache/market/facts/CIK0000079879.json": {
+      "bytes": 5542510,
+      "sha256": "b4630cc7bd7a453a39b4e2365dd217310c7f51458fc0f0d8f7afa77b861f4ac1"
+    },
+    "data/cache/market/facts/CIK0000080424.json": {
+      "bytes": 3952646,
+      "sha256": "c6ae61e012a2b4aadeaa49400847842dd637a4a4a03cbdf4dfff27dffd78f8d1"
+    },
+    "data/cache/market/facts/CIK0000080661.json": {
+      "bytes": 5233314,
+      "sha256": "26495558eb833e768e3b0b2d280b15bd7452acfb8fa027ea5c20e93cf7257a18"
+    },
+    "data/cache/market/facts/CIK0000084839.json": {
+      "bytes": 3041851,
+      "sha256": "51d2c2a13616dc72cb7a0bb899210968f61b9febc70ff619b2cf97048abbcdd7"
+    },
+    "data/cache/market/facts/CIK0000086312.json": {
+      "bytes": 4393196,
+      "sha256": "590033535bac24bbe16b0f90a3e3fb051e6c8d800643ee9cb654acb6a4a69b61"
+    },
+    "data/cache/market/facts/CIK0000087347.json": {
+      "bytes": 3942645,
+      "sha256": "d5b4b3ed52883c18109b18edb7c44e71cd2e963b7fd6b8e1a6ccdd09e8a306f6"
+    },
+    "data/cache/market/facts/CIK0000089800.json": {
+      "bytes": 4540980,
+      "sha256": "736f5bac1390cbeee698eeb7d7dd6bd7037470e5e8ce88a9c70cb0370bf04e5a"
+    },
+    "data/cache/market/facts/CIK0000091142.json": {
+      "bytes": 3122422,
+      "sha256": "a58dd019da32e0aaa23572a3ccdcd48bf625533ef33d74c1de7d440142d43f86"
+    },
+    "data/cache/market/facts/CIK0000091419.json": {
+      "bytes": 3582489,
+      "sha256": "833ec1e626be84e26cff6522e01256dfd56cfced94cb8248ab5856cfa25eeee7"
+    },
+    "data/cache/market/facts/CIK0000091440.json": {
+      "bytes": 4377135,
+      "sha256": "a58d7ce09df62f8347063499fb4484e1f43d66f393882a7bfd0ca2664b3395f7"
+    },
+    "data/cache/market/facts/CIK0000091576.json": {
+      "bytes": 6391261,
+      "sha256": "930210fdbdb19bdc1b5ae901d446d9b3018b114b871c11d77cd086c44b57bb50"
+    },
+    "data/cache/market/facts/CIK0000092122.json": {
+      "bytes": 4192371,
+      "sha256": "018f20266a7e64fcfc41bf1775aa5d8c12acd1043f3ccab2ac9e0395f156d2db"
+    },
+    "data/cache/market/facts/CIK0000092230.json": {
+      "bytes": 6102559,
+      "sha256": "1a02be35eefd2e3c0ce33d01f37d85c097211ad31f11189c2480b2414f8cb42b"
+    },
+    "data/cache/market/facts/CIK0000092380.json": {
+      "bytes": 4141215,
+      "sha256": "1d6503344364d624931047a53450e85a668b6f7f7b94295c24ee624320756033"
+    },
+    "data/cache/market/facts/CIK0000093410.json": {
+      "bytes": 4868252,
+      "sha256": "43eaec6a9fa044700a81b6c2283acf92d0e29e710c1c33150429ef5e68e70336"
+    },
+    "data/cache/market/facts/CIK0000093556.json": {
+      "bytes": 5185960,
+      "sha256": "396b3d84f5494a6498c8e3c15fcf819cd8a2c9d9fdb86204f96fe285109f68e5"
+    },
+    "data/cache/market/facts/CIK0000093751.json": {
+      "bytes": 6215868,
+      "sha256": "995c328f3ff0ba8dd1044ea0f78ef35104573a085ed45e274be447f62382c4ff"
+    },
+    "data/cache/market/facts/CIK0000096021.json": {
+      "bytes": 4003996,
+      "sha256": "5c1381fa84d410bd2f4ed1af6ab8184886f3dd037b8ca9146b8c25d02eabca2a"
+    },
+    "data/cache/market/facts/CIK0000096943.json": {
+      "bytes": 4184055,
+      "sha256": "16f97e67685e7710309fe9b0355ee3e7d3b7ddaff7d6d20cdce61737b161a43a"
+    },
+    "data/cache/market/facts/CIK0000097210.json": {
+      "bytes": 5195213,
+      "sha256": "2fd91361ee3902917c0a1e3d72dfae1c4113bc809c0f4f375a302b7a965119fb"
+    },
+    "data/cache/market/facts/CIK0000097476.json": {
+      "bytes": 3695696,
+      "sha256": "5ac0e3044f2368fe3dcce665440317bda9ce766feb27fd382e563593192ee80d"
+    },
+    "data/cache/market/facts/CIK0000097745.json": {
+      "bytes": 5234720,
+      "sha256": "c1702c20855e7f135eaea324dd0f46468bcd51f5a4f6846cc3f62e36cc71cf69"
+    },
+    "data/cache/market/facts/CIK0000100493.json": {
+      "bytes": 3637842,
+      "sha256": "20209f13695672f43b5132427b3a07e866b508b507d4eacec7d6748a643cb880"
+    },
+    "data/cache/market/facts/CIK0000100517.json": {
+      "bytes": 3611217,
+      "sha256": "101840ea02f81817974e0ef31a52eb7ad0f28185ec8057063f9f103b5a9471e0"
+    },
+    "data/cache/market/facts/CIK0000100885.json": {
+      "bytes": 3648879,
+      "sha256": "0ad87b2eccbaeb0c2685e9aa7de2d79142b3885986a3a94ee64de2e3eb1b5d6f"
+    },
+    "data/cache/market/facts/CIK0000101829.json": {
+      "bytes": 5188829,
+      "sha256": "24494083f9c3c39826a9fe6ce29da4dcd4777701e72c59b507e8e2dd15d15ed5"
+    },
+    "data/cache/market/facts/CIK0000103379.json": {
+      "bytes": 5333303,
+      "sha256": "0a4eb871a9ee8a2d4fc049d8f80abee574d47b9c96d053099a130988d309f219"
+    },
+    "data/cache/market/facts/CIK0000104169.json": {
+      "bytes": 3818425,
+      "sha256": "05aff527f9a1343daa31292b3747885b9dc4dade59223c65e2e142698f9fe93b"
+    },
+    "data/cache/market/facts/CIK0000105770.json": {
+      "bytes": 4232099,
+      "sha256": "0f0ccb5caf9038a68f85c6231ffd7b1583edef2f974f2e51c0d82d12491e2766"
+    },
+    "data/cache/market/facts/CIK0000106040.json": {
+      "bytes": 4294134,
+      "sha256": "40160bdeb0eac939896bcb6a9f79b436fc467c41b473c17ef673e26fdccb80e7"
+    },
+    "data/cache/market/facts/CIK0000106535.json": {
+      "bytes": 3517069,
+      "sha256": "fda6d386e901362836d7bfe3a7b199a331d19d81a94e3d11eabaeec39e29a877"
+    },
+    "data/cache/market/facts/CIK0000106640.json": {
+      "bytes": 4171369,
+      "sha256": "769c2ff1cc3e244253386fff21bb762714d62199bf733e775037531990c4431e"
+    },
+    "data/cache/market/facts/CIK0000107263.json": {
+      "bytes": 4894137,
+      "sha256": "a38b0b57b26ca66457650d6dd0aa6206cf92e4ccf57396303e4769f04f710a67"
+    },
+    "data/cache/market/facts/CIK0000109198.json": {
+      "bytes": 3700858,
+      "sha256": "1eabbb0bafa52957d9fca626970501dbbe5a2b663fec8b10de72cfa76e872e1d"
+    },
+    "data/cache/market/facts/CIK0000109380.json": {
+      "bytes": 6567425,
+      "sha256": "7c0595db22c1ecd6fbc8b66179aa6a8f1736b011f9dca287fcd580c7aca13ceb"
+    },
+    "data/cache/market/facts/CIK0000200406.json": {
+      "bytes": 4218885,
+      "sha256": "9ce98e50414e9a6704eaf485e1868c2298c6ae36acc85a82c0a3737485303be7"
+    },
+    "data/cache/market/facts/CIK0000202058.json": {
+      "bytes": 4328750,
+      "sha256": "1ad218fa34b3618900cbe3758bb0efce217de5260bbcf0a7f43f26dbf2f278c0"
+    },
+    "data/cache/market/facts/CIK0000217346.json": {
+      "bytes": 3636552,
+      "sha256": "00e3e23a2dcdf24f16701cef75d6bff63b120fc48bc0db447cf9c8d6d3b0a727"
+    },
+    "data/cache/market/facts/CIK0000277135.json": {
+      "bytes": 3676287,
+      "sha256": "782706ee47b27a93f356d229fb32c963543e3a12ae9dab9203e68c2ed8da510c"
+    },
+    "data/cache/market/facts/CIK0000277948.json": {
+      "bytes": 3003526,
+      "sha256": "59e87be010209bd73b7ca64b02c3be02b607eafd0b899c4fc33f733c308fabfa"
+    },
+    "data/cache/market/facts/CIK0000310158.json": {
+      "bytes": 4539363,
+      "sha256": "b8c8442de6a33be22bd258e1649763fc3cd7f0dd9ed678e77f0f0ce982706358"
+    },
+    "data/cache/market/facts/CIK0000310764.json": {
+      "bytes": 3790237,
+      "sha256": "2ff28133788bce8e3978865aae39c56b504011bb3b9cff99bd1fa98d9330f34e"
+    },
+    "data/cache/market/facts/CIK0000313616.json": {
+      "bytes": 4625752,
+      "sha256": "490c60712f8b9aafe5ad232e8d053a26205b5517f8f4679432503f7768574efb"
+    },
+    "data/cache/market/facts/CIK0000313927.json": {
+      "bytes": 3901146,
+      "sha256": "812667819bcd18f13c2f87b65548b882ad260044a1a84517771ec1b0083b9324"
+    },
+    "data/cache/market/facts/CIK0000315189.json": {
+      "bytes": 5244762,
+      "sha256": "b845478ca3e2c2a83471cfb92524b33d83ec47fd3c1c68614f3f2487f1606b6c"
+    },
+    "data/cache/market/facts/CIK0000315213.json": {
+      "bytes": 2662730,
+      "sha256": "ec5d5e41f05b26c4971fc30671a1c1cb140a7e86af6b89a1bc1d63ca46aaba42"
+    },
+    "data/cache/market/facts/CIK0000315293.json": {
+      "bytes": 4802248,
+      "sha256": "0b8b6dd4df9025ba7445bbc51054e1ab9a5cdb769d5a64b80247c85a8ff9ca23"
+    },
+    "data/cache/market/facts/CIK0000316709.json": {
+      "bytes": 5276157,
+      "sha256": "55ba2c693da17a4f00ec4050154f31146ea0a3983902b444aae844cd41df7923"
+    },
+    "data/cache/market/facts/CIK0000318154.json": {
+      "bytes": 3735515,
+      "sha256": "fc0346d9b99fb7e42d6d7a4c1f2c674c89a41002ee7c7bc3656e980b3d8d0c75"
+    },
+    "data/cache/market/facts/CIK0000319201.json": {
+      "bytes": 4956605,
+      "sha256": "8ea6c6f7736584ef70736dfcaea371bcad8d442708a590ad93332f13cff9125f"
+    },
+    "data/cache/market/facts/CIK0000320187.json": {
+      "bytes": 3051424,
+      "sha256": "d7aeceae21e6649e163d195729849349b27d909ab1a6eb4630a7c0c227acd890"
+    },
+    "data/cache/market/facts/CIK0000320193.json": {
+      "bytes": 3859564,
+      "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad"
+    },
+    "data/cache/market/facts/CIK0000320335.json": {
+      "bytes": 4887325,
+      "sha256": "d98bd20d8c21bfdb9a067a7bc2a492da18ad1030ceffe055aa849519f8aa42cd"
+    },
+    "data/cache/market/facts/CIK0000352541.json": {
+      "bytes": 3390873,
+      "sha256": "2eee728dad8e851ef616fdf1c725bc0a0002cbc44ce1c7e50c184f5fa1ca69de"
+    },
+    "data/cache/market/facts/CIK0000352915.json": {
+      "bytes": 3562693,
+      "sha256": "db2fd9343474d4964e34d336884f61f3fc500cafd4b42fd526044cad70cf1dd8"
+    },
+    "data/cache/market/facts/CIK0000354190.json": {
+      "bytes": 4030465,
+      "sha256": "5b773cd7943953ca83570b2938f37d1bbdf0f73c0a07a11fa0aa3004d75b2f2a"
+    },
+    "data/cache/market/facts/CIK0000354950.json": {
+      "bytes": 3258409,
+      "sha256": "0aa535de219a99716dc9bdcf2d26a28598ef883137f770741042ded520bd546c"
+    },
+    "data/cache/market/facts/CIK0000701985.json": {
+      "bytes": 3952378,
+      "sha256": "784721e1a5fa74f540b54e2afbf426e0ad425c74a0b8f9440e3695f4b705f016"
+    },
+    "data/cache/market/facts/CIK0000702165.json": {
+      "bytes": 3119195,
+      "sha256": "1e39cce9e1272a8703da3a11c2df8133f844bedd381ae72257d2f6aef6934c8c"
+    },
+    "data/cache/market/facts/CIK0000707549.json": {
+      "bytes": 4110780,
+      "sha256": "46289dd93caeb9cf61ad8a0884f51999549c8179f17ad7b0ef9bdadfe9aff626"
+    },
+    "data/cache/market/facts/CIK0000711404.json": {
+      "bytes": 3817101,
+      "sha256": "6afb43201133dcb934decf48b1a099835969d31c57f5c77aee2cfddab0f0caa4"
+    },
+    "data/cache/market/facts/CIK0000713676.json": {
+      "bytes": 6136405,
+      "sha256": "738b9dfc707d87b6e7effa7165c8137a6a575a76fa003ec9f4d87eab2a140343"
+    },
+    "data/cache/market/facts/CIK0000715957.json": {
+      "bytes": 5612067,
+      "sha256": "09d685b457ae23698c3e2bf5beb0cd3540b905a2008f6b6008282d23f6cc59ec"
+    },
+    "data/cache/market/facts/CIK0000719955.json": {
+      "bytes": 3030775,
+      "sha256": "3c16ae3ffc77012846542fd70deca4cd4f913a9d1cf8f54984277e5ce3b504ed"
+    },
+    "data/cache/market/facts/CIK0000720005.json": {
+      "bytes": 5557437,
+      "sha256": "16bab63a2d38b95bb60c9f91154801cc8abab691b93bcd9ab89e66cb17a6ce83"
+    },
+    "data/cache/market/facts/CIK0000721371.json": {
+      "bytes": 3723349,
+      "sha256": "d168e51953229a391e05371284220984cc69a5adb96b8a5ae986fae667ec3c6a"
+    },
+    "data/cache/market/facts/CIK0000723125.json": {
+      "bytes": 4157290,
+      "sha256": "56d14301d93e62b0bef324765be8c70ac7519413b0ba005836886532ceb2aa5f"
+    },
+    "data/cache/market/facts/CIK0000723254.json": {
+      "bytes": 3494822,
+      "sha256": "676c90f6d174ea10925855beffde187c19954cb8efec5116fafc7c309368b989"
+    },
+    "data/cache/market/facts/CIK0000723531.json": {
+      "bytes": 3497237,
+      "sha256": "c14cf3666260c537a546e8e471039bf0b28c1cf9200eb2a1365668647b8c8328"
+    },
+    "data/cache/market/facts/CIK0000726728.json": {
+      "bytes": 3301062,
+      "sha256": "7fc49d6a70776de918b12b7ddcf465c865bc4e82e1930e517d9b850e35b745f2"
+    },
+    "data/cache/market/facts/CIK0000728535.json": {
+      "bytes": 2406166,
+      "sha256": "485ba42ec13e72c37aec5b7d83b50bfef69044f84aacf9c38f6da366fe800762"
+    },
+    "data/cache/market/facts/CIK0000731766.json": {
+      "bytes": 4443979,
+      "sha256": "d75b31039d2282ac4c9725f96571a0acab3742ca8a34c034f625adaabdebe63b"
+    },
+    "data/cache/market/facts/CIK0000731802.json": {
+      "bytes": 3604431,
+      "sha256": "be4494e512a3dc56a05da33c7b2dabcede612dacf2a9621442bb26e6cc4c24c3"
+    },
+    "data/cache/market/facts/CIK0000732712.json": {
+      "bytes": 4406080,
+      "sha256": "2c96d7090f7f3461177ad2d2dc84806d057380b1efe87a3129e1de9a845b6422"
+    },
+    "data/cache/market/facts/CIK0000732717.json": {
+      "bytes": 4800308,
+      "sha256": "438d1c67733ab15339da5b9b964e209f8a496c484c62246af68d726c0b78285f"
+    },
+    "data/cache/market/facts/CIK0000740260.json": {
+      "bytes": 4594750,
+      "sha256": "b6e01d4991a2e95d0dae531eb75190b764c6e302ff55e84364385aec602dbed4"
+    },
+    "data/cache/market/facts/CIK0000745732.json": {
+      "bytes": 3055271,
+      "sha256": "6310bb034c7b7b228799f757b5117d1e6a173af3ff6304b656e851f492ccfaf9"
+    },
+    "data/cache/market/facts/CIK0000749251.json": {
+      "bytes": 3680410,
+      "sha256": "29dee6ddf7f9d827dc0f8cbc9867cabb6e1c346dd261fa5c85c448cbe811c0cf"
+    },
+    "data/cache/market/facts/CIK0000753308.json": {
+      "bytes": 3918900,
+      "sha256": "99e84510f602363147dc6c83321aa76859e185d0807019d1efc9e0da60491954"
+    },
+    "data/cache/market/facts/CIK0000759944.json": {
+      "bytes": 4991470,
+      "sha256": "49196d068d53439f397075aee3b9554a989492e39baf5514ffecc464227c0cea"
+    },
+    "data/cache/market/facts/CIK0000764180.json": {
+      "bytes": 3819070,
+      "sha256": "2c194634e0179023c99350e13ead15781d92091708f1886a3755f1eea70a01ad"
+    },
+    "data/cache/market/facts/CIK0000764478.json": {
+      "bytes": 4098318,
+      "sha256": "52f9ef79c424bf8ef88e3549f393cfa678df923ba102c10ec42b52e04fe219ff"
+    },
+    "data/cache/market/facts/CIK0000764622.json": {
+      "bytes": 4188439,
+      "sha256": "2bbd6ff6824e75117f2214df4da5d0cbf8c9d69206b3f97174581d4c6e62c074"
+    },
+    "data/cache/market/facts/CIK0000765880.json": {
+      "bytes": 4855024,
+      "sha256": "b91c782a32257cd98fbb74a054ffbabe1ab7a4a4bd741010df8bb936cf43c0b0"
+    },
+    "data/cache/market/facts/CIK0000766421.json": {
+      "bytes": 3717368,
+      "sha256": "46c2057ddb6290b13125e085d8969ee3106e8ae8320a563ae2fed718f2e27f76"
+    },
+    "data/cache/market/facts/CIK0000766704.json": {
+      "bytes": 5514673,
+      "sha256": "064ea0abf437fac5a6ceb48246fdd397e9def28ea09d70289f929ba8ecd22c5a"
+    },
+    "data/cache/market/facts/CIK0000769397.json": {
+      "bytes": 4253656,
+      "sha256": "5e5b795e1525b248f786ae433024d7f0cae9dc0437222ff2210be6a9a7a645c9"
+    },
+    "data/cache/market/facts/CIK0000773840.json": {
+      "bytes": 4625988,
+      "sha256": "ef98dc309c39aebcf0b47b11a618b20d812b226b0c709bc4ef7f838e803aab68"
+    },
+    "data/cache/market/facts/CIK0000779152.json": {
+      "bytes": 3366207,
+      "sha256": "10a6c2c5bf54fb9de862ed1771fa0e056151dda432712a42627ee90d06867497"
+    },
+    "data/cache/market/facts/CIK0000783325.json": {
+      "bytes": 4267666,
+      "sha256": "d3ff040c70074e8d98a9333971011f615dd6576fdfab79ead478f175d410d6fc"
+    },
+    "data/cache/market/facts/CIK0000788784.json": {
+      "bytes": 4181384,
+      "sha256": "d63a70dfd11f43969b625bc9a89f64fdd855e05c6e31abfe2d4ad4c01d77d288"
+    },
+    "data/cache/market/facts/CIK0000789019.json": {
+      "bytes": 4938072,
+      "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea"
+    },
+    "data/cache/market/facts/CIK0000789570.json": {
+      "bytes": 3885860,
+      "sha256": "e58b883e06b1112114ea8614f09b0761534f5b4e08f181972aa489103ec2cefe"
+    },
+    "data/cache/market/facts/CIK0000793952.json": {
+      "bytes": 4515858,
+      "sha256": "bbefd3d632e81aa1ec3461fa6dfc73f39db8caab2dd31ae3c5373dbfb60d60c8"
+    },
+    "data/cache/market/facts/CIK0000794367.json": {
+      "bytes": 3840922,
+      "sha256": "fcbb039246fdd653de0425cef507a3e96080b6b8fd70721075e39aa41aa8391d"
+    },
+    "data/cache/market/facts/CIK0000796343.json": {
+      "bytes": 4334956,
+      "sha256": "86a5689aa9aa7b0f9e95be21b48b0305376e014c8dbf3b8bb3b4b131f1b6a0c4"
+    },
+    "data/cache/market/facts/CIK0000797468.json": {
+      "bytes": 3899920,
+      "sha256": "e619e346707090702d29bef82bec25e59a97905bdd05fa29d0381cf01471e32d"
+    },
+    "data/cache/market/facts/CIK0000798354.json": {
+      "bytes": 3936735,
+      "sha256": "59d3dcf55d5911af067891cb80826defe1d66824bb6570729bb760dff84a32a0"
+    },
+    "data/cache/market/facts/CIK0000804328.json": {
+      "bytes": 4438530,
+      "sha256": "8815957bbed4b0e3fedfd885ab4f8eba03cecf735a67aca37f6e7c0467541fbe"
+    },
+    "data/cache/market/facts/CIK0000811156.json": {
+      "bytes": 3902213,
+      "sha256": "7e3f60918eb21168e7a5bbbd2815db917cd3d5ae41202df9440aa6bcd45f767c"
+    },
+    "data/cache/market/facts/CIK0000813672.json": {
+      "bytes": 3709263,
+      "sha256": "977d8d6f1e734ae36782942fe5dcd7a2428633ae81589c7777d1ea88af5b44da"
+    },
+    "data/cache/market/facts/CIK0000813828.json": {
+      "bytes": 4454749,
+      "sha256": "c6173a017e1c2ed4efc0c746ca87c8d7e355c989c7b4b95a9a67165309cd490e"
+    },
+    "data/cache/market/facts/CIK0000814453.json": {
+      "bytes": 4029491,
+      "sha256": "9e1002c42f843abdd56f1d5a27af56bc024a03b3fd8a46765cf0b37286313c81"
+    },
+    "data/cache/market/facts/CIK0000814547.json": {
+      "bytes": 3466955,
+      "sha256": "9c68dc7d4e26e3dc00fa95420e15a8444a50bef0bd79321b70ca078e156a0894"
+    },
+    "data/cache/market/facts/CIK0000815097.json": {
+      "bytes": 2771212,
+      "sha256": "c207466469f69d3af50817c174fb9dc501bb65e4d2f64fdd51f2b3a3b9f3e5c9"
+    },
+    "data/cache/market/facts/CIK0000815556.json": {
+      "bytes": 2726074,
+      "sha256": "4b49d6f2199b5a4a558d808ddd14e97773606885631f81e1b6a5c8c93d9f75da"
+    },
+    "data/cache/market/facts/CIK0000818479.json": {
+      "bytes": 4917336,
+      "sha256": "16c616c3783ef7c4696e4d00bb4aed879092d987084e58474a14b2d748f4e432"
+    },
+    "data/cache/market/facts/CIK0000820027.json": {
+      "bytes": 5343258,
+      "sha256": "7729bfe55baf46db0c1b48a4420ad29527210441ba214b99ee45d7dd9bb74060"
+    },
+    "data/cache/market/facts/CIK0000820313.json": {
+      "bytes": 3576034,
+      "sha256": "e2f254c81670b79471a615be4fd7b602663d737f96164bfdca03d226353aff3c"
+    },
+    "data/cache/market/facts/CIK0000821189.json": {
+      "bytes": 3557053,
+      "sha256": "fa2e9b2550a36481305e3a627fcc9e4540a9387f8c8e8249ba6e5b0c499d5786"
+    },
+    "data/cache/market/facts/CIK0000822416.json": {
+      "bytes": 3611328,
+      "sha256": "17025e7329aa829a6e793d63006b00178e179b40e818afd2934a8e68f4a2c063"
+    },
+    "data/cache/market/facts/CIK0000823768.json": {
+      "bytes": 3754995,
+      "sha256": "f1319453df01c540de4ef887d12cc466fe215a75ba581da2c8020c2ef3586aa2"
+    },
+    "data/cache/market/facts/CIK0000827052.json": {
+      "bytes": 4059817,
+      "sha256": "09629d6d15fe1dd4e4fb03cda6a1d0efbacdf4e835c56b6db35491cd27f80809"
+    },
+    "data/cache/market/facts/CIK0000827054.json": {
+      "bytes": 4365661,
+      "sha256": "c6af8d449e954a6864ce1f968885d311f2cb2fd8c30558aa00dd28843e7cbc57"
+    },
+    "data/cache/market/facts/CIK0000829224.json": {
+      "bytes": 4239414,
+      "sha256": "0deec882c9ad1727f308f0279acd19cbfa52669bb724fdcd1ce75d970d67015e"
+    },
+    "data/cache/market/facts/CIK0000831001.json": {
+      "bytes": 9138225,
+      "sha256": "cccfb5bccb70c1af1cba69ea5d236138bb3c854b7bb37018f1b9b7b01645045c"
+    },
+    "data/cache/market/facts/CIK0000831259.json": {
+      "bytes": 4498712,
+      "sha256": "f05706467b417185e1d3642922d33ecdfc84f6feda5c69fecb3ac1e84b436bb6"
+    },
+    "data/cache/market/facts/CIK0000832101.json": {
+      "bytes": 3960254,
+      "sha256": "9e6a0ba7a9e03f23fc37937badab1fa02b1c00f4dc3574f8a99a12ea6c55774b"
+    },
+    "data/cache/market/facts/CIK0000833444.json": {
+      "bytes": 5122178,
+      "sha256": "c4174c72694a2b49d62f3c8965dda4a3505fa5ccfb29b670193e9caeb51526c4"
+    },
+    "data/cache/market/facts/CIK0000849399.json": {
+      "bytes": 4228162,
+      "sha256": "55d27dd6328ee1bd8fabb9ced2458578d0a4628c285e26961348ac8c6bd4f335"
+    },
+    "data/cache/market/facts/CIK0000851968.json": {
+      "bytes": 3750308,
+      "sha256": "f39ef51acd193f95ef51b1dda39eb1b9c168f2f8fb9eff0a722fed98669a9e95"
+    },
+    "data/cache/market/facts/CIK0000857005.json": {
+      "bytes": 3941816,
+      "sha256": "e992cb24b2ede817a22e7a910d92e019967705ea454bfc6cb081d7797a58ea50"
+    },
+    "data/cache/market/facts/CIK0000858877.json": {
+      "bytes": 6243408,
+      "sha256": "b3d819b7b4a3677b36c3e3ee385d868aac6730501150dba541c542de17af7250"
+    },
+    "data/cache/market/facts/CIK0000860730.json": {
+      "bytes": 3646205,
+      "sha256": "5895f10c36e6da57e73c5a7354bcb97449c46b6de882a1106b2abd4907e53274"
+    },
+    "data/cache/market/facts/CIK0000860731.json": {
+      "bytes": 3109062,
+      "sha256": "a6869f8b01dfd86de5bcb8490d37d86432b278eb81b8ea990f4132a9de6e2aec"
+    },
+    "data/cache/market/facts/CIK0000864749.json": {
+      "bytes": 3886666,
+      "sha256": "023b19668214050b8d488d40e2aa2af062bd18f7d6fefedc61e4933009b16bbb"
+    },
+    "data/cache/market/facts/CIK0000865752.json": {
+      "bytes": 3295627,
+      "sha256": "8c146f270b02f9524d76c29ff719339cf38c134ee9b1ed5b36c9a047a9942382"
+    },
+    "data/cache/market/facts/CIK0000866787.json": {
+      "bytes": 3479045,
+      "sha256": "c6061b68ff1a580126db4831d3d7de364eccd57e9f8dc6b019b763b4bf441758"
+    },
+    "data/cache/market/facts/CIK0000872589.json": {
+      "bytes": 2960944,
+      "sha256": "d47a08403f501788b73699104a957f2d6d7877282e690058c932754a96d1455e"
+    },
+    "data/cache/market/facts/CIK0000874716.json": {
+      "bytes": 4057671,
+      "sha256": "7744c87025441e0703b0778d4f80a6690661522e03fd5a0cb7b4f9347dae3ce1"
+    },
+    "data/cache/market/facts/CIK0000874766.json": {
+      "bytes": 6003718,
+      "sha256": "e5f9f62b9f64bff59e2c233598d540496ec8c143baa9e8461ea9c6c6472aed49"
+    },
+    "data/cache/market/facts/CIK0000875045.json": {
+      "bytes": 4726322,
+      "sha256": "61389e4963242629c5440129978761851e52624625fecff6fa504cf852b1fc5e"
+    },
+    "data/cache/market/facts/CIK0000875320.json": {
+      "bytes": 3977670,
+      "sha256": "f945af214c4a738f8210c12cd72e3aeedd9257f77a8e0c060a23262ac1ae4e25"
+    },
+    "data/cache/market/facts/CIK0000877212.json": {
+      "bytes": 4445099,
+      "sha256": "7df193dd4b4e7ebc5fc8cfc4288a2608e04f08d83b5e43f600c21343bf95d1ac"
+    },
+    "data/cache/market/facts/CIK0000878927.json": {
+      "bytes": 2309821,
+      "sha256": "4913d926755a3f9f843db8ed171ef3e223a89d0ee3b9319f437387886151cee4"
+    },
+    "data/cache/market/facts/CIK0000879101.json": {
+      "bytes": 4824887,
+      "sha256": "77cbaa37fc2bd130ce34fe74c433bb218a2c0c4ac6ac6e27948ae3302abf5f65"
+    },
+    "data/cache/market/facts/CIK0000879169.json": {
+      "bytes": 3068464,
+      "sha256": "80127d44b7d5d00650869f6b7f89d6622040dd95e916cd49b40a0a4de5f92140"
+    },
+    "data/cache/market/facts/CIK0000882095.json": {
+      "bytes": 4713206,
+      "sha256": "1c6c241ddb137215b2d1c2496e64895b3287ae59ae2fe963cf4fa725d0856e3d"
+    },
+    "data/cache/market/facts/CIK0000882184.json": {
+      "bytes": 3143986,
+      "sha256": "2332d9daa1dfbbde97bf35de40bd3d28891556ceb599e7867ee4e05520a56e27"
+    },
+    "data/cache/market/facts/CIK0000882835.json": {
+      "bytes": 3476396,
+      "sha256": "ece9f67c61024d8355401cb9145e7f787215cb5d7d7f765b11c25e2c27b61121"
+    },
+    "data/cache/market/facts/CIK0000883241.json": {
+      "bytes": 4253645,
+      "sha256": "7e9b6e13ac2481586b56f1db93af14b9b014a1b7f92af2a09075d7cbd51526d4"
+    },
+    "data/cache/market/facts/CIK0000884887.json": {
+      "bytes": 3440030,
+      "sha256": "deb91409d270b8cb379468e4067bdaf7407618e406237a092fcd36e27ce60720"
+    },
+    "data/cache/market/facts/CIK0000885639.json": {
+      "bytes": 2947362,
+      "sha256": "451d14c6159bfa00acadb8aa8507bc16767c997ec623eecea0288588930c91ea"
+    },
+    "data/cache/market/facts/CIK0000885725.json": {
+      "bytes": 4839412,
+      "sha256": "db60d53053b1712fa075531108fd8dd74e303c21960775db7f4908a4deb5393e"
+    },
+    "data/cache/market/facts/CIK0000886982.json": {
+      "bytes": 6168213,
+      "sha256": "66f0cbf64f1c374b792a74f14798f1996ca7fd0810122b4e7b1193ba52a7d909"
+    },
+    "data/cache/market/facts/CIK0000891103.json": {
+      "bytes": 4547838,
+      "sha256": "27b375d231fb43a878a14bb04499f52c64a508aa44e82b51daef82c0ce165ef5"
+    },
+    "data/cache/market/facts/CIK0000895126.json": {
+      "bytes": 4891685,
+      "sha256": "a7c52b7b1e343ac88b75eacf9ba4f51aab143bbc112301118deb9a6b66fa5dfc"
+    },
+    "data/cache/market/facts/CIK0000895421.json": {
+      "bytes": 7302972,
+      "sha256": "0de94f069e09abcd8572b2c0ee655e2a9fec91a4e89222f2e0fa3937602e4965"
+    },
+    "data/cache/market/facts/CIK0000896159.json": {
+      "bytes": 5479631,
+      "sha256": "2afcfb59864f71e3a8df4439cb3d06b4f8a19f7460a446b95d69da797e349dc3"
+    },
+    "data/cache/market/facts/CIK0000896878.json": {
+      "bytes": 4471064,
+      "sha256": "15b91e0ad3c1ed3fcf9b161bde1db511f93a8ca5fc4dfd1dcbb4488f22198886"
+    },
+    "data/cache/market/facts/CIK0000898173.json": {
+      "bytes": 3063079,
+      "sha256": "d8455ae8b64585f733c464df366495c4dd2a4ba99e323437a357fe1ce2e1e69e"
+    },
+    "data/cache/market/facts/CIK0000898293.json": {
+      "bytes": 3941345,
+      "sha256": "5d5a27e3c27c45ba7012d9b885949ac94aa2c4aa58435c60c7ccc068cfba5ef1"
+    },
+    "data/cache/market/facts/CIK0000899051.json": {
+      "bytes": 5878058,
+      "sha256": "d2efb1e34a68874b389397dbce0bd97a26c6ff7435d5432adc38018d23d24352"
+    },
+    "data/cache/market/facts/CIK0000899689.json": {
+      "bytes": 4435223,
+      "sha256": "92f1c3441c640054f4b360f02fe65bdd116a8296684c9574714c1dfc8e28aa85"
+    },
+    "data/cache/market/facts/CIK0000900075.json": {
+      "bytes": 3512701,
+      "sha256": "d8c1f5ac87b382d000a16a94a38f90e45df83a739f56328bf6310362b86ce06f"
+    },
+    "data/cache/market/facts/CIK0000906345.json": {
+      "bytes": 3820187,
+      "sha256": "daef56baaa796edced2688d492d51f9155484332e8b334e0dc91bbe80e420e87"
+    },
+    "data/cache/market/facts/CIK0000908255.json": {
+      "bytes": 5128846,
+      "sha256": "2006dc44f9fa2e48785ab9eb44cac38c1cc9ca53ab57922b46b2d9ed5055a666"
+    },
+    "data/cache/market/facts/CIK0000909832.json": {
+      "bytes": 3694553,
+      "sha256": "b675ced201b27ede2b0d26ca6fd873befe96a1afa9679339a2d0b964187dcdff"
+    },
+    "data/cache/market/facts/CIK0000910521.json": {
+      "bytes": 3048788,
+      "sha256": "1b12d2ca83a74f796726decba28a56bfaa31378a005d9216bbfda326baa701f0"
+    },
+    "data/cache/market/facts/CIK0000910606.json": {
+      "bytes": 2473828,
+      "sha256": "57af8e052d58b1775e4996fad2bf8c0a08547371c325c7602f98b7e690d08042"
+    },
+    "data/cache/market/facts/CIK0000912595.json": {
+      "bytes": 2438300,
+      "sha256": "057e68283656c64efa2a38b97bde0ace0367fc9586b099086317c21b4b318477"
+    },
+    "data/cache/market/facts/CIK0000914208.json": {
+      "bytes": 4227360,
+      "sha256": "06dd4ca1c1902fb2f53b4f427e0968e63c1d68728cbe8cd57fc76033f0d17933"
+    },
+    "data/cache/market/facts/CIK0000915389.json": {
+      "bytes": 4414118,
+      "sha256": "466bbc577ba46d977feed0f23610d5113bdb6b00fb1d8887c50da4c195c9b6d7"
+    },
+    "data/cache/market/facts/CIK0000915913.json": {
+      "bytes": 4722457,
+      "sha256": "ad660babec3a033d70547f3b90e731fba965a837926e7f47d5de508534f3d0c7"
+    },
+    "data/cache/market/facts/CIK0000916076.json": {
+      "bytes": 4095832,
+      "sha256": "fbad1f9d43e7ff50c30e2b08151f7f2b7e31437ec349feccb768806a1ba4afe0"
+    },
+    "data/cache/market/facts/CIK0000916365.json": {
+      "bytes": 3197329,
+      "sha256": "ca98edc4a5cbbfd95c4d2a25b12f151929153496e810f065202e1d17c89e69f3"
+    },
+    "data/cache/market/facts/CIK0000920148.json": {
+      "bytes": 4472424,
+      "sha256": "024c2cf75688e055ad5622fdc92a79e3bcd20a8dab40b5cfe8ede52c0e1cd73f"
+    },
+    "data/cache/market/facts/CIK0000920522.json": {
+      "bytes": 3628203,
+      "sha256": "8d316c2e147fd3fcbd941671b2860d82c5e38f8e61c591ef5ea628dc2c381e8e"
+    },
+    "data/cache/market/facts/CIK0000920760.json": {
+      "bytes": 2921856,
+      "sha256": "91a7d0faa8e12a36a3fe382149ef599e14da99ab91ef7af12ae2bafc86b7aa8a"
+    },
+    "data/cache/market/facts/CIK0000921738.json": {
+      "bytes": 4050644,
+      "sha256": "2068c2ed36fc1e12a53e79b3bd56bf9ae596fa24fd05c2b6a9b8e373ea7906c6"
+    },
+    "data/cache/market/facts/CIK0000922224.json": {
+      "bytes": 4983953,
+      "sha256": "39e8ec896ba6f9d6ffae55e9c8d4449a5cd7bd7d5471cca5f57d78dc362c3dd5"
+    },
+    "data/cache/market/facts/CIK0000927066.json": {
+      "bytes": 4530502,
+      "sha256": "d5869356de208fcbbbdedb3bd0fbdf7d1c6127ab62db147e33072ed1842182a2"
+    },
+    "data/cache/market/facts/CIK0000927628.json": {
+      "bytes": 6726654,
+      "sha256": "d0636f65354d1d6406b56c14e3b9a2ba2c6afb2706df043a5aa72b8b33f03b26"
+    },
+    "data/cache/market/facts/CIK0000927653.json": {
+      "bytes": 4386807,
+      "sha256": "e6d67430aae92b8cbc7bf08e0b5df96c5af533fc85947fa5a74e9d99c31b9604"
+    },
+    "data/cache/market/facts/CIK0000935703.json": {
+      "bytes": 3014135,
+      "sha256": "84f9eb2dbbfcc94e8c5229ced5bd5966a72b8db6c543470e9bb17cc6778464ef"
+    },
+    "data/cache/market/facts/CIK0000936340.json": {
+      "bytes": 5013393,
+      "sha256": "f35763759debdf4c5c3f30325dddb98d7c76e2b341a3bbccfae32e732c823fb8"
+    },
+    "data/cache/market/facts/CIK0000936468.json": {
+      "bytes": 3415864,
+      "sha256": "4cb5d1418e5c1b20be5d26085998d96bf1eef45015395fa49df6bac2ac0ffad5"
+    },
+    "data/cache/market/facts/CIK0000940944.json": {
+      "bytes": 4210013,
+      "sha256": "2b3918ae3c88dafaaa29e36675a06ff6f460f720322ba549f29e6484d2f42211"
+    },
+    "data/cache/market/facts/CIK0000943452.json": {
+      "bytes": 4216888,
+      "sha256": "0eb026df94883da614dc2dca61103a361bc47302f407a4eb5ca03f02c3c63fc6"
+    },
+    "data/cache/market/facts/CIK0000943819.json": {
+      "bytes": 3474457,
+      "sha256": "df65211e9a4ea9289379502c66216d83781cea80bd3649a111e0637d998695c7"
+    },
+    "data/cache/market/facts/CIK0000945841.json": {
+      "bytes": 3057327,
+      "sha256": "a74c3ae2156edcf980a823c7af4ecf8ceee0ae8c0305b288987ecf5f6bd31700"
+    },
+    "data/cache/market/facts/CIK0000946581.json": {
+      "bytes": 3358400,
+      "sha256": "cd0eb49c1e2ec26a189ea7d7b14fd93d1480548f2600ab2084b2afda47419409"
+    },
+    "data/cache/market/facts/CIK0000947484.json": {
+      "bytes": 5136712,
+      "sha256": "39500534315af80122f703b171ca32f029cc70b2146014e5fc8aafbecf8d6654"
+    },
+    "data/cache/market/facts/CIK0001000228.json": {
+      "bytes": 4136711,
+      "sha256": "2d06103449d4536e0bbe9c13243ea12802cbb23a6c21ca84169e54ffb62f8749"
+    },
+    "data/cache/market/facts/CIK0001000697.json": {
+      "bytes": 4455496,
+      "sha256": "2af1facaf3c3d0e96fbb4d70e43acb1ed0555e6f1e483943adf974c68c16aafa"
+    },
+    "data/cache/market/facts/CIK0001001250.json": {
+      "bytes": 3909195,
+      "sha256": "5d8ff3b5833547b39bb54e9bf9c0c2ebfeb93de52dacd4b90d1c3c93fb74316e"
+    },
+    "data/cache/market/facts/CIK0001002047.json": {
+      "bytes": 4364467,
+      "sha256": "5f9a3f2a9137d55ec5ce62e69294b0288567fcc7296d3bb874654b751a96b14d"
+    },
+    "data/cache/market/facts/CIK0001002910.json": {
+      "bytes": 4153441,
+      "sha256": "1dbf62097916304fd1cdbef2625d004955010f316703d92adc9f8acda2d3fa4c"
+    },
+    "data/cache/market/facts/CIK0001004980.json": {
+      "bytes": 3313889,
+      "sha256": "d93dbac689a7ffa7aee181522d98656237d07e111cb17eaaaab910dd66b56b3c"
+    },
+    "data/cache/market/facts/CIK0001013237.json": {
+      "bytes": 3932189,
+      "sha256": "f4244a02108794574baed99e1c5e43e404e6a6b2f3c8aa926723102c193ed734"
+    },
+    "data/cache/market/facts/CIK0001013871.json": {
+      "bytes": 5162631,
+      "sha256": "e6c3a79986c8c58b21fb882ccc6dc669c11d5b82bb173df1283da9bf54b57c68"
+    },
+    "data/cache/market/facts/CIK0001014473.json": {
+      "bytes": 3377683,
+      "sha256": "05e685f8317fb5b3ada932917c10491ea152a49c34b18c87ecc807183c3925c6"
+    },
+    "data/cache/market/facts/CIK0001018724.json": {
+      "bytes": 4554378,
+      "sha256": "acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd"
+    },
+    "data/cache/market/facts/CIK0001020569.json": {
+      "bytes": 4739322,
+      "sha256": "e2652f5b8e114d37ca73200d46a4f43c33427987470f2955fb6d1c1dae29e225"
+    },
+    "data/cache/market/facts/CIK0001021860.json": {
+      "bytes": 4230813,
+      "sha256": "53aec1c84c6488dc32a48ff05a6b6e7c54504ec7c5e752867e66495cc81f3ad4"
+    },
+    "data/cache/market/facts/CIK0001022079.json": {
+      "bytes": 4199441,
+      "sha256": "09c4c56d1f8e8f97aee78bbd00f9c541df50228d673371597e4b01925dde28b9"
+    },
+    "data/cache/market/facts/CIK0001022671.json": {
+      "bytes": 3310155,
+      "sha256": "7189ceb2a99f88caa8e5491d1a158fc26d01ba10a79db6a0f3ba5d578f57a9ef"
+    },
+    "data/cache/market/facts/CIK0001024478.json": {
+      "bytes": 4221377,
+      "sha256": "662b8b39c40da60aa38715b64d43f42ba560847c648b58c2623bee41a632a315"
+    },
+    "data/cache/market/facts/CIK0001031296.json": {
+      "bytes": 4500782,
+      "sha256": "223cf20ee41bd3a300b2a050d84424c5ff41a7bf51e98e1a5c68c5350ac06ec3"
+    },
+    "data/cache/market/facts/CIK0001032208.json": {
+      "bytes": 5087076,
+      "sha256": "f7e87ebb996c534892ab4c214373b88cb828346e2a732371a209b3bec01b49af"
+    },
+    "data/cache/market/facts/CIK0001034054.json": {
+      "bytes": 4090208,
+      "sha256": "669b9da976a59fa6ffb30555d5e655ebfd517468b126ceb7ef2848b7d7a749ad"
+    },
+    "data/cache/market/facts/CIK0001035002.json": {
+      "bytes": 4190577,
+      "sha256": "ba9baadcf9568df5228d6340a7308e4c5d9252d5a98542b2f4302927c97a9e6a"
+    },
+    "data/cache/market/facts/CIK0001035267.json": {
+      "bytes": 4206424,
+      "sha256": "d578eb4badb770a0bc4d6c3108818e197c42f62ac62728431139f877f9108f0d"
+    },
+    "data/cache/market/facts/CIK0001035443.json": {
+      "bytes": 4011230,
+      "sha256": "d313686325f67640706a10fba77d38bdb1582082886d8f18d7a28f26e7082076"
+    },
+    "data/cache/market/facts/CIK0001037038.json": {
+      "bytes": 4130186,
+      "sha256": "660fec696166b17059697399699b3369d41fc7a63160e1209e86032c675a2f8b"
+    },
+    "data/cache/market/facts/CIK0001037540.json": {
+      "bytes": 4395080,
+      "sha256": "3d37574f2cc838fdf137bd98d2ee7442126c345dd316659436f63a0c9431f1a2"
+    },
+    "data/cache/market/facts/CIK0001037646.json": {
+      "bytes": 3697777,
+      "sha256": "430556682a6b4cb1203c82e19f514044589d63a7dc91193899eaa0ceeb85eb22"
+    },
+    "data/cache/market/facts/CIK0001037868.json": {
+      "bytes": 3690449,
+      "sha256": "1a8710b0eb74471f0d5bd178d8f7a0cea09347ec72ac1760f811444d47ccdf3d"
+    },
+    "data/cache/market/facts/CIK0001039684.json": {
+      "bytes": 4407540,
+      "sha256": "d6d8401ab409287ad60d8a7ffe810a62c058121784a2146f45d627505d0e57ba"
+    },
+    "data/cache/market/facts/CIK0001040971.json": {
+      "bytes": 4516587,
+      "sha256": "ee2ec35d8ec10eb7bb4a94ce3d53e0ec9fa9770e818dc8f66ce68a312c8b4ee0"
+    },
+    "data/cache/market/facts/CIK0001041061.json": {
+      "bytes": 3735009,
+      "sha256": "386d743b02f52d3e9ba688b192f67b16a1bda3b2105876fffb957e4c59bc8dee"
+    },
+    "data/cache/market/facts/CIK0001043277.json": {
+      "bytes": 3301710,
+      "sha256": "f854c7daf107715a22589bc78f6ec15a419737139346059b3c075839ecc6a2ac"
+    },
+    "data/cache/market/facts/CIK0001045609.json": {
+      "bytes": 3565008,
+      "sha256": "bf02fc24ba58c247ecabb4cd90539833f2823d85d3c925b9aa587081881cc00d"
+    },
+    "data/cache/market/facts/CIK0001045810.json": {
+      "bytes": 4092966,
+      "sha256": "19ef503a5770f5660964b3c3aea6937579d9b359da344afe6a9adf59c63d26ff"
+    },
+    "data/cache/market/facts/CIK0001048286.json": {
+      "bytes": 3303134,
+      "sha256": "c616767908efc003b27a5d1cfc3695330effb981849fcf5fdb0daf99bf38a31c"
+    },
+    "data/cache/market/facts/CIK0001048695.json": {
+      "bytes": 3623959,
+      "sha256": "bd670c10466cdd2b35e18dbd83ac246e8811d6c58110c21d7e4e4069860f7fc2"
+    },
+    "data/cache/market/facts/CIK0001048911.json": {
+      "bytes": 3584572,
+      "sha256": "2d6033b0ba4434bb71d5eb31f4e118ebff1f1152e181694d4aac8efd258816b8"
+    },
+    "data/cache/market/facts/CIK0001050915.json": {
+      "bytes": 4806254,
+      "sha256": "3209aeb6ae940090ef8f4908a9c1c057b4e2d1ed747f602207de61785878a868"
+    },
+    "data/cache/market/facts/CIK0001051470.json": {
+      "bytes": 3873481,
+      "sha256": "be82cc4293b227d37eef728b95c2646e647158d807042bd2ce0b1b24306606de"
+    },
+    "data/cache/market/facts/CIK0001053507.json": {
+      "bytes": 4979139,
+      "sha256": "70cabab7ecb7a40801111e2e584a2d503ed276a1e95791c140254098e7c330ff"
+    },
+    "data/cache/market/facts/CIK0001057352.json": {
+      "bytes": 3471106,
+      "sha256": "4757685182915bae5745fc643d1cf1bcb9e039b1feb2340d7146b2c7797c10c1"
+    },
+    "data/cache/market/facts/CIK0001058090.json": {
+      "bytes": 3055241,
+      "sha256": "f5fd6d411e43d180a358ef5dd9f380bc7d224dd2c7e03e54609e3f3eed7a80b4"
+    },
+    "data/cache/market/facts/CIK0001058290.json": {
+      "bytes": 3803094,
+      "sha256": "832bc2e6327c8c9ed73ebbe3533623836b085231c7c2df6a1f41c1e9e87f4e16"
+    },
+    "data/cache/market/facts/CIK0001059556.json": {
+      "bytes": 5342246,
+      "sha256": "e19d147d869001e46cc47a59ca31a4a48cfe80d8c24ad1f44563d0b333927b0a"
+    },
+    "data/cache/market/facts/CIK0001060391.json": {
+      "bytes": 4947725,
+      "sha256": "9496c83cf52613db5e8668ca4c0d01862df32e104d52a78bd2c180f046e23d5e"
+    },
+    "data/cache/market/facts/CIK0001063761.json": {
+      "bytes": 3310565,
+      "sha256": "e4f43ff40c09100b97b57f7e57333907aa651008b58f29cac0aec34f8bff1dbe"
+    },
+    "data/cache/market/facts/CIK0001065088.json": {
+      "bytes": 4162269,
+      "sha256": "371b87340f99c6a666c5a1cb6d74fe332cbbf779e7f1809af0e433ced1572a9a"
+    },
+    "data/cache/market/facts/CIK0001065696.json": {
+      "bytes": 4098360,
+      "sha256": "7e127df758014aa7380ad064d7339f6a92b8c6b75d9a1a70bd54f41f020e886e"
+    },
+    "data/cache/market/facts/CIK0001067701.json": {
+      "bytes": 2842057,
+      "sha256": "79e2ce1d675e620c256486b2f00c9601f2ea80ee3943dc56cfe5ab6677794ccb"
+    },
+    "data/cache/market/facts/CIK0001069183.json": {
+      "bytes": 3444635,
+      "sha256": "26c59c6d23e394a33f8f3c4d7e9a9a7e57974900fe18ee90dd9b045ac0c03abc"
+    },
+    "data/cache/market/facts/CIK0001069202.json": {
+      "bytes": 4377911,
+      "sha256": "abc8d16c9593f72f2188411880a614a7a9abfbae98aab207f7f2cacf2f96b5d6"
+    },
+    "data/cache/market/facts/CIK0001070750.json": {
+      "bytes": 3005405,
+      "sha256": "bd0ee60204b7f8abe7a894a68d3facd881bc016d8e6397f239d6571618c62ae5"
+    },
+    "data/cache/market/facts/CIK0001071739.json": {
+      "bytes": 3941957,
+      "sha256": "4f2b4099952ac1e179fa542f6b7e740ac8beabab1993f499d158ce0f90412d58"
+    },
+    "data/cache/market/facts/CIK0001075531.json": {
+      "bytes": 3397669,
+      "sha256": "1206610ebae819504bc302b900be11414aeedcd065a313b1140b71183f37b742"
+    },
+    "data/cache/market/facts/CIK0001086222.json": {
+      "bytes": 3933760,
+      "sha256": "a95d270abe638614e4bad75ddf18922cde37fc1f03091696a25f51e54e90a755"
+    },
+    "data/cache/market/facts/CIK0001090012.json": {
+      "bytes": 5139973,
+      "sha256": "7f6f48f01f3e2ba5851095ad5e1c080e2767d8db0f8c1215a49d17692389fd95"
+    },
+    "data/cache/market/facts/CIK0001090727.json": {
+      "bytes": 4058489,
+      "sha256": "fae9ab510b51d90a294d7a1e769c35012ef39127d87ecd36ed99ea60146dce1e"
+    },
+    "data/cache/market/facts/CIK0001090872.json": {
+      "bytes": 5118475,
+      "sha256": "c1dc449b186de4294c8dbdbb9e3b0f74eee3628c3fc5836652ff7ab8c2040ac9"
+    },
+    "data/cache/market/facts/CIK0001091667.json": {
+      "bytes": 3254058,
+      "sha256": "d1f58b3bb3351166a6c1876517d75cdf7e89f9b8a028d482ab628280883e5a36"
+    },
+    "data/cache/market/facts/CIK0001093557.json": {
+      "bytes": 3091633,
+      "sha256": "df15465e89f092e6b10c1ef309d5c529b07c13961153a7319b3ac1d84e926472"
+    },
+    "data/cache/market/facts/CIK0001094285.json": {
+      "bytes": 3623378,
+      "sha256": "ba42c8659f9a867fcb919ff291febfc5d7b5459f34f480bfcd66074ab98d1a46"
+    },
+    "data/cache/market/facts/CIK0001095073.json": {
+      "bytes": 4733993,
+      "sha256": "20e401a0f855b0b96c0f8640fe18872231cd959156353056b930d524fa7b60f3"
+    },
+    "data/cache/market/facts/CIK0001097149.json": {
+      "bytes": 3358785,
+      "sha256": "6b2cc56278b81b8f379ce2e42268246a6be0766956f2cc7c58f748250888ac50"
+    },
+    "data/cache/market/facts/CIK0001097864.json": {
+      "bytes": 4689499,
+      "sha256": "034ea39734b6dc0a8ec0d32e5356e54cb827a07e5c6fde67aca515c39a0b6881"
+    },
+    "data/cache/market/facts/CIK0001099219.json": {
+      "bytes": 9337094,
+      "sha256": "14cba5f6f625024d02253e998dc548d1cd196fbc9547553bf9c8f9a0554852e0"
+    },
+    "data/cache/market/facts/CIK0001099800.json": {
+      "bytes": 4140498,
+      "sha256": "e195d299388898d8dbc3b66bce5b16ff07cad4f2b35b2858b36e508af640e025"
+    },
+    "data/cache/market/facts/CIK0001100682.json": {
+      "bytes": 4764061,
+      "sha256": "1aa2beb466c6aba7cfc3b04dd0355ec703b33d785addcd433d6f6cda3cdb4928"
+    },
+    "data/cache/market/facts/CIK0001101239.json": {
+      "bytes": 4931940,
+      "sha256": "436347a175253ace5ed69600c3dc226d16db0f35b99445d4d4a7074539360766"
+    },
+    "data/cache/market/facts/CIK0001103982.json": {
+      "bytes": 4539310,
+      "sha256": "5b1da475f3941c1bd5d2c07d1909f0d73a3b83d06bd5546cb0541c0cadf53a4b"
+    },
+    "data/cache/market/facts/CIK0001108524.json": {
+      "bytes": 4797628,
+      "sha256": "b3dcfe9190ea38765fe8752e5cf2a9727b1ee31e9586595521f09dde5fcc29e4"
+    },
+    "data/cache/market/facts/CIK0001109357.json": {
+      "bytes": 5355142,
+      "sha256": "ef3c1307410a62e1ab5b578fd3fece7a0a2fb431b8e0af8227be6d23df3328c2"
+    },
+    "data/cache/market/facts/CIK0001110803.json": {
+      "bytes": 3633349,
+      "sha256": "cf3644fa4d3398dbff32695db7b422a8ade2169b9442aeb9f9a0b368a5c8d47a"
+    },
+    "data/cache/market/facts/CIK0001111711.json": {
+      "bytes": 4994597,
+      "sha256": "aa6789c8777e9f58597c2067c40f459b2ab871f5de77691368f8c5bd9dee8258"
+    },
+    "data/cache/market/facts/CIK0001111928.json": {
+      "bytes": 3597790,
+      "sha256": "2c73e559b504d9324af29f6bf02a392d77c43dbcf42f36d2f47ea6f649ecfb77"
+    },
+    "data/cache/market/facts/CIK0001113169.json": {
+      "bytes": 3007504,
+      "sha256": "69f797c3e549f70692a6e3e3dbad3eb2487aa7619e7c275a5427eda87cf3b087"
+    },
+    "data/cache/market/facts/CIK0001116132.json": {
+      "bytes": 3904552,
+      "sha256": "4d165f7517b02359551200aa5225a495a12cb91006f3a1174595904142c258e4"
+    },
+    "data/cache/market/facts/CIK0001120193.json": {
+      "bytes": 4327404,
+      "sha256": "d4aee59387759d831635d520c225a811bc66520b0da000455397a2707b33c5fb"
+    },
+    "data/cache/market/facts/CIK0001121788.json": {
+      "bytes": 3809255,
+      "sha256": "567204c4d80bc5faa014f1f2b9c5c89b0b2caa81943bea46678c5b72d4854171"
+    },
+    "data/cache/market/facts/CIK0001123360.json": {
+      "bytes": 4162872,
+      "sha256": "d3928e29f3438de59bf3b30f2daeb4dc742494b30be03894dfcaff0e286107a3"
+    },
+    "data/cache/market/facts/CIK0001126328.json": {
+      "bytes": 5352581,
+      "sha256": "6346ee4d9bfea93dc6e91498a6149e65b2dc26117ba8f850ac64772d7a132e5f"
+    },
+    "data/cache/market/facts/CIK0001130310.json": {
+      "bytes": 4247126,
+      "sha256": "c8c789fb5a1d3d93597f2ef22738086bba6d36fa68ef1e2eb6a3fa368a82d399"
+    },
+    "data/cache/market/facts/CIK0001133421.json": {
+      "bytes": 3696685,
+      "sha256": "4b2d23018cc5e052fe2453ec6c8607d0bf198997ee6a77cf1fd7eaf4b361cd2f"
+    },
+    "data/cache/market/facts/CIK0001136869.json": {
+      "bytes": 4227172,
+      "sha256": "afc2bc659aa29977778f1737ada88edf80bced7ea5faeada9c9891278e36e533"
+    },
+    "data/cache/market/facts/CIK0001136893.json": {
+      "bytes": 4481482,
+      "sha256": "176002c3637b22d75b4bbcd1e54395ca850b3391f41351a4d321822641d78a8d"
+    },
+    "data/cache/market/facts/CIK0001137774.json": {
+      "bytes": 6816109,
+      "sha256": "4228633f8a2a8740e74a516927d55e6a8b3f36e093f7158b4844dd835428454d"
+    },
+    "data/cache/market/facts/CIK0001137789.json": {
+      "bytes": 3748380,
+      "sha256": "427554dd43058a9b743b8cfabff1e59f481448c3bd99927b100a87c403955829"
+    },
+    "data/cache/market/facts/CIK0001138118.json": {
+      "bytes": 4334203,
+      "sha256": "e39cb44c85336167ad6dc0765caf7c4e5131ec724c4e50aa56ed4569a2c6df60"
+    },
+    "data/cache/market/facts/CIK0001140536.json": {
+      "bytes": 5085209,
+      "sha256": "566a1b4d0dd1407a8376f9d3b0bc696a2318bf426c50be86013b56d87b73d248"
+    },
+    "data/cache/market/facts/CIK0001140859.json": {
+      "bytes": 3987423,
+      "sha256": "b0f070f9d648146f45af4567b37ff57cabf8f6156f4f75cb352dc9a7c08dad25"
+    },
+    "data/cache/market/facts/CIK0001141391.json": {
+      "bytes": 4182087,
+      "sha256": "eec2f64179fe268380a6f9f4b5e3da53a9c1c5adb988aa31cc40c8372c0d8899"
+    },
+    "data/cache/market/facts/CIK0001144519.json": {
+      "bytes": 4078862,
+      "sha256": "5e66ebb317ab7a9c90fbb6b3aad3db34757a5f025e72ab82859de6ad51ee1264"
+    },
+    "data/cache/market/facts/CIK0001145197.json": {
+      "bytes": 3522496,
+      "sha256": "ec5298b9bf1cff30e1d47e37f1fd91791c48944b5a1cb2f60deba7104d5fa28a"
+    },
+    "data/cache/market/facts/CIK0001156039.json": {
+      "bytes": 6068951,
+      "sha256": "92363eeffac02977276492b72bbc9bf1a53fdaaca4dcb0d53588eb613be92f8f"
+    },
+    "data/cache/market/facts/CIK0001156375.json": {
+      "bytes": 4244681,
+      "sha256": "8b12c0ae5c33f2d035d7d0c0c17a2fd1f23849c155f69f9e1fc6d98e19f62914"
+    },
+    "data/cache/market/facts/CIK0001158449.json": {
+      "bytes": 3536159,
+      "sha256": "3888c11bc162ccdfc1526c9615bc4da614aab480285ea1fadf76b196f490f283"
+    },
+    "data/cache/market/facts/CIK0001163165.json": {
+      "bytes": 5035306,
+      "sha256": "ff9fe5718463fb92148c7a1c1d8d55118337258af6533d896723d4935729b4c2"
+    },
+    "data/cache/market/facts/CIK0001164727.json": {
+      "bytes": 5809644,
+      "sha256": "26775f107d7e26532edfb2fee083de83a64de460b2a7490699253eef02f2e69a"
+    },
+    "data/cache/market/facts/CIK0001166691.json": {
+      "bytes": 3802770,
+      "sha256": "15b8f34974b7b4ff6884981e4dceebab446c7db663a5fdfa9ee0075dc3decbb9"
+    },
+    "data/cache/market/facts/CIK0001170010.json": {
+      "bytes": 4181216,
+      "sha256": "ff3932e7e99787ed492d175706853d9d359dc59a32c31af87ed1c5dafde6642d"
+    },
+    "data/cache/market/facts/CIK0001174922.json": {
+      "bytes": 3840564,
+      "sha256": "8a03b72b6afc197c812eca8f49d86d8c3eb306f62f51b1de2e7d33814f62b263"
+    },
+    "data/cache/market/facts/CIK0001175454.json": {
+      "bytes": 3829204,
+      "sha256": "2938eeb50451d5c22e76a05b1e0524fa9ccbf1d7cef66cdc85b87c614598271e"
+    },
+    "data/cache/market/facts/CIK0001179929.json": {
+      "bytes": 3784952,
+      "sha256": "a367085980c03e5c22eb2f14386673fd90a3059ae2e0bef79bea5a78ddd3aeda"
+    },
+    "data/cache/market/facts/CIK0001260221.json": {
+      "bytes": 3420229,
+      "sha256": "b7274fecc041af37f5255baa597d6889f52e35e82854009010704e12e1dcab3c"
+    },
+    "data/cache/market/facts/CIK0001262039.json": {
+      "bytes": 3515588,
+      "sha256": "b29f9cfd9dc88b77b7ee4e957ac36599da40d1923ff1102ae0c82f3c2c78f1ae"
+    },
+    "data/cache/market/facts/CIK0001267238.json": {
+      "bytes": 5009439,
+      "sha256": "d3ce0a74ff000976d72c48a13c89cc1e3a3f066f2717b550705d658503302e47"
+    },
+    "data/cache/market/facts/CIK0001274494.json": {
+      "bytes": 4777912,
+      "sha256": "f06c3b11399700b05057db8a105b3417c4503c2a4db88d2f67e115f7f20d5244"
+    },
+    "data/cache/market/facts/CIK0001278021.json": {
+      "bytes": 3476731,
+      "sha256": "3f47b0e2379fdcf92b8293311e1184923f1727dba29b61e3c2a9d1674cca31d6"
+    },
+    "data/cache/market/facts/CIK0001280452.json": {
+      "bytes": 3578783,
+      "sha256": "40108f7c8e34dc73f41152eed82cd4326c115ed44b56dc1f1c2411018f7f6608"
+    },
+    "data/cache/market/facts/CIK0001281761.json": {
+      "bytes": 6719637,
+      "sha256": "1c1e0d7c91e8afe729c6e46e71f02e4d36e96ba8f2d588971708c3c290888736"
+    },
+    "data/cache/market/facts/CIK0001283699.json": {
+      "bytes": 4551659,
+      "sha256": "37c19bd2a568588477360bbc93987a1e5e1f50a132c6e52c556c4003a0d60bc4"
+    },
+    "data/cache/market/facts/CIK0001285785.json": {
+      "bytes": 4526258,
+      "sha256": "800981760034225703e3f5133acd90caf8aeba1c7a976b71b8c77bc9040ad809"
+    },
+    "data/cache/market/facts/CIK0001286681.json": {
+      "bytes": 2954345,
+      "sha256": "e115762cca3f1ac00a9b1fcf7bd7ee7c1cf80343e230647936431c783dc1c8aa"
+    },
+    "data/cache/market/facts/CIK0001289490.json": {
+      "bytes": 3474353,
+      "sha256": "19875bc639a878eae88467df920bf2d4c2f6a230926294874830769fa3d3128a"
+    },
+    "data/cache/market/facts/CIK0001297996.json": {
+      "bytes": 3708301,
+      "sha256": "838cdf3278a14084e7da17fa62a306c49787118f1f9b53dc5b73c10db992c531"
+    },
+    "data/cache/market/facts/CIK0001300514.json": {
+      "bytes": 3675425,
+      "sha256": "0e1cc74137108f134eca0c0e3b4f5fe5491ac5e834c838ddce1213325b07869e"
+    },
+    "data/cache/market/facts/CIK0001306830.json": {
+      "bytes": 5470091,
+      "sha256": "87c690ffa8ab8359f94a62f985a2dd9e4e9a2f9f396dc92c35cf87aa34dc5a72"
+    },
+    "data/cache/market/facts/CIK0001316835.json": {
+      "bytes": 2876190,
+      "sha256": "ae5b12c9c15e4b1094188854d29a01e3dafbc1e9140fd7197ab568461339547b"
+    },
+    "data/cache/market/facts/CIK0001318605.json": {
+      "bytes": 3700279,
+      "sha256": "c951e0ae2402dd8cf8f39319928adccc4196b997941fe40b0d4d6b8060802db1"
+    },
+    "data/cache/market/facts/CIK0001321655.json": {
+      "bytes": 1288128,
+      "sha256": "2065b0809667e777bd4d328054beef84f271da4ec2f29481765a63009f19f7f8"
+    },
+    "data/cache/market/facts/CIK0001324404.json": {
+      "bytes": 4154239,
+      "sha256": "8a761a6287236f6ce2b97f9658baf64224b11ce2cd2729ffa579dc91ccc36069"
+    },
+    "data/cache/market/facts/CIK0001324424.json": {
+      "bytes": 3515785,
+      "sha256": "9750f86952d20e12f9c8a4d0516c37d4be37a5737e783897d61504b612fc3afe"
+    },
+    "data/cache/market/facts/CIK0001326160.json": {
+      "bytes": 5350120,
+      "sha256": "d4ba5f503c8ca958712e56729c5ef5620fe84e189f6bd3eec97d16e1659c28b5"
+    },
+    "data/cache/market/facts/CIK0001326801.json": {
+      "bytes": 2810958,
+      "sha256": "f8e539cea9d363752df2f9bb33078c19ae897ff7f34d49fe4d9a732d032b94f7"
+    },
+    "data/cache/market/facts/CIK0001327567.json": {
+      "bytes": 3223152,
+      "sha256": "a1e58d53a63189c6a2ff057acc503008366212e312d0eb429c0cdea613c5561c"
+    },
+    "data/cache/market/facts/CIK0001327811.json": {
+      "bytes": 3400335,
+      "sha256": "f3ab5b80cb55104226db9a2a3697a89d50956a3e4e4b88e8f74d8f2f87d9d6e5"
+    },
+    "data/cache/market/facts/CIK0001335258.json": {
+      "bytes": 3710199,
+      "sha256": "0562fdd0c89666b7854fe9f9cb7546158849b89470502f2259f3659f41e197c9"
+    },
+    "data/cache/market/facts/CIK0001336917.json": {
+      "bytes": 3233437,
+      "sha256": "577905685afc47a167371cf283003f07ffb46a562b49bdac9ff32a17c34444f7"
+    },
+    "data/cache/market/facts/CIK0001336920.json": {
+      "bytes": 4095747,
+      "sha256": "d9c65470cd9e859454f4753563d7567e7e0d59d700ca92156fee2b72e5a18ff0"
+    },
+    "data/cache/market/facts/CIK0001341439.json": {
+      "bytes": 3964639,
+      "sha256": "fe93b258bc0ba8f3076ddebb5d8bb91c46deaa1f7b06d2ff2e3eaed85fee8a63"
+    },
+    "data/cache/market/facts/CIK0001352010.json": {
+      "bytes": 2969076,
+      "sha256": "51517d0bdb018ec962de1d179e143cc460ef3e3b7d9e882d861281dff30548de"
+    },
+    "data/cache/market/facts/CIK0001364742.json": {
+      "bytes": 3755975,
+      "sha256": "a23441fcb996d7ea4f7290dced87bc7644542fa8b55977b388c20f9f2f6c3f8b"
+    },
+    "data/cache/market/facts/CIK0001365135.json": {
+      "bytes": 4185811,
+      "sha256": "7ae69ab41b5a3a3697af7ffab83f62c2e8b4cfa9f0b1597fe105c0f649f393cd"
+    },
+    "data/cache/market/facts/CIK0001370637.json": {
+      "bytes": 2626958,
+      "sha256": "f2fa649ea3b99ecd48386255ae45259b545549d51281f0a32f8b36036e14a3b8"
+    },
+    "data/cache/market/facts/CIK0001373715.json": {
+      "bytes": 3321069,
+      "sha256": "427e2a9a58b944b34e0c7bb9560fdb7183de326e4fa9d880b5957e3025a0687e"
+    },
+    "data/cache/market/facts/CIK0001374310.json": {
+      "bytes": 3915453,
+      "sha256": "8509c38505fa6b2a8032dff37ce349030cdfffb499075c3546fd9b4fcbcb1164"
+    },
+    "data/cache/market/facts/CIK0001375365.json": {
+      "bytes": 3656816,
+      "sha256": "604122b3f2f7cf4e7d1d0e1a8f0721d2127220622ac965226354af16ac593c7a"
+    },
+    "data/cache/market/facts/CIK0001383312.json": {
+      "bytes": 3713104,
+      "sha256": "d8bbb40eb99ba7d4f5e64ed90dd98038a7562398a95351f2d02227c3391db2bf"
+    },
+    "data/cache/market/facts/CIK0001385157.json": {
+      "bytes": 4013731,
+      "sha256": "4f4c8b4bb32a88b48045000e125c2311ab2f4037c10e678e97817dc1f6265b5b"
+    },
+    "data/cache/market/facts/CIK0001389170.json": {
+      "bytes": 3936153,
+      "sha256": "7e9329408950ebe51686c98904cda86840452a14dd5c0954790748cd18aa1d4e"
+    },
+    "data/cache/market/facts/CIK0001393311.json": {
+      "bytes": 3232282,
+      "sha256": "22d98c6a08bd115d1dd0238c430966b60f19d70e80d3ecdabca20bb1dba931ea"
+    },
+    "data/cache/market/facts/CIK0001393818.json": {
+      "bytes": 3558654,
+      "sha256": "87c3e84295dba99c9f8893e09ebd76248bc15aa9692b23512b856cd07b848106"
+    },
+    "data/cache/market/facts/CIK0001396009.json": {
+      "bytes": 5194233,
+      "sha256": "f21a0a7b057ed607b28fca5394bcb8bbbad4d1c1b2e59d059f24c6dc8593e14c"
+    },
+    "data/cache/market/facts/CIK0001397187.json": {
+      "bytes": 2968163,
+      "sha256": "89f7c4fd2ad8016bb521a2a2999da6515819d628d61ea81c773d838ba2addfaf"
+    },
+    "data/cache/market/facts/CIK0001402057.json": {
+      "bytes": 3072037,
+      "sha256": "b2af9df23455df5608379c082784d59870917207ff1b865024964232e1abd6b0"
+    },
+    "data/cache/market/facts/CIK0001403161.json": {
+      "bytes": 3693161,
+      "sha256": "ac85fe9b07ad93c9794908d5537c5ebe2f3551af882c3b84fba87bd1b0d76023"
+    },
+    "data/cache/market/facts/CIK0001403568.json": {
+      "bytes": 2561011,
+      "sha256": "4904f28b93f89c493d740358713ae783de71ee733f5e14c6d6291d09b930386e"
+    },
+    "data/cache/market/facts/CIK0001404912.json": {
+      "bytes": 3137791,
+      "sha256": "c6bd3dd63e650e74207841ab0c9a9f6f2c780e69c943cc5dbb5300e708885a6e"
+    },
+    "data/cache/market/facts/CIK0001408198.json": {
+      "bytes": 4190795,
+      "sha256": "aca20794f56b4262ca4fa85cbf2e62c953670abefcee8ed17d2a74d2288bc091"
+    },
+    "data/cache/market/facts/CIK0001410636.json": {
+      "bytes": 3937163,
+      "sha256": "4e6cceeeacd74fb03ced2b13209a913336a001826722cec211b9cd742db904af"
+    },
+    "data/cache/market/facts/CIK0001411494.json": {
+      "bytes": 3153944,
+      "sha256": "7022dae375981012120062a7f2e44be94efe5dbafa226ab45e99979d3ec359f7"
+    },
+    "data/cache/market/facts/CIK0001413329.json": {
+      "bytes": 4194730,
+      "sha256": "f58cd15a2dadd8202ce34e64dbba0b73ab8710032a0b52ea973cb241a6138709"
+    },
+    "data/cache/market/facts/CIK0001413447.json": {
+      "bytes": 2803742,
+      "sha256": "1993126ee402d59f6b21eaf43559a9b86dc6b62db080fc2d771542a89d0e4d86"
+    },
+    "data/cache/market/facts/CIK0001418135.json": {
+      "bytes": 5202323,
+      "sha256": "8508d47fed5d73c411d926c851c29d677244a5d13f3f51b2ea12da02e13a6e30"
+    },
+    "data/cache/market/facts/CIK0001419612.json": {
+      "bytes": 2854633,
+      "sha256": "faa413fd2a3a969b1ee8c8730a88de15b42a9340d442decff169b8131343875b"
+    },
+    "data/cache/market/facts/CIK0001442145.json": {
+      "bytes": 4767015,
+      "sha256": "0d742f95fa1dc7bc670e899eaa682eda2550dea9be39c5a822af934f2b32ab39"
+    },
+    "data/cache/market/facts/CIK0001463101.json": {
+      "bytes": 3175414,
+      "sha256": "36ff47ed471f1b56691220f9b3e344cc42529058e2736490b7ed2ccdd008d1f4"
+    },
+    "data/cache/market/facts/CIK0001466258.json": {
+      "bytes": 4422637,
+      "sha256": "de22dd94633abf600208e753e8143de51ee3c7f5962fec12b65a27171a2e2859"
+    },
+    "data/cache/market/facts/CIK0001467373.json": {
+      "bytes": 4491185,
+      "sha256": "83258e85f0e5ef6d55fe62cb43365d5bb764c3eb0786f05c13c57becd99d5fd8"
+    },
+    "data/cache/market/facts/CIK0001467858.json": {
+      "bytes": 3661164,
+      "sha256": "e62161d8f058c3b37c42fd90f779e6bf9945a54c71e384e3e6a3ddab68fc6c49"
+    },
+    "data/cache/market/facts/CIK0001474735.json": {
+      "bytes": 3560797,
+      "sha256": "b1dfa4d14c2e3dc30589fcfb096903c3f869b867a38b28a3cf8aa5057c1ea9e3"
+    },
+    "data/cache/market/facts/CIK0001478242.json": {
+      "bytes": 3257482,
+      "sha256": "3b9e8281bf95caea639823eb1308ea0eaffa9262b5b0a1ddb2efd4824830bdb1"
+    },
+    "data/cache/market/facts/CIK0001489393.json": {
+      "bytes": 3851198,
+      "sha256": "a7dccdac1a57250e0f11f25532bee770d3e726c838b056337e6e385d8fc32cc5"
+    },
+    "data/cache/market/facts/CIK0001501585.json": {
+      "bytes": 3050359,
+      "sha256": "09121cdf98f002a6e7d6a9049eb5f8061e5b0ec5e16e158c89eea09f193738f8"
+    },
+    "data/cache/market/facts/CIK0001506307.json": {
+      "bytes": 3891420,
+      "sha256": "5ed99f3559ea50200ac7c0d1302ee5e42c8e16a47be5839802df893577f475f3"
+    },
+    "data/cache/market/facts/CIK0001510295.json": {
+      "bytes": 4320884,
+      "sha256": "b70c0bdd5687638ae19151d8d52cf18ffac7f4c9af124e7e48e0ba1ae6779027"
+    },
+    "data/cache/market/facts/CIK0001513761.json": {
+      "bytes": 2737354,
+      "sha256": "1f27ce5be4f0a30dd72a3a2865f022a1a92f585cc512ad533544224b3f3b0fbf"
+    },
+    "data/cache/market/facts/CIK0001519751.json": {
+      "bytes": 3430925,
+      "sha256": "0508de10970d0574f27925144cab94c3ed882c15b9b54c8db7695a64de9a530f"
+    },
+    "data/cache/market/facts/CIK0001521332.json": {
+      "bytes": 4706686,
+      "sha256": "44383c5cca03ff214c59dd69ef200cde9206f70dc382860df4ee6fc4dfe2e475"
+    },
+    "data/cache/market/facts/CIK0001524472.json": {
+      "bytes": 4017441,
+      "sha256": "9c8d47831be36e140ebd9dc9e987f4dd3f1b81ef8668e4a01427338fc029df4b"
+    },
+    "data/cache/market/facts/CIK0001534701.json": {
+      "bytes": 3731794,
+      "sha256": "02eb06ab4e8ee39f1e46400ead103eeee7f158ca19a0ae956e749430498c97a8"
+    },
+    "data/cache/market/facts/CIK0001535527.json": {
+      "bytes": 2036975,
+      "sha256": "548a35b1b41837c602b93c13d7d3b7ede62aef1ed15a943f543aa00aafd82ed8"
+    },
+    "data/cache/market/facts/CIK0001539838.json": {
+      "bytes": 3636040,
+      "sha256": "c879b269a1a2e3efc3e97bc4b34537ac9fa5bb7656839cd6f32989d3a3e16ab2"
+    },
+    "data/cache/market/facts/CIK0001543151.json": {
+      "bytes": 2189366,
+      "sha256": "0bab135a40ee6e9c564e1eab82b9951bce782bdaa4cb13eacdc091f251ed8529"
+    },
+    "data/cache/market/facts/CIK0001551152.json": {
+      "bytes": 3162384,
+      "sha256": "6ec0b9f0faeeb8ec745ed192956acb87604fe695b36755173727c0c789411ff6"
+    },
+    "data/cache/market/facts/CIK0001551182.json": {
+      "bytes": 2977595,
+      "sha256": "c1ef3cbb7cc1226ff23bdd5c364f0923c23121844efb9d82d188fe2a667b2761"
+    },
+    "data/cache/market/facts/CIK0001555280.json": {
+      "bytes": 3591472,
+      "sha256": "fa87cafa44b96542d8061589094bc996446f7bd26bdf86c98ef75b2bec4f70c1"
+    },
+    "data/cache/market/facts/CIK0001559720.json": {
+      "bytes": 1316924,
+      "sha256": "84c3ff1f4d1c2a59b9ec83e7712f507ba202df8dab48dabd673a7856a5795b28"
+    },
+    "data/cache/market/facts/CIK0001564708.json": {
+      "bytes": 3181638,
+      "sha256": "81055c4a271aa44e32c168a8a192bf36523370e4128d0c8805420488dfe194be"
+    },
+    "data/cache/market/facts/CIK0001571949.json": {
+      "bytes": 3696470,
+      "sha256": "537ef6bf0b7098c4bb43052d4f1b0d1ee9a1e8b07a7a7fdf2d969482cecc6bf6"
+    },
+    "data/cache/market/facts/CIK0001571996.json": {
+      "bytes": 3564875,
+      "sha256": "6e91eb4af5e3e0bd3885e0d93f3590846e6f78a14c6403138d171f762fe9160d"
+    },
+    "data/cache/market/facts/CIK0001579241.json": {
+      "bytes": 2963649,
+      "sha256": "c20f19d1f86a5b090d2b6aaea7535d73d798313b49a695deafd630e85d2cc704"
+    },
+    "data/cache/market/facts/CIK0001585364.json": {
+      "bytes": 4022192,
+      "sha256": "1c1c72780db81ad2908ba3605debc00cd86059b725077c3f56e974e8910525c7"
+    },
+    "data/cache/market/facts/CIK0001585689.json": {
+      "bytes": 3186109,
+      "sha256": "c27897718118767822c0a30ce049d6d8bdc207543270beb95df541b02bec3dd1"
+    },
+    "data/cache/market/facts/CIK0001590895.json": {
+      "bytes": 2788315,
+      "sha256": "66343bf45615b7d74dee1c20069fe3bc4897c9708f87a5f8401ccfe2f4e7e4a5"
+    },
+    "data/cache/market/facts/CIK0001590955.json": {
+      "bytes": 2391465,
+      "sha256": "1349735a7d6fd6b36ccdf1eec5766623d622b5c83742e9bc82121fbef10984cf"
+    },
+    "data/cache/market/facts/CIK0001596532.json": {
+      "bytes": 3054807,
+      "sha256": "3c6e88dae7c6ee8891f2c4eacdfff23599876320021bb2c568754ace3015a457"
+    },
+    "data/cache/market/facts/CIK0001601046.json": {
+      "bytes": 3516936,
+      "sha256": "fc20f41fcc4d4de7f2e33ed60fcffa45e3da2e4f2222876522fbe5e9eed35b51"
+    },
+    "data/cache/market/facts/CIK0001601712.json": {
+      "bytes": 2817391,
+      "sha256": "b56b3494241ae4242ec00997634ea336e3012880022e4205bfd5f265e7718dfb"
+    },
+    "data/cache/market/facts/CIK0001609711.json": {
+      "bytes": 2381678,
+      "sha256": "7b92f306f816554dc29ebd98595e8546b58223893a6cab1353eb5602c332baf2"
+    },
+    "data/cache/market/facts/CIK0001613103.json": {
+      "bytes": 3294573,
+      "sha256": "87e2fbd1578b7a4558bc13b580d4e22603bc8c52cf4807ff7cefddd3ca3a4619"
+    },
+    "data/cache/market/facts/CIK0001633917.json": {
+      "bytes": 3160121,
+      "sha256": "629b6b2b1214630c1da3bff44fb1edf7187d3f61c97ece88d10982fecf3843e1"
+    },
+    "data/cache/market/facts/CIK0001637459.json": {
+      "bytes": 3477866,
+      "sha256": "0f08734d95cc07e9bd0c1869a2307448ed8c0bdd1a74f53e6e4267607231b4de"
+    },
+    "data/cache/market/facts/CIK0001645590.json": {
+      "bytes": 3535948,
+      "sha256": "e2800dcac4b3530c289f7494e3fcf9be38378fba1ef9172483f50976ae0568d1"
+    },
+    "data/cache/market/facts/CIK0001652044.json": {
+      "bytes": 3251685,
+      "sha256": "e4b7685f57b8d6fc9be74c23dc891dfd81de5716d0551338914385fa11bf43a6"
+    },
+    "data/cache/market/facts/CIK0001659166.json": {
+      "bytes": 2570593,
+      "sha256": "1f3171bbb098c949b52fbf53a65e476d349ef85d60f1b12b4fc4f722e072184e"
+    },
+    "data/cache/market/facts/CIK0001666700.json": {
+      "bytes": 3268789,
+      "sha256": "6378506e1f207a8d0ee88b63280497130963c84d2f72277f7d7c526e50798613"
+    },
+    "data/cache/market/facts/CIK0001679273.json": {
+      "bytes": 2323490,
+      "sha256": "035e2696163c810feaf0d0481d75723992a2c64d4ce19cc17ca8ed053f45c9d6"
+    },
+    "data/cache/market/facts/CIK0001681459.json": {
+      "bytes": 2962618,
+      "sha256": "864ac57ecdd7709ba2543c336b9d872cf81a6d7e34dc41fe4fd5c076267ce232"
+    },
+    "data/cache/market/facts/CIK0001682852.json": {
+      "bytes": 1922442,
+      "sha256": "bd7e019c7861dc6435c40fd42f45394902666dbc1532f2d71437bbc6620d4888"
+    },
+    "data/cache/market/facts/CIK0001687229.json": {
+      "bytes": 2566603,
+      "sha256": "349827a7959d269875e7c15f3f122dc6d84e88264fc063cd03e2a3357e975f76"
+    },
+    "data/cache/market/facts/CIK0001688568.json": {
+      "bytes": 3220003,
+      "sha256": "0c149d2ce635cad61bf74f1f31f6d8630a314ec5b6a9c25fe4089305450fde4b"
+    },
+    "data/cache/market/facts/CIK0001692819.json": {
+      "bytes": 2648683,
+      "sha256": "4d2345d460a729356565747520cc82ee318f4e33f0525eb8d98f0a906d257308"
+    },
+    "data/cache/market/facts/CIK0001699150.json": {
+      "bytes": 2677658,
+      "sha256": "5b52a2c88f1aae1e9d12cb551ede19f92fc59581267c82b30528a2c3141a0ba9"
+    },
+    "data/cache/market/facts/CIK0001701605.json": {
+      "bytes": 2236693,
+      "sha256": "847066a66b2d2f5ae769dcb854315a70b9539c4075df62f4088bb29634572d19"
+    },
+    "data/cache/market/facts/CIK0001705696.json": {
+      "bytes": 1804005,
+      "sha256": "cddf7b29d411f9c678bbfcc8c4999e3b085117ad5591a6acea037c9e1c4e8e2d"
+    },
+    "data/cache/market/facts/CIK0001707925.json": {
+      "bytes": 2275222,
+      "sha256": "faeccf860ecf8f18af89c7f059191b0aa900d00645f1a0168b8511b1cbbe1b9f"
+    },
+    "data/cache/market/facts/CIK0001711269.json": {
+      "bytes": 2092477,
+      "sha256": "307342a0a7d889af23eae44a88cfb33e984796cc11320de68af7f078da1c46e2"
+    },
+    "data/cache/market/facts/CIK0001730168.json": {
+      "bytes": 2351559,
+      "sha256": "3bdb6644c12addf1e63c4dc861008d7804fbf3d3f5aa6eb9b97f72c0e89a7adf"
+    },
+    "data/cache/market/facts/CIK0001739940.json": {
+      "bytes": 1992871,
+      "sha256": "2e6c78570c378432a9447c8fd21829962747fd7df221af96a5c30f06a99ecc82"
+    },
+    "data/cache/market/facts/CIK0001744489.json": {
+      "bytes": 2628116,
+      "sha256": "e1ec77cdb22f421ebc1d9c03c4a46526ad642a668682e50a9e8cdf262c81b210"
+    },
+    "data/cache/market/facts/CIK0001748790.json": {
+      "bytes": 2312088,
+      "sha256": "a417158eabc91330eac86336f6fc81d9c31e9880d4e7e6adc4e5280c653ca5f4"
+    },
+    "data/cache/market/facts/CIK0001751788.json": {
+      "bytes": 2673465,
+      "sha256": "1c64351d4eafc2c9595fbef8317df11583f0fb0271763186cf6eb1f2ce92195f"
+    },
+    "data/cache/market/facts/CIK0001754301.json": {
+      "bytes": 1530003,
+      "sha256": "b7642e9635c53c3956992b620e19be8393d79e7e7b74d8b4ee71a12ab051797d"
+    },
+    "data/cache/market/facts/CIK0001755672.json": {
+      "bytes": 2238901,
+      "sha256": "29df523b3f9c34c435943423a4806d85ab9c2d72173e12c3c087a25406c35923"
+    },
+    "data/cache/market/facts/CIK0001757898.json": {
+      "bytes": 2332032,
+      "sha256": "31662bb2d28f49164fa3547e04a1031902a5f81754718dc53cfdb59c6f5d9194"
+    },
+    "data/cache/market/facts/CIK0001770450.json": {
+      "bytes": 2463449,
+      "sha256": "a2b53e220aaf50eddd76a9cee40adac2c05eb81d5dc2f25699050219286b148d"
+    },
+    "data/cache/market/facts/CIK0001781335.json": {
+      "bytes": 1913902,
+      "sha256": "e1ef2765cab170993e8edeab60c457a6bedd8e650f28562ad6897a1a5f905072"
+    },
+    "data/cache/market/facts/CIK0001783180.json": {
+      "bytes": 2014322,
+      "sha256": "29bbfcd8eeb00a5f1cdbb1dcc87a23b8a9fd5e19327297a2c9cb044aa61842ef"
+    },
+    "data/cache/market/facts/CIK0001786842.json": {
+      "bytes": 1519636,
+      "sha256": "fc912ace24dc7590d54292d05b1cc437137283a8c9ece47a3f2b42e05ceca22a"
+    },
+    "data/cache/market/facts/CIK0001792044.json": {
+      "bytes": 1707604,
+      "sha256": "d604630f1fd66ec4129e97525f8d1bfe5de16dd94505b2570550e07ac6e6af2f"
+    },
+    "data/cache/market/facts/CIK0001792789.json": {
+      "bytes": 1449125,
+      "sha256": "7d0e4e8f4132bbe2a2546386b03cd778b93274953f56271152e616f55da42aab"
+    },
+    "data/cache/market/facts/CIK0001811074.json": {
+      "bytes": 1166352,
+      "sha256": "e2b97277647fb13e21caa8e160a784b61d87789d29f0228e1de2f5c7c1dc4a4b"
+    },
+    "data/cache/market/facts/CIK0001821825.json": {
+      "bytes": 1433558,
+      "sha256": "081964ef1dd2f25c65305f2f1e79c9c9794f0c2b3c26eb3244a53364f79d8b1c"
+    },
+    "data/cache/market/facts/CIK0001841666.json": {
+      "bytes": 1480669,
+      "sha256": "edbdd61cba1d64adb82269d6e2a1851b9261f1c1108f2ee69d381bd698aa81ca"
+    },
+    "data/cache/market/facts/CIK0001858681.json": {
+      "bytes": 1492654,
+      "sha256": "e6d998d9788801fc40eae6c336b242cd4cee7cc12f6f026387eed1ab7a7ef325"
+    },
+    "data/cache/market/facts/CIK0001868275.json": {
+      "bytes": 1466762,
+      "sha256": "a8687375ee9f368b8d024f1541f8aafbb4f082c1f0b27dfea8abf79fa7e16a08"
+    },
+    "data/cache/market/facts/CIK0001932393.json": {
+      "bytes": 1286276,
+      "sha256": "5941140207ff0fc3427a9a31b20115cee6ca7eb8b3dac715a2b95af4d7e2183b"
+    },
+    "data/cache/market/facts/CIK0001964738.json": {
+      "bytes": 609726,
+      "sha256": "62fa8ee4e1bd0491b659de7264c460b846a48671c863abfc766aa5ca2d22e91c"
+    },
+    "data/cache/market/facts/CIK0001967680.json": {
+      "bytes": 685564,
+      "sha256": "cea924f6c24f5a777d601a032963b4199cffa50c351b153b4d1ccb88eff75c10"
+    },
+    "data/cache/market/facts/CIK0001973266.json": {
+      "bytes": 958787,
+      "sha256": "21101e992bc50c84b4a02bd6fc2249dedefa45880035c0c72ec4a271969b7d38"
+    },
+    "data/cache/market/facts/CIK0001996810.json": {
+      "bytes": 780393,
+      "sha256": "1f824563aae3bc13d97f82cb379cf644d9bdc2c1e10fa12493f7dfb626cbdfce"
+    },
+    "data/cache/market/facts/CIK0001996862.json": {
+      "bytes": 939328,
+      "sha256": "b7cb9530f0308a00f633c18b8ebc9b5e333a08a5e51fe86bc9b346eb995c023e"
+    },
+    "data/cache/market/facts/CIK0002005951.json": {
+      "bytes": 660117,
+      "sha256": "57083577580c73207de12a9ec4d1403cf48d53f8142202e548a1bf1ab84d6325"
+    },
+    "data/cache/market/facts/CIK0002012383.json": {
+      "bytes": 646487,
+      "sha256": "433252efcac82512f7ddea1f332d5ad9f8946a6cca98c85c2db11fc6c3caff94"
+    },
+    "data/cache/market/ff3.zip": {
+      "bytes": 178326,
+      "sha256": "96c23b88e651cbfff3740a53f8225e59ee39893371e96385a1d8125ec2cd9c89"
+    },
+    "data/cache/market/ff5.zip": {
+      "bytes": 150745,
+      "sha256": "29ab4cd571e8bf181e2ec4146223f086bd335a74c42890bfdef51b966fa7e69e"
+    },
+    "data/cache/market/loughran_mcdonald.csv": {
+      "bytes": 8878404,
+      "sha256": "eb09382ee829f60c1f4cec990b8d83c0bacbae49a96f91d7d9e80c7229d2f723"
+    },
+    "data/cache/market/momentum.zip": {
+      "bytes": 85436,
+      "sha256": "f85df2c620ed02244006c06f6f69d04f745265a2dcc6464ff840faf30e017b41"
+    },
+    "data/interim/aligned_events.parquet": {
+      "bytes": 200292,
+      "sha256": "6e32aac557161a263ac4ac228cdfdc2090ac8c1171bfa7fc73701da57551f832"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/000000.npz": {
+      "bytes": 7420720,
+      "sha256": "666e2393d6428c0b4012ffc3c5a535d5c2a0e613d5a8129a65e7ecbd61228179"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/000128.npz": {
+      "bytes": 7242424,
+      "sha256": "1ef7dfbca996f54f3519bb85aea10ffe7faf0ba0281fe05857333c84084e98ba"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/000256.npz": {
+      "bytes": 7327932,
+      "sha256": "cef773fe19542250c6b7fea9acf01e566349492d6173e59f8cf45a0aaea429ab"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/000384.npz": {
+      "bytes": 7447308,
+      "sha256": "181df25e16dd1a9a1079779f7d517cc92444cc4413d520ac3d7dacf81dd76e4f"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/000512.npz": {
+      "bytes": 7273192,
+      "sha256": "30498df01686b3847bfd1a7014143661527478a00084bf5c7e47d7afe9349b6d"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/000640.npz": {
+      "bytes": 7045360,
+      "sha256": "66df41ff0ce392d8a60f7d2f0870530b933b64e4a6b282ae457df84a8f008190"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/000768.npz": {
+      "bytes": 6772712,
+      "sha256": "f02d389cf3fc78b018ae128a7ea1bd661462c376f3f7ddca214947aa55520afd"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/000896.npz": {
+      "bytes": 6849348,
+      "sha256": "70340d9966423fb97ad727d94a04a89ddec94698d10268c98a69c9686b491a00"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/001024.npz": {
+      "bytes": 7016696,
+      "sha256": "8849d1023976660177f67b4c7054bc09ea14415fc93ebbeb9d8bf646dd36836a"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/001152.npz": {
+      "bytes": 6865500,
+      "sha256": "8da184a3720576c046d9bc6f39502e6c18995cb771c5d379f676e6224d2b47a6"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/001280.npz": {
+      "bytes": 6874884,
+      "sha256": "4b798d2ae11bf53e49ab2cfe41df9b093df61367f2a677cad12fddac6585a98d"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/001408.npz": {
+      "bytes": 6785224,
+      "sha256": "7b0d0b5246d9d235d6e3f2dc5fbd6c62b6e32acb8f9566a1655616d576a4e5ad"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/001536.npz": {
+      "bytes": 7318548,
+      "sha256": "75d39bed17c0ec7e653e8d7c7fcf2a036a3711761fa47fc0fbafd314c30acbb2"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/001664.npz": {
+      "bytes": 7234604,
+      "sha256": "c5f93a2d716f18996527c6f1d5dcec07150ac55e2b85bbbc088be21ba7b60f9a"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/001792.npz": {
+      "bytes": 7162660,
+      "sha256": "3569f748f7dc1a2df2d126aa82592c82b89f5c34ca89b6c72494b8bcf4e1e295"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/001920.npz": {
+      "bytes": 6887396,
+      "sha256": "e49ff293cff5e826de65725adeded0d0379d6ccc55fbb196f6dbaf38982adb5a"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/002048.npz": {
+      "bytes": 7388928,
+      "sha256": "d0324c4026dc4f3ad6229082bf14407cf4946f7e0f4f7ecd0eb376134c804fda"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/002176.npz": {
+      "bytes": 7595888,
+      "sha256": "9eb6bc2fb46e65df8a731e1ae0bf7872d9be3f2a2cb91ef64076f71fbfa59a6e"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/002304.npz": {
+      "bytes": 7338880,
+      "sha256": "6778ce97cea6f3e477d95778ef7605673eaee1a7137c8559ead25b96ce58fa08"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/002432.npz": {
+      "bytes": 7312292,
+      "sha256": "b4a76839d3c092824962ee6dd5dbf089aa271724c74ebff0006a024aa2551edf"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/002560.npz": {
+      "bytes": 7426976,
+      "sha256": "f45eba4b23e7e03f2518b2a5b855a69c7720a1578cc12c55cc32c44512fa2549"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/002688.npz": {
+      "bytes": 7184556,
+      "sha256": "b504a1a7626432e5951c55f855108793232ed7fe9ed4a571baa3663f0b7521da"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/002816.npz": {
+      "bytes": 6978108,
+      "sha256": "cad90ca5738e97a41a318c84019b26f8eaf453b877223f39feba86330ddf7894"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/002944.npz": {
+      "bytes": 6868116,
+      "sha256": "50a4d8d0b133c0c3da18e5687ea16fa51cb75c9eebc4dd864de0087103e7dba6"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/003072.npz": {
+      "bytes": 7073000,
+      "sha256": "e98ac7cae978af0d567df389cdf701ee9fde09e99c24d1cf2f9f33f70fbcd86e"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/003200.npz": {
+      "bytes": 7400388,
+      "sha256": "53f426dfa3e0ee9606e3fa6b536506e32aaa1327abfe7c1d7a61ae5daabc5c0f"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/003328.npz": {
+      "bytes": 6935880,
+      "sha256": "9f164e401126268d9309b14da7debf22c6d3158202c7dd277c61a9a7d9de830f"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/003456.npz": {
+      "bytes": 6893652,
+      "sha256": "7b7ae40edae8633b00b4701d65d6315337090676f623014cd396d878a8f207fd"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/003584.npz": {
+      "bytes": 7088640,
+      "sha256": "ddfc36e7af81fb9b8e98aef40dd30f8c92f09c8c37595bcd18e4238ed1230748"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/003712.npz": {
+      "bytes": 7308112,
+      "sha256": "5f92bb3a7d5af00c964a02f3f313081241f02641f329e988d03008604eb1c11f"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/003840.npz": {
+      "bytes": 7015644,
+      "sha256": "783fb23815b5e8da4f4fe69688db1c319e12f7759ee9b6c52f00fbd7343f207a"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/003968.npz": {
+      "bytes": 7048488,
+      "sha256": "b21ecddd93bbbd321f1ca40b2c6d7d1c5a81b4175f6deb17b4b273f192275298"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/004096.npz": {
+      "bytes": 7051104,
+      "sha256": "f860077eb2aee6ff9bc9cb68368df1d16b3579ec5fb9c088515238761c8e91ec"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/004224.npz": {
+      "bytes": 7375364,
+      "sha256": "7acfd35b7962eba1e37570a1dfb13f345f6666c07eedffd9f0c9be5c75e535e8"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/004352.npz": {
+      "bytes": 7314368,
+      "sha256": "5785bd56da0f55b6b1ce861d90a12fe48cf7875ed3fdbc8ef90100605bca7184"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/004480.npz": {
+      "bytes": 7110536,
+      "sha256": "1da53a029061603d8be3c0a926efa16e2df824fb165e955c23106af7767ce2f7"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/004608.npz": {
+      "bytes": 7111048,
+      "sha256": "c0cf8aece7854b9d835e3fc304ce8ce61a77eba7060e73a02dcd72f0aa32f18f"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/004736.npz": {
+      "bytes": 7448872,
+      "sha256": "f9bc990e5a3f5651d39c8843785c20f00979f4b1b985ac12e5f0ffce647ebd46"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/004864.npz": {
+      "bytes": 6907728,
+      "sha256": "08ada53b9f978820b0c6a4a50df487dcfcd1f369c0220faeb92e95904c9f26e1"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/004992.npz": {
+      "bytes": 6744560,
+      "sha256": "d2499cfc3640fef23c0152af430dd0045edcdb5d9ea9382c6cf4649a14f42ef4"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/005120.npz": {
+      "bytes": 6872808,
+      "sha256": "469ea45d030a4b6dcfd80050dd4d1a394a98f1ab2715aa01ff95e38094468fe3"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/005248.npz": {
+      "bytes": 7203324,
+      "sha256": "dd279a392b54d5604c7dddad840555d3b8738d335640c835a17fffd87cb22ccb"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/005376.npz": {
+      "bytes": 6881140,
+      "sha256": "90c6d5cdc2edf9eead563ffec066f379c4767343873e165264eacef6ff241de3"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/005504.npz": {
+      "bytes": 6771148,
+      "sha256": "7273b7594c799abecadd4658bdd3b61693c1adb0844416824c217ae2310d57be"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/005632.npz": {
+      "bytes": 6972904,
+      "sha256": "64c21f925486735de0db397195ba988c61ca93f194ed9a490cb37be66ab68d0e"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/005760.npz": {
+      "bytes": 7197068,
+      "sha256": "c8fd0cd65a40b43bc4326ab2fd71e64d4cf791d7005785361982deabbb6a16de"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/005888.npz": {
+      "bytes": 7020336,
+      "sha256": "4dc8ff635a4ab0906428a01a57e067364424ef274d8d7415e434850316b0689e"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/006016.npz": {
+      "bytes": 6658540,
+      "sha256": "b200ecfa238a8e5eabde9b371437ab6c394de28bbcecd01fe11d9feebb393734"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/006144.npz": {
+      "bytes": 7115228,
+      "sha256": "d3887e23e78d25c8bcd6cd1cfabd70f6a5c8a49ed741d1944dd14a406477bf88"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/006272.npz": {
+      "bytes": 7279960,
+      "sha256": "fba633608f9d8c0d4c886b00eae45b571e126edd7d83773e00dd4619211a903c"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/006400.npz": {
+      "bytes": 7316984,
+      "sha256": "8a03c17c785f674bc2f9495df07d715339ae3d2552edabb2772a1e7ac31d10bb"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/006528.npz": {
+      "bytes": 7193428,
+      "sha256": "51cc134e6fe0f311ea98aece893ffe6041bfa55822a2cb43e796562e329bad53"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/006656.npz": {
+      "bytes": 7040156,
+      "sha256": "9963362efbfee1e94be1a31998677b3809dce1815dc2d153599e85bdd382f82b"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/006784.npz": {
+      "bytes": 7018772,
+      "sha256": "5685e98e103ee33776544def3435bce962eb22b2ef3950f4318413823f8204a4"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/006912.npz": {
+      "bytes": 6762276,
+      "sha256": "490eeac290a4dd037582ef979de5e0590d79116028f3ae0821728c0566bbec2a"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/007040.npz": {
+      "bytes": 6574084,
+      "sha256": "6c1a9f37ee50203c7080046f27e5d28c072b18839ebd120f150e098991770d1b"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/007168.npz": {
+      "bytes": 6952572,
+      "sha256": "084348622cc3c7cd5f9e05eb53297a7d01a31332087b8a5e6579db055d498bda"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/007296.npz": {
+      "bytes": 7090716,
+      "sha256": "a3b4933710be91e73fe4e772650169584deb78478d36c55a4700d16c6a3ce3f3"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/007424.npz": {
+      "bytes": 6915036,
+      "sha256": "ef0a1f493b3f6e1ecfe1fa2662fced6c8d8d19f0b4a7438c3c00fea5ec91d28f"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/007552.npz": {
+      "bytes": 6746124,
+      "sha256": "898f92389467240fb2680bf013455e68f57a165daeec7f54c67e440710d4392c"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/007680.npz": {
+      "bytes": 7113664,
+      "sha256": "0cec7f795e389b42b6f69df1b74b0b5b33753d52aa4f047902bb6e4d84b9e083"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/007808.npz": {
+      "bytes": 7043284,
+      "sha256": "8fa0f030646dca9bce1e0ca074658558b46da5073d363d3faedada2ffcb27adf"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/007936.npz": {
+      "bytes": 7068820,
+      "sha256": "8b67866f80d5a0f589da23e9ab1ad0c06318aec806b88b7a97f72590d2d458ec"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/008064.npz": {
+      "bytes": 6843092,
+      "sha256": "bcc85ee825e18052165779380639a4032010e952f1317cf5689dc5e44c694007"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/008192.npz": {
+      "bytes": 6966648,
+      "sha256": "dbb998b6e24f56c205854a73b62d12dddb23376a59d135d8817a431be5b5753c"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/008320.npz": {
+      "bytes": 7444180,
+      "sha256": "7fa5f1c2bffcfdb812a5e93c50041dea42137cd8790ab11ba7baf8ba46cffcd1"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/008448.npz": {
+      "bytes": 7062564,
+      "sha256": "f36d90091ee7d4d825dae664d7935b1db34f67375a65ca85465b71f4a99a0d17"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/008576.npz": {
+      "bytes": 6971340,
+      "sha256": "aceaa172d651f8dc290bdaa526ebe51ea9bedea33d27b723c45da7be2b618670"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/008704.npz": {
+      "bytes": 7357648,
+      "sha256": "4b2f249545b244e7c99f926b561ff1949bb334a61e9f2f1313e3f71e08a03c24"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/008832.npz": {
+      "bytes": 7065692,
+      "sha256": "4d7ad02db57b22d5455fe163e4920823e4bcff7d56a0925ad5aaff8055d6f23a"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/008960.npz": {
+      "bytes": 6974468,
+      "sha256": "0f79d162f6a82d9d57fd06a020b37ba51837094730ba1006f03c4ab3635a2aea"
+    },
+    "data/interim/chunks/f6417c6c5cb9023119f4/009088.npz": {
+      "bytes": 6308348,
+      "sha256": "a11e92713b70e12826c211738ca9a6d7e73fbc110e3420bd98c9876de5b2451a"
+    },
+    "data/interim/embeddings_bge.npz": {
+      "bytes": 57251178,
+      "sha256": "d3c1ed285d383ed5f7f36d6b7f1df0467b43f75f7195ec2e41663ce7132851d7"
+    },
+    "data/interim/gpu_run.json": {
+      "bytes": 6193,
+      "sha256": "db35f0f14a9f7a80f81b2cafabf0813caa8e091af256235eb34b8326c1b35c79"
+    },
+    "data/interim/sentiment_finbert.parquet": {
+      "bytes": 252838,
+      "sha256": "ed15aad69a24a58abb1831ba942476677674cff1fb1f7d0e3f85cf3a356295da"
+    },
+    "data/interim/transcript_sections.parquet": {
+      "bytes": 158721299,
+      "sha256": "52af3d3f68557127e92d1885690e80dde580dc2c8d580c7fbc0679844282d547"
+    },
+    "data/market/ff3.parquet": {
+      "bytes": 27249,
+      "sha256": "2d846a2cde9966f9a6daab0f754cd0b00d8ecc0f21f69e353e9305f5159c3a0c"
+    },
+    "data/market/ff5_mom.parquet": {
+      "bytes": 39297,
+      "sha256": "80bd04d6a2e02307104ea76f8b6d7b1231ce78da3cac29020f2df17490b7900b"
+    },
+    "data/market/issuer_metadata.parquet": {
+      "bytes": 103857,
+      "sha256": "d44c07c261a5ca71eedbff31a67f82023d1a62242158633fd1d3ffe5de47d7ff"
+    },
+    "data/market/prices.parquet": {
+      "bytes": 12760854,
+      "sha256": "d0343551574d230ffc2c8213cb72a85953be58263cc5f4e3fcbf23e8008963a1"
+    },
+    "data/raw/transcripts_2021_2025.parquet": {
+      "bytes": 322733773,
+      "sha256": "16bcf158e58fa8d7aa18896a8c7ca0551db09b809ac00ea24d7a8c4738ef3a44"
+    }
+  },
+  "source": {
+    "requirements-cpu.txt": {
+      "bytes": 345,
+      "sha256": "a27c1179989b4102393c9af8be469979d89358e0c613433389c3a1354e7d6daf"
+    },
+    "run_rebuild.sh": {
+      "bytes": 136,
+      "sha256": "737eba3920b5a291c0d81bea8e55820a740d30d0f34af4827bda4b93fa5d3c2a"
+    },
+    "src/01_fetch_data.py": {
+      "bytes": 2823,
+      "sha256": "d186dd95e82a882110efefe588ce415323ea34c04a4fd2c73aaa946f2177eeaf"
+    },
+    "src/02_align_and_embed.py": {
+      "bytes": 16216,
+      "sha256": "dfdf8c1fc9d8f15c2ef7a0db64a2526c69272251a76660cd897528116c44f21d"
+    },
+    "src/03_fetch_market.py": {
+      "bytes": 13072,
+      "sha256": "5e8433469cb178e855c980d53694a29baf4bf5fd8bc7d97efee003b91adc8d02"
+    },
+    "src/04_sparse_narrative_sae.py": {
+      "bytes": 27872,
+      "sha256": "9f286659713577b22f7243833f72818f616ddbc7ee8e43994fd28ddf88f04576"
+    },
+    "src/05_network_diffusion.py": {
+      "bytes": 14373,
+      "sha256": "5ae5ed2095e8102c470b4fa25579cf17b6c578c98e4de1839a51694694e4e0e0"
+    },
+    "src/06_build_panel.py": {
+      "bytes": 17316,
+      "sha256": "0a0a48a4dd0052698459890e7b9b4bb35cf493984475b45859f8d28e696d9af8"
+    },
+    "src/07_causal_models.py": {
+      "bytes": 17477,
+      "sha256": "6cd653531b2e999f007dad30374634db888b4bd338b6697887ec1ea125db0329"
+    },
+    "src/08_robustness_plots.py": {
+      "bytes": 38125,
+      "sha256": "8bfbb622f6aa99dd90c29c9388dc38603a2ca4262e988701a9a6a2876ada508c"
+    },
+    "src/cpu_events.py": {
+      "bytes": 4302,
+      "sha256": "3ef2038d3e70f9eeb8c831205d709ca38185396a8fb74c66221a8fdcc43a89f5"
+    },
+    "src/rebuild_common.py": {
+      "bytes": 931,
+      "sha256": "c6d0dc0fa3616f62596df0d47931ac0c2b586b9a7b69bb9f8d300eb308d05b1e"
+    },
+    "src/sec_fundamentals.py": {
+      "bytes": 10128,
+      "sha256": "e81fdd45c7e45e897fa6a6cc5b84026d483026585c347b256757056399c2c598"
+    },
+    "src/verify_gpu_outputs.py": {
+      "bytes": 4225,
+      "sha256": "3db81050ac1cbd4564f35c18cc4b375987352c82d29de359625fd442cc755587"
+    },
+    "src/verify_rebuild_outputs.py": {
+      "bytes": 18807,
+      "sha256": "2e89c8058d3356f261bfbf6c763f106caf5e38dfe5dbe746a2780f8b012e9958"
+    }
+  },
+  "artifacts": {
+    "chatgpt_issuer_windows.parquet": {
+      "bytes": 131792,
+      "sha256": "270efc429338bd16204d6c791087ae4ab8fd6dc664d9744ad0eefd81325edf6e"
+    },
+    "diffusion_features.parquet": {
+      "bytes": 538167,
+      "sha256": "1cae2a48bccec5909ca642fc9d191dadc6c6fa4c0bed00e3bf90824458d73c0d"
+    },
+    "events_audit.parquet": {
+      "bytes": 300591,
+      "sha256": "4e9e1e2c2e94d415e6f40a9a2905419aba6dd3000f96e2b84b9a190be22e570b"
+    },
+    "figures/figure_1_pipeline.pdf": {
+      "bytes": 48783,
+      "sha256": "ef4ec1273c81f999cb2713803ec034430531560263c27abd06f9b7e76e662cca"
+    },
+    "figures/figure_1_pipeline.png": {
+      "bytes": 181519,
+      "sha256": "e51cb8d89bc55853325779252fd0987da55a881e922fb625fce7061c035b9b82"
+    },
+    "figures/figure_2_representation.pdf": {
+      "bytes": 40022,
+      "sha256": "463fe5c8eb9ff9a2fe0e10d691c89d12994f523b310f6825f832623ee307bb32"
+    },
+    "figures/figure_2_representation.png": {
+      "bytes": 390843,
+      "sha256": "6b9055d606a167b3c9640f251ad620a49c0576fd78d5c1e95681ae13cb506d75"
+    },
+    "figures/figure_3_diffusion.pdf": {
+      "bytes": 47720,
+      "sha256": "538e8996def8e29fa53bc459fa37d71cd83abf18a2434c8ff23f1e9165e8f214"
+    },
+    "figures/figure_3_diffusion.png": {
+      "bytes": 398348,
+      "sha256": "07926437728b8b2d3d574611667eb97ff724275d04ed523650b830d30b8eb6d4"
+    },
+    "figures/figure_4_text_pricing.pdf": {
+      "bytes": 35941,
+      "sha256": "c081a62987b6fe991f719cc1335dc14f1785297738fec39457ad74bd6ac7877a"
+    },
+    "figures/figure_4_text_pricing.png": {
+      "bytes": 208187,
+      "sha256": "37944b101fa6652208f6d620f93efb95ed1c91cec54f63353c453b189ba45bcf"
+    },
+    "figures/figure_5_dynamic.pdf": {
+      "bytes": 34809,
+      "sha256": "0eaefd361cd21c699e90ba26c8c42a97dfcccf36b06022c6844b3c4af67b966f"
+    },
+    "figures/figure_5_dynamic.png": {
+      "bytes": 274858,
+      "sha256": "586fb6269cd02a9de242d60a446626408534ebdf240dee040ed5427438bf430a"
+    },
+    "figures/figure_6_estimators.pdf": {
+      "bytes": 34298,
+      "sha256": "c2a100a139e2f5a3daa51eb4dd3ebdc447c81b0c50781a09066f41b2f7bb0306"
+    },
+    "figures/figure_6_estimators.png": {
+      "bytes": 136592,
+      "sha256": "7da3721c7267fcb2d6bcca746bb155467da09d3cd93bf0469d2416d08b9e2df0"
+    },
+    "figures/figure_7_heterogeneity.pdf": {
+      "bytes": 37845,
+      "sha256": "2552779027f52f06df1ada531a8751db8e300996ab58e8fa80c9690954328f9f"
+    },
+    "figures/figure_7_heterogeneity.png": {
+      "bytes": 190162,
+      "sha256": "4a1adeb549c6e5ab5e358738a7c53f3917a8297bf38498164fcfed7e883005c5"
+    },
+    "figures/figure_8_robustness.pdf": {
+      "bytes": 40088,
+      "sha256": "69bf69ede711423feae95b9163449239c40e7433826b7e7b07cd665346a2de6e"
+    },
+    "figures/figure_8_robustness.png": {
+      "bytes": 298834,
+      "sha256": "b6f40f9f12ee8ed9a2f511b8c83f1769bdd03570327b8eee1988fa1453a5124b"
+    },
+    "forward_text_scores.parquet": {
+      "bytes": 1144026,
+      "sha256": "b4b9ea2b8cfadf4961e13898eff7c0ece864ab042b1049b2f34c10483f8addc1"
+    },
+    "market_event_panel.parquet": {
+      "bytes": 9239984,
+      "sha256": "3131412a3c3a46eae0970255ca1769b3ff2a29cf38507dda9d245c32d98b8e6d"
+    },
+    "narrative_dictionary.npz": {
+      "bytes": 435408,
+      "sha256": "de079c3fe63ace6afeedaec028a3078797efb164c099b5f70029ade8f7d841bf"
+    },
+    "narrative_features.parquet": {
+      "bytes": 1492414,
+      "sha256": "f9ecdd7ffa232c07f1307e6b800115b92493aeb5ebb0a5d0085a65c73b8b1060"
+    },
+    "panel.parquet": {
+      "bytes": 18089179,
+      "sha256": "6d98cbb730c6a57067dfe27ac46c4ca8bde4947c154790af25b73de34fc9f0f7"
+    },
+    "peer_edges.parquet": {
+      "bytes": 1758821,
+      "sha256": "06544db7c8ced89bfc7e4abdcb0ac70f47adb6ed0db9e85badbda53b696e0b5c"
+    },
+    "pricing_scores.parquet": {
+      "bytes": 1710996,
+      "sha256": "4bad965594ac09e55ed02a5b3fb479c81c41e4cb5cee7cc879187d0409f57643"
+    },
+    "representations.npz": {
+      "bytes": 44530223,
+      "sha256": "c1dcc3919581c5c9361c055a926c7b75f0dda60fd1560bce016c0d06ea2fa4ad"
+    },
+    "tables/atom_top20_text.parquet": {
+      "bytes": 4850396,
+      "sha256": "e7151acd00813fb8cbc4083c5baa0f2180082f2626cb5d86ce691ff3e2b7418b"
+    },
+    "tables/blp_gates.csv": {
+      "bytes": 10564,
+      "sha256": "9b98dca02252c9ea2e72595eed878971e8c920642475ac3b779c42ebba4aa1ef"
+    },
+    "tables/chatgpt_repricing.csv": {
+      "bytes": 7957,
+      "sha256": "26343e2e948617f8d4cf70695da049536aec0b0cb56809b3aac9b22487d91cc1"
+    },
+    "tables/clan.csv": {
+      "bytes": 11611,
+      "sha256": "6ba9fc3433b9a08c2bba3bed5dd3c23a0ddec046c54423d274683927e0d9bdd3"
+    },
+    "tables/crossfit_folds.csv": {
+      "bytes": 238,
+      "sha256": "323664f0fddd5e7126439f1f519d5435f28ba27ed474d7aed0ca6a4fadab10dc"
+    },
+    "tables/dynamic_response.csv": {
+      "bytes": 21381,
+      "sha256": "7af930c404e863f1a8648a29acc80dbea1d7f58cb80ee18b32b893feebc0b439"
+    },
+    "tables/figure_layout.csv": {
+      "bytes": 3557,
+      "sha256": "3c05d3d9e876c4839607528ba0b5292ec6767f23b7c935e32e891a0a5d9b4f8e"
+    },
+    "tables/forward_text_folds.csv": {
+      "bytes": 1406,
+      "sha256": "1c3fed3ee8541e1c02dec45d67119ad33ae8d5046218271e39dc5b391e8e91b4"
+    },
+    "tables/forward_text_gain.csv": {
+      "bytes": 2106,
+      "sha256": "5430969c5887bd55b0c261489d02466b86468953e9a2cbb2ba0813547f796c60"
+    },
+    "tables/forward_text_tuning.csv": {
+      "bytes": 54962,
+      "sha256": "699c7bfba61da5d85c188a91cc396c8e88d12216fb7f3fbab3055a10dd3eed45"
+    },
+    "tables/hawkes_parameters.csv": {
+      "bytes": 1522,
+      "sha256": "f480b2483911d55badcc5f56ac48e47ddc7eecd47e1b635d98cd41b3c5a97280"
+    },
+    "tables/hawkes_rolling_fits.csv": {
+      "bytes": 942,
+      "sha256": "b79ba4a2b3127e09d8a3eba86d8faeb61c9ecc35c1ccafcf893dbbf532732921"
+    },
+    "tables/model_matrix.csv": {
+      "bytes": 13300,
+      "sha256": "482c295be3b3e33dd1a749a3228aabdb4d9a57243ddc235f5b7ebc107b214714"
+    },
+    "tables/narrative_atoms.csv": {
+      "bytes": 40750,
+      "sha256": "baaebc1559e03994334ed372a1c9a1f19c47f4a2ae06385f7e685f870ba693ee"
+    },
+    "tables/network_comparison.csv": {
+      "bytes": 1027,
+      "sha256": "ffe7df3e32ceac1e7854e6ad4c262d4fdeb45951943cf696f5bf9565b9643d39"
+    },
+    "tables/peer_quarter_permutation.csv": {
+      "bytes": 97043,
+      "sha256": "78e400d45e5ff3a1d659e67362839cf84ef66b6a300ead54bc2a37477290d47b"
+    },
+    "tables/rd_support_by_sector.csv": {
+      "bytes": 440,
+      "sha256": "4ca7db6e386061a991e4e4d35cb0fd29c95e4f026d67f06ee169fc6c3ef4acce"
+    },
+    "tables/representation_comparison.csv": {
+      "bytes": 2915,
+      "sha256": "d6ae05f6b0cad8a1ad65ffaec369dc0747bf0bbbe61d79fd947861f0bb11c5a1"
+    },
+    "tables/robustness_matrix.csv": {
+      "bytes": 8725,
+      "sha256": "7abd994a81d599562379c961c5148e2f148b1b18f5aa7499813f6c108399c65f"
+    },
+    "tables/sample_funnel.csv": {
+      "bytes": 234,
+      "sha256": "7fa98e86433ca38be6f331336e0df95118ccdeb3f61273406e693d35c2b9a84b"
+    },
+    "tables/text_prepared_qa.csv": {
+      "bytes": 2493,
+      "sha256": "1f243b2f79c7bde2829fcda77870e6fc8458f6574a5176817a041fcda12f7815"
+    },
+    "tables/text_quintiles.csv": {
+      "bytes": 15107,
+      "sha256": "eaf10a6549c4a763170d9a34bd33589dcc679c029036f20723fbbf7f61d8341c"
+    },
+    "tables/topic_quarters.csv": {
+      "bytes": 3883,
+      "sha256": "5639c47464aeff5425ce8f05ad3adcbc58bfb282c2b0750443eb59bac6ce1f9f"
+    },
+    "tables/treatment_scaling.csv": {
+      "bytes": 10128,
+      "sha256": "c8d37cea82a20790ba44ee7b004c17896b6692b951f95e7ecdee5a51c63fc001"
+    },
+    "tables/treeshap.csv": {
+      "bytes": 264872,
+      "sha256": "3fae36221de440157673cb29a9a769848eee7c51dbbad0f3f26f946a71c221f9"
+    },
+    "tables/treeshap_interactions.csv": {
+      "bytes": 14638,
+      "sha256": "0370e39c47cb6d9f16c5c24528b4261cbc657d33710b77756bdb3c5b14b1e07e"
+    },
+    "theme_hypergraph.parquet": {
+      "bytes": 88018,
+      "sha256": "b65eceb538cc40592f43df16d39a96bc1520ccb4ec741e951eb278bd4f163cf4"
+    }
+  }
+}

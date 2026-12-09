@@ -2,3 +2,10 @@
 __pycache__/
 data/
 logs/
+
+.venv-cpu/
+outputs/
+.narrative-*/
+downloads/
+review/
+.DS_Store

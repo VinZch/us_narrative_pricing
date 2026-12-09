@@ -1,0 +1,257 @@
+representation,atom,topic,topic_hits,top20_count,top20_ai,cosine_coherence,prototype_cosine,keywords,ai_weight
+B4,0,shareholder_cash,8,20,0,0.4106820357473273,0.9424522519111633,"quarter, year, cash, million, growth, billion, strong, ebitda, business, 2021, flow, cash flow",0.0
+B4,1,ai_compute,14,20,19,0.7205775210731908,0.993954598903656,"ai, data, cloud, year, nvidia, performance, customers, gpu, software, computing, new, based",0.95
+B4,2,unclassified,0,20,0,0.7240358854594984,,"paramount, content, series, streaming, showtime, sports, world, global, new, markets, just, network",0.0
+B4,3,guidance_demand,6,20,5,0.546790956196032,0.9221116900444031,"year, revenue, solutions, growth, security, mortgage, quarter, million, driven, new, core, workforce",0.25
+B4,4,unclassified,0,20,2,0.3989208020662007,,"million, business, enterprise, new, contract, customers, solution, visa, quarter, solutions, covid, growth",0.0
+B4,5,automation,4,20,6,0.595899802760074,0.9252365231513977,"data, digital, customers, platform, clients, new, market, banking, customer, business, capabilities, experience",0.3
+B4,6,guidance_demand,6,20,0,0.5540320948550576,0.9339757561683655,"home, think, market, year, just, demand, housing, going, lot, markets, supply, homes",0.0
+B4,7,investment,4,20,0,0.7113809685958059,0.9666632413864136,"5g, network, think, band, just, years, going, million, ve, spectrum, carriers, customers",0.0
+B4,8,margin_supply,10,20,0,0.38601058156866774,0.9561542272567749,"think, pricing, want, price, year, really, just, say, supply, going, seeing, ve",0.0
+B4,9,margin_supply,20,20,0,0.5937335767244037,1.0,"inflation, think, price, pricing, year, quarter, seeing, market, just, going, ve, know",0.0
+B4,10,shareholder_cash,3,20,0,0.5357678062037418,0.8522323966026306,"quarter, year, service, train, think, network, intermodal, slide, just, thank, operating, continue",0.0
+B4,11,guidance_demand,3,20,0,0.2871617768940173,0.8365814685821533,"think, covid, price, year, quarter, patients, just, ve, loss, security, customers, really",0.0
+B4,12,guidance_demand,3,20,0,0.350956886693051,0.769066572189331,"year, 2022, quarter, operator, business, continue, guidance, questions, strong, half, open, starbucks",0.0
+B4,13,margin_supply,3,20,1,0.2789007488049959,0.7807772755622864,"think, clients, just, customers, data, look, ve, sales, market, quarter, kind, going",0.0
+B4,14,unclassified,0,20,0,0.4016691910593133,,"business, just, growth, customers, continue, quarter, new, products, solutions, sales, year, right",0.0
+B4,15,unclassified,0,20,0,0.33097413715563323,,"quarter, million, year, second, covid, think, second quarter, just, like, strong, thanks, costs",0.0
+B4,16,shareholder_cash,9,20,0,0.5746450323807566,0.9787861704826355,"quarter, year, million, growth, cash, gaap, tax, compared, share, sales, flow, operating",0.0
+B4,17,guidance_demand,6,20,0,0.3526598478618421,0.8989340662956238,"year, growth, quarter, sales, share, increased, gas, natural gas, market, natural, commercial, volumes",0.0
+B4,18,margin_supply,11,20,1,0.40885459498355264,0.9706979393959045,"year, demand, fiscal, growth, expect, continue, price, strong, prices, fiscal year, half, supply",0.0
+B4,19,unclassified,0,20,0,0.6165082831131784,,"thank, look forward, look, forward, questions, ll, thanks, work, great, day, appreciate, year",0.0
+B4,20,margin_supply,7,20,0,0.26313095092773436,0.8832693099975586,"year, think, quarter, going, really, just, fleet, ve, need, fuel, don, right",0.0
+B4,21,margin_supply,3,20,1,0.21942999990362871,0.5906038284301758,"digital, new, just, think, really, customers, 2020, years, year, growth, business, crypto",0.0
+B4,22,unclassified,0,20,0,0.6646182411595395,,"digital, year, new, restaurant, people, customers, business, quarter, growth, chicken, kfc, food",0.0
+B4,23,guidance_demand,6,20,0,0.2943428039550781,0.9083208441734314,"year, million, quarter, billion, think, revenue, business, sales, cash, ve, pretty, like",0.0
+B4,24,investment,20,20,0,0.521272839997944,0.9999998807907104,"million, billion, year, capex, cash, capital, growth, fiscal, expect, flow, continue, 2022",0.0
+B4,25,margin_supply,8,20,0,0.33627391614412006,0.8929128050804138,"year, think, going, 2022, just, ll, quarter, expect, cost, yes, growth, ve",0.0
+B4,26,shareholder_cash,5,20,0,0.47836781551963403,0.932891309261322,"growth, operator, energy, questions, strong, value, term, long, cash, capital, deliver, long term",0.0
+B4,27,unclassified,0,20,0,0.6574898167660362,,"space, square, feet, 000, square feet, 000 square, leases, going, quarter, tenants, new, office",0.0
+B4,28,margin_supply,9,20,1,0.5712189523797286,0.9686107039451599,"year, growth, revenue, quarter, strong, basis, million, organic, operating, segment, year year, continued",0.0
+B4,29,guidance_demand,4,20,0,0.37786985698499176,0.8521950244903564,"year, packaging, think, growth, commerce, going, just, business, sales, market, new, really",0.0
+B4,30,margin_supply,3,20,0,0.6955352783203125,0.9487901329994202,"brand, ugg, hoka, year, consumers, growth, product, business, consumer, wholesale, new, stores",0.0
+B4,31,unclassified,0,20,1,0.35665379574424344,,"think, year, customers, business, just, growth, really, going, banking, platform, ve, use",0.0
+B4,32,margin_supply,8,20,0,0.5374720523231908,0.9252751469612122,"quarter, year, network, train, million, unit, productivity, service, new, customers, continue, plan",0.0
+B4,33,credit,13,20,0,0.6626496164422286,0.9897283315658569,"quarter, year, ratio, loss, million, auto, losses, prior year, prior, accident, premium, increases",0.0
+B4,34,margin_supply,4,20,0,0.3934723703484786,0.8753610849380493,"business, think, just, sales, growth, quarter, really, year, china, asia, travel, currency",0.0
+B4,35,unclassified,0,20,0,0.5104575709292763,,"think, just, ve, really, business, right, like, clients, question, great, talent, expertise",0.0
+B4,36,unclassified,0,20,2,0.5319489730031867,,"price, think, pricing, just, going, really, ve, product, value, customer, customers, year",0.0
+B4,37,clinical,17,20,0,0.7151959067896793,0.9985064268112183,"patients, think, year, clinical, data, phase, cancer, thank, study, cell, question, disease",0.0
+B4,38,margin_supply,3,20,0,0.464506691380551,0.8225932717323303,"going, business, think, ve, got, customers, things, lot, just, market, different, right",0.0
+B4,39,guidance_demand,6,20,0,0.3431818911903783,0.8308748006820679,"year, just, quarter, sales, think, time, term, growth, going, say, bookings, backlog",0.0
+B4,40,credit,5,20,0,0.4696346082185444,0.9359629154205322,"quarter, year, million, revenue, higher, adjusted, expenses, net, merger, basis, operating, billion",0.0
+B4,41,unclassified,0,20,0,0.5612844366776316,,"just, think, carbon, going, projects, recycling, recycled, ve, capture, business, co2, like",0.0
+B4,42,margin_supply,7,20,0,0.6534443905479029,0.9498027563095093,"year, quarter, million, basis, gaap, higher, points, margin, gross, costs, second, non gaap",0.0
+B4,43,guidance_demand,6,20,0,0.6012855931332237,0.9738640189170837,"just, quarter, nanometer, capacity, growth, think, foundry, year, logic, china, dram, yes",0.0
+B4,44,unclassified,0,20,0,0.3849901701274671,,"tax, year, just, million, irs, contract, products, missouri, based, energy, little, thanks",0.0
+B4,45,margin_supply,7,20,0,0.30778093839946546,0.9297842383384705,"year, quarter, million, sales, growth, organic, going, strong, pricing, billion, basis, grew",0.0
+B4,46,unclassified,0,20,0,0.514149997108861,,"really, store, customer, year, stores, quarter, digital, ve, beauty, new, just, sales",0.0
+B4,47,automation,3,20,6,0.6831586335834704,0.9506122469902039,"cloud, data, security, customers, google, data center, center, public, software, new, netapp, network",0.3
+B4,48,unclassified,0,20,2,0.5331512451171875,,"growth, market, year, test, technology, demand, power, business, portfolio, new, high, tools",0.0
+B4,49,guidance_demand,6,20,1,0.3765635038677015,0.901560366153717,"year, quarter, sales, news, growth, 2021, digital, paramount, fourth, fourth quarter, kfc, clients",0.0
+B4,50,margin_supply,5,20,0,0.5284799676192434,0.9403935670852661,"think, going, just, new, ve, people, right, government, lot, labor, infrastructure, supply",0.0
+B4,51,unclassified,0,20,0,0.6238244307668586,,"forward, look, thank, look forward, quarter, ll, thanks, safe, questions, better, today, ve",0.0
+B4,52,margin_supply,3,20,0,0.47086948595548933,0.8651657700538635,"just, year, think, rate, lease, going, question, quarter, million, thanks, yes, guidance",0.0
+B4,53,guidance_demand,14,20,0,0.43530739232113486,0.9874705672264099,"year, fiscal, revenue, growth, expect, million, billion, guidance, approximately, 2022, continue, outlook",0.0
+B4,54,guidance_demand,6,20,3,0.6239659359580592,0.9729815125465393,"think, quarter, year, really, customers, ve, half, chips, new, years, little, going",0.0
+B4,55,investment,5,20,0,0.48347766273900084,0.9366471767425537,"think, transmission, just, terms, capital, time, really, kind, ve, cost, projects, fiber",0.0
+B4,56,investment,9,20,0,0.5528003090306333,0.9795954823493958,"million, year, billion, quarter, tax, cash, revenue, gaap, 2022, income, expect, range",0.0
+B4,57,clinical,7,20,0,0.7253188283819901,0.9742351174354553,"care, health, year, home, value, medicare, services, members, optum, healthcare, based, quarter",0.0
+B4,58,unclassified,0,20,0,0.66705860338713,,"gas, think, just, gulf, oil, ve, year, really, going, good, production, basin",0.0
+B4,59,guidance_demand,5,20,0,0.5185108385587993,0.9151174426078796,"cruise, year, think, new, ships, just, norwegian, fleet, strong, ship, guests, team",0.0
+B4,60,shareholder_cash,7,20,0,0.5243005451403167,0.9171285629272461,"million, oil, billion, cash, capital, energy, year, plan, renewable, approximately, manufacturing, growth",0.0
+B4,61,margin_supply,6,20,0,0.4476550453587582,0.8742216229438782,"just, really, quarter, think, good, year, ve, gross, margin, kind, maybe, thanks",0.0
+B4,62,unclassified,0,20,0,0.4483621697676809,,"just, ve, deals, really, acquisitions, going, think, look, year, million, growth, things",0.0
+B4,63,unclassified,0,20,0,0.47026921322471216,,"questions, question, operator, open, ask, additional, ll, limit, follow, additional questions, time, operator open",0.0
+B4,64,automation,9,20,8,0.676313621119449,0.9833365082740784,"design, solutions, new, platform, fusion, ai, year, power, software, using, ansys, simulation",0.4
+B4,65,margin_supply,4,20,1,0.5956264696623149,0.9172055125236511,"ev, just, like, think, cars, customers, new, vehicles, car, good, really, evs",0.0
+B4,66,margin_supply,13,20,0,0.5707851610685649,0.9940767288208008,"think, just, freight, intermodal, ve, customers, growth, business, network, going, year, lot",0.0
+B4,67,margin_supply,10,20,0,0.4708501313862048,0.9606610536575317,"costs, think, year, cost, million, quarter, just, labor, going, inflation, ve, pricing",0.0
+B4,68,guidance_demand,5,20,0,0.40396989521227383,0.9079810976982117,"just, year, growth, think, revenue, ve, seeing, business, customers, really, traffic, quarter",0.0
+B4,69,margin_supply,3,20,0,0.5889393455103824,0.7481899857521057,"think, beer, year, going, just, growth, alcohol, business, brands, lot, kind, look",0.0
+B4,70,guidance_demand,3,20,0,0.34807337710731906,0.8058117032051086,"think, year, quarter, really, just, ve, thank, going, growth, forward, ll, question",0.0
+B4,71,shareholder_cash,3,20,0,0.38683720638877467,0.8618385195732117,"quarter, construction, billion, million, year, new, help, team, unit, capital, budget, design",0.0
+B4,72,clinical,7,20,1,0.4538846066123561,0.9698658585548401,"really, just, dental, products, sales, invisalign, growth, ll, know, digital, year, don",0.0
+B4,73,unclassified,0,20,0,0.2707612489399157,,"market, think, just, know, thank, going, like, ll, ve, time, good, products",0.0
+B4,74,guidance_demand,3,20,4,0.5754145973607113,0.9436609745025635,"adobe, digital, year, growth, cloud, billion, new, revenue, document, experience, million, media",0.0
+B4,75,margin_supply,4,20,0,0.3357174521998355,0.8337862491607666,"think, going, year, don, 2022, just, ll, look, know, mean, years, like",0.0
+B4,76,margin_supply,9,20,1,0.41692573145816203,0.9479743838310242,"quarter, year, think, just, stimulus, sales, ve, going, second, seeing, like, bit",0.0
+B4,77,margin_supply,11,20,0,0.2833098160593133,0.9618221521377563,"year, price, pricing, think, margin, just, margins, guidance, going, basis, want, cost",0.0
+B4,78,guidance_demand,3,20,0,0.5341502942537006,0.7384769320487976,"rate, quarter, just, think, rates, market, curve, kind, going, really, ve, little",0.0
+B4,79,unclassified,0,20,0,0.46077949122378703,,"think, business, like, just, states, going, don, cat, risk, market, way, reinsurance",0.0
+B4,80,margin_supply,3,20,0,0.4473616750616776,0.8919969797134399,"team, just, ve, quarter, store, business, really, things, new, customers, time, thank",0.0
+B4,81,shareholder_cash,7,20,0,0.3122885453073602,0.8995733857154846,"year, think, cash, q4, just, quarter, million, flow, cash flow, growth, pricing, average",0.0
+B4,82,guidance_demand,5,20,0,0.3721915797183388,0.9010231494903564,"going, think, just, quarter, ll, really, like, ve, good, look, year, things",0.0
+B4,83,unclassified,0,20,0,0.25645844308953536,,"think, just, going, ve, kind, really, lot, capital, projects, big, growth, year",0.0
+B4,84,guidance_demand,11,20,0,0.432765037135074,0.9697039723396301,"year, demand, growth, expect, quarter, strong, construction, activity, sales, revenue, million, offshore",0.0
+B4,85,unclassified,0,20,0,0.5636860897666529,,"just, year, medicaid, medicare, new, think, really, members, state, advantage, medicare advantage, ve",0.0
+B4,86,shareholder_cash,20,20,0,0.7215520758377878,1.0,"cash, think, just, ve, capital, dividend, billion, year, going, ll, shareholders, time",0.0
+B4,87,clinical,19,20,0,0.8518975508840461,0.9997597336769104,"patients, cancer, study, phase, keytruda, data, combination, disease, keynote, stage, lung, treatment",0.0
+B4,88,guidance_demand,6,20,0,0.369504828202097,0.9189467430114746,"year, quarter, just, growth, think, guidance, half, fourth quarter, fourth, revenue, range, 2019",0.0
+B4,89,unclassified,0,20,0,0.6127622102436266,,"question, today, statements, quarter, ll, gaap, questions, morning, financial, thanks, earnings, looking",0.0
+B4,90,margin_supply,3,20,0,0.6599260832134046,0.9432046413421631,"esg, year, team, diversity, leadership, employees, compliance, emissions, members, sustainability, team members, new",0.0
+B4,91,clinical,16,20,0,0.7624831350226151,0.9986717700958252,"vaccine, dose, think, phase, data, question, study, mrna, booster, vaccines, patients, variant",0.0
+B4,92,margin_supply,11,20,0,0.30481374640213815,0.9680257439613342,"million, year, quarter, continue, expect, fiscal, growth, inventory, billion, cash, capital, second",0.0
+B4,93,unclassified,0,20,1,0.6391110068873356,,"crypto, think, digital, ve, really, thanks, going, currency, just, new, currencies, blockchain",0.0
+B4,94,restructuring,3,20,0,0.5038359792608964,0.8699899315834045,"margin, gross, margins, quarter, gross margin, think, year, business, ve, just, going, look",0.0
+B4,95,margin_supply,17,20,0,0.45768890380859373,0.9957987070083618,"quarter, think, inventory, year, going, million, just, supply, ve, supply chain, chain, second",0.0
+B4,96,guidance_demand,4,20,0,0.6590038098787007,0.9680964946746826,"think, demand, corn, going, year, market, brazil, look, prices, 2022, just, good",0.0
+B4,97,unclassified,0,20,2,0.5029243469238281,,"think, people, employees, team, ve, want, members, team members, year, clients, hr, payroll",0.0
+B4,98,unclassified,0,20,0,0.695675980417352,,"paramount, streaming, content, million, like, sports, year, revenue, growth, think, news, really",0.0
+B4,99,guidance_demand,5,20,0,0.39650083843030426,0.9258394241333008,"year, revenue, capacity, megawatts, demand, basin, gas, new, 2021, quarter, 000, solar",0.0
+B4,100,guidance_demand,11,20,0,0.5794286627518503,0.9897015690803528,"booking, customers, think, really, flight, travel, just, 2019, seeing, business, cruise, guests",0.0
+B4,101,margin_supply,3,20,0,0.4777950086091694,0.8478075265884399,"store, customers, year, dollar, stores, brand, new, business, quarter, popshelf, global, strong",0.0
+B4,102,shareholder_cash,3,20,0,0.22234213979620682,0.749162495136261,"year, think, 2022, thank, 2021, 2020, million, 2023, ve, just, new, tax",0.0
+B4,103,guidance_demand,8,20,0,0.6165884720651726,0.9648623466491699,"quarter, 2019, growth, travel, year, strong, demand, revpar, business, versus, bookings, europe",0.0
+B4,104,margin_supply,15,20,0,0.5934832121196546,0.9946849942207336,"inventory, supply, think, just, customers, chain, supply chain, lot, going, really, delivery, ve",0.0
+B4,105,guidance_demand,7,20,0,0.3301732113486842,0.8810053467750549,"just, think, million, year, billion, going, good, growth, vaccine, like, obviously, right",0.0
+B4,106,guidance_demand,5,20,0,0.34737211528577305,0.8384454250335693,"growth, year, think, organic, revenue, business, going, just, quarter, organic growth, ve, operating",0.0
+B4,107,unclassified,0,20,0,0.4334136159796464,,"think, pandemic, going, just, people, ve, year, market, like, really, years, share",0.0
+B4,108,margin_supply,4,20,3,0.3052796213250411,0.7545092701911926,"think, going, growth, just, year, lot, kind, business, really, investments, ve, know",0.0
+B4,109,margin_supply,8,20,0,0.40143802040501647,0.9397985935211182,"year, growth, million, strong, share, business, expect, continue, fiscal, investments, quarter, earnings",0.0
+B4,110,margin_supply,6,20,0,0.26819006267346834,0.8634726405143738,"year, million, quarter, adjusted, tax, year year, bit, costs, ve, basis, revenue, really",0.0
+B4,111,unclassified,0,20,0,0.37071577373303866,,"think, going, ve, just, lot, got, market, europe, new, ll, sports, macao",0.0
+B4,112,margin_supply,8,20,0,0.5298431396484375,0.9402066469192505,"year, crop, just, think, sales, quarter, corn, market, cost, 2022, technology, seed",0.0
+B4,113,guidance_demand,8,20,0,0.6119227359169408,0.965920627117157,"quarter, aircraft, year, just, going, production, business, think, new, program, space, air",0.0
+B4,114,shareholder_cash,20,20,0,0.6477630615234375,0.9999998807907104,"million, share, billion, cash, quarter, year, capital, shares, flow, cash flow, common, dividend",0.0
+B4,115,credit,5,20,0,0.5684099297774465,0.8493466973304749,"year, clients, quarter, management, blackrock, billion, prior, wealth, market, client, growth, asset",0.0
+B4,116,margin_supply,8,20,0,0.5142772072239926,0.9573568105697632,"quarter, sales, year, revenue, activity, increased, services, business, 000, lower, gas, higher",0.0
+B4,117,unclassified,0,20,1,0.6557952077765213,,"visa, year, million, new, quarter, growth, direct, visa direct, payments, business, crypto, pay",0.0
+B4,118,unclassified,0,20,1,0.6785771420127467,,"brand, year, new, beauty, growth, ugg, brands, quarter, consumers, category, strong, consumer",0.0
+B4,119,automation,3,20,3,0.6018193295127467,0.9204415082931519,"think, ve, customers, business, going, really, growth, new, people, just, kind, look",0.0
+B4,120,credit,16,20,0,0.7073797125565379,0.9970635175704956,"quarter, year, billion, million, loans, net, basis, loan, credit, income, growth, prior",0.0
+B4,121,credit,12,20,0,0.5136683413856908,0.9724268317222595,"quarter, billion, growth, loans, million, year, loan, increased, deposits, balances, deposit, 2022",0.0
+B4,122,margin_supply,4,20,0,0.23522792615388569,0.8029228448867798,"macao, million, think, going, year, business, market, mass, share, ve, time, future",0.0
+B4,123,investment,3,20,0,0.6392082615902549,0.9302530288696289,"covid, 19, covid 19, pandemic, just, think, business, continue, year, testing, know, flu",0.0
+B4,124,guidance_demand,5,20,0,0.6570253071032073,0.9546507000923157,"online, new, grand, gta, theft, theft auto, grand theft, auto, year, games, think, betmgm",0.0
+B4,125,margin_supply,3,20,0,0.6525483783922698,0.9415153861045837,"energy, customers, solar, plan, just, year, investments, illinois, storage, clean, grid, clean energy",0.0
+B4,126,guidance_demand,3,20,1,0.7562942504882812,0.956291139125824,"today, statements, financial, gaap, results, forward, morning, earnings, quarter, looking, forward looking, release",0.0
+B4,127,guidance_demand,3,20,1,0.2513061121890419,0.6740443706512451,"year, million, think, ve, customers, going, just, quarter, growth, digital, new, sales",0.0
+B5,0,shareholder_cash,5,20,0,0.39010981509560033,0.9297032952308655,"quarter, energy, year, billion, million, business, 2020, growth, lower, ebitda, continue, 2021",0.0
+B5,1,margin_supply,7,20,3,0.43967734888980264,0.9547540545463562,"digital, quarter, year, customers, new, growth, sales, million, market, customer, platform, service",0.0
+B5,2,automation,7,20,9,0.6676862214740954,0.9770524501800537,"cloud, data, new, customer, security, power, teams, platform, industry, ai, design, 5g",0.45
+B5,3,guidance_demand,7,20,1,0.3939070049085115,0.9151768684387207,"million, continue, year, quarter, growth, second, market, new, products, europe, strong, rate",0.0
+B5,4,guidance_demand,3,20,1,0.42637582076223274,0.8704959154129028,"new, platform, business, solutions, time, growth, product, really, just, ve, software, digital",0.0
+B5,5,restructuring,4,20,0,0.4870323181152344,0.9059765934944153,"quarter, year, million, sales, revenue, lower, customers, gas, net, decreased, net sales, basis",0.0
+B5,6,guidance_demand,3,20,0,0.4433890894839638,0.857319712638855,"business, just, think, store, ve, demand, going, retail, stores, like, retailers, year",0.0
+B5,7,investment,3,20,9,0.7167857923005757,0.9521825313568115,"new, market, test, going, chip, etch, design, chips, innovation, think, logic, fusion",0.45
+B5,8,guidance_demand,6,20,0,0.2874995984529194,0.841045618057251,"year, think, just, market, quarter, seeing, really, trading, ve, like, lot, end",0.0
+B5,9,shareholder_cash,5,20,0,0.6319072522615131,0.9355528354644775,"quarter, oil, 000, 2021, year, production, gas, day, net, just, barrels, 000 barrels",0.0
+B5,10,unclassified,0,20,0,0.3665402061060855,,"just, thank, business, okay, million, think, time, going, thanks, tenants, yes, say",0.0
+B5,11,guidance_demand,5,20,0,0.3607795715332031,0.8803053498268127,"year, think, cost, market, cloud, bookings, quarter, terms, sales, question, revenue, just",0.0
+B5,12,guidance_demand,3,20,3,0.5555682533665707,0.9205487966537476,"new, ev, just, customers, think, vehicles, industry, really, platform, electric, year, software",0.0
+B5,13,guidance_demand,10,20,0,0.7300068102384868,0.985388994216919,"year, new, game, battlefield, players, franchise, quarter, online, content, mobile, theft, grand",0.0
+B5,14,unclassified,0,20,0,0.6901182475842927,,"brand, ugg, brands, consumers, year, new, quarter, product, women, growth, think, products",0.0
+B5,15,unclassified,0,20,0,0.5497708772358142,,"projects, solar, energy, year, plan, think, project, new, 2021, customers, capital, cost",0.0
+B5,16,restructuring,8,20,1,0.4013331363075658,0.9448230266571045,"million, year, savings, costs, growth, new, business, quarter, continue, basis, sales, store",0.0
+B5,17,unclassified,0,20,0,0.5180606239720394,,"think, just, air, ve, going, growth, technology, year, business, demand, waste, look",0.0
+B5,18,margin_supply,20,20,0,0.4740624678762336,1.0,"supply, quarter, chain, supply chain, think, million, year, business, expect, costs, demand, impact",0.0
+B5,19,margin_supply,6,20,0,0.6356923956620065,0.9829968810081482,"think, aircraft, just, max, production, year, ve, going, continue, demand, airplanes, airplane",0.0
+B5,20,investment,3,20,0,0.4961084466231497,0.9162280559539795,"quarter, million, ve, emissions, carbon, think, going, cash, operating, cost, expect, 2021",0.0
+B5,21,unclassified,0,20,1,0.3928759926243832,,"ve, global, growth, business, china, company, just, ll, looking, team, really, people",0.0
+B5,22,margin_supply,4,20,0,0.36572988409745066,0.8294597864151001,"customers, think, business, ve, going, just, really, things, lot, global, don, people",0.0
+B5,23,margin_supply,4,20,0,0.3056446677760074,0.7941287159919739,"year, just, think, ve, know, going, million, quarter, really, good, people, capacity",0.0
+B5,24,unclassified,0,20,0,0.4924509148848684,,"think, just, las vegas, las, vegas, new, ve, look, real, estate, real estate, great",0.0
+B5,25,unclassified,0,20,0,0.6749730963456003,,"think, seltzer, beer, category, growth, ve, year, going, brands, hard, share, just",0.0
+B5,26,shareholder_cash,9,20,0,0.5839749787983142,0.9588973522186279,"think, just, income, question, capital, thanks, dividend, cash, quarter, really, ve, credit",0.0
+B5,27,unclassified,0,20,2,0.5658125224866365,,"security, year, application, customers, malware, think, enterprise, just, really, new, big, fortigate",0.0
+B5,28,margin_supply,5,20,2,0.4694990459241365,0.914030909538269,"growth, year, customers, market, digital, new, business, strong, solutions, long, continue, value",0.0
+B5,29,margin_supply,6,20,1,0.46947230288856906,0.9502851963043213,"think, inventory, store, just, year, stores, things, sales, quarter, online, order, ll",0.0
+B5,30,guidance_demand,4,20,0,0.5552295484040913,0.9398913383483887,"ships, think, new, capacity, ship, fleet, year, guests, just, ve, cruise, occupancy",0.0
+B5,31,shareholder_cash,4,20,0,0.3542096589740954,0.7904931306838989,"think, year, just, going, demand, really, kind, years, lot, mean, don, look",0.0
+B5,32,margin_supply,10,20,0,0.5207260934930099,0.9701653718948364,"quarter, sales, million, fourth quarter, fourth, year, demand, new, increased, expect, steel, lumber",0.0
+B5,33,investment,20,20,0,0.5498563666092722,0.9999998807907104,"million, cash, billion, year, flow, cash flow, capex, expect, capital, fiscal, 2021, range",0.0
+B5,34,shareholder_cash,4,20,0,0.3897961265162418,0.7905130982398987,"iqos, think, price, share, product, year, just, tobacco, market, thank, going, ve",0.0
+B5,35,unclassified,0,20,1,0.5039535924008018,,"think, like, business, kind, just, going, thanks, looking, lot, platform, way, say",0.0
+B5,36,unclassified,0,20,0,0.6053896452251234,,"think, people, customers, marketing, just, really, want, like, advertisers, brand, video, sure",0.0
+B5,37,clinical,6,20,0,0.500871437474301,0.896398663520813,"growth, sales, health, dental, business, products, care, services, value, patients, think, technology",0.0
+B5,38,margin_supply,4,20,0,0.3786800183747944,0.8240805268287659,"think, going, really, ve, just, ll, say, want, work, customers, future, need",0.0
+B5,39,margin_supply,3,20,0,0.6246233488384046,0.9211176037788391,"sales, growth, quarter, year, store, kfc, store sales, customers, new, restaurant, digital, drive",0.0
+B5,40,shareholder_cash,8,20,0,0.4476376583701686,0.9450094103813171,"quarter, think, million, just, year, share, pricing, question, going, stock, market, deals",0.0
+B5,41,guidance_demand,3,20,0,0.6722763864617599,0.929319441318512,"5g, think, mobile, going, just, customers, question, kind, market, network, great, ve",0.0
+B5,42,guidance_demand,3,20,0,0.5403513858192845,0.8555493950843811,"share, sales, quarter, year, increased, energy, market share, market, monster, points, decreased, segment",0.0
+B5,43,guidance_demand,8,20,0,0.5181179247404399,0.95987868309021,"year, quarter, capacity, think, just, ve, 000, continue, intermodal, customers, good, business",0.0
+B5,44,investment,6,20,0,0.23688589397229645,0.8045837879180908,"quarter, think, year, growth, just, tax, billion, questions, fourth, fourth quarter, thank, half",0.0
+B5,45,unclassified,0,20,0,0.5377581144634046,,"billion, growth, net, blackrock, clients, management, quarter, inflows, year, asset, active, assets",0.0
+B5,46,ai_products,3,20,3,0.6210562455026727,0.9263148307800293,"visa, digital, pay, money, new, bank, direct, debit, payments, card, account, payment",0.15
+B5,47,automation,7,20,9,0.6950672350431744,0.986757755279541,"cloud, data, center, data center, customers, storage, software, security, year, service, ai, enterprise",0.45
+B5,48,investment,4,20,0,0.5091370432000412,0.894593358039856,"fiber, year, think, wireless, broadband, like, quarter, 5g, going, year year, growth, business",0.0
+B5,49,clinical,11,20,0,0.7499513324938323,0.9922685027122498,"vaccine, think, mrna, phase, going, vaccines, capacity, program, new, question, covid, like",0.0
+B5,50,margin_supply,7,20,0,0.44625348542865956,0.9347445964813232,"think, going, know, transportation, labor, just, increased, year, higher, look, ve, volume",0.0
+B5,51,margin_supply,10,20,0,0.611623824270148,0.9747430682182312,"think, labor, employees, people, just, seeing, wage, know, going, inflation, ve, want",0.0
+B5,52,guidance_demand,8,20,0,0.4016671431692023,0.9585675001144409,"just, think, million, kind, like, year, revenue, ve, time, great, thanks, group",0.0
+B5,53,guidance_demand,5,20,0,0.4802163375051398,0.9335163831710815,"quarter, year, million, strong, growth, higher, operating, results, income, second, second quarter, earnings",0.0
+B5,54,guidance_demand,9,20,0,0.421502685546875,0.9736628532409668,"quarter, year, just, growth, think, revenue, really, look, good, ve, strong, thanks",0.0
+B5,55,restructuring,5,20,0,0.4677890978361431,0.9341996312141418,"margin, year, gross, margins, going, gross margin, quarter, ve, points, basis, expansion, think",0.0
+B5,56,shareholder_cash,5,20,0,0.7293665032637747,0.978607714176178,"million, year, gaap, quarter, non, non gaap, tax, income, approximately, share, compared, q1",0.0
+B5,57,unclassified,0,20,0,0.3738869918020148,,"week, office, work, year, think, team, really, employees, 000, store, people, home",0.0
+B5,58,unclassified,0,20,0,0.7062767430355674,,"energy, think, good, just, morning, state, good morning, sce, process, clean, clean energy, plan",0.0
+B5,59,unclassified,0,20,0,0.5259050469649466,,"ve, going, think, got, just, project, work, kind, ll, 000, copper, ore",0.0
+B5,60,margin_supply,3,20,0,0.4968491805227179,0.8449124097824097,"steel, customers, questions, project, production, quarter, 000, operating, year, open, growth, operator",0.0
+B5,61,clinical,19,20,0,0.8633478265059622,0.9997849464416504,"phase, study, patients, amyloid, plaque, data, results, disease, amyloid plaque, trial, ruxolitinib, alzheimer",0.0
+B5,62,shareholder_cash,3,20,0,0.28064802069413036,0.7984047532081604,"think, quarter, thank, thanks, year, great, just, good, business, growth, deals, ve",0.0
+B5,63,unclassified,0,20,1,0.45049880178351154,,"questions, thank, open, ll, customers, turn, operator, going, ask, customer, answer, let",0.0
+B5,64,clinical,6,20,0,0.4634949533562911,0.9030077457427979,"omnipod, customers, thank, technology, device, new, business, type, control, time, ll, million",0.0
+B5,65,guidance_demand,3,20,0,0.6242895829050165,0.9043704867362976,"energy, think, just, year, power, new, storage, customers, wind, solar, going, grid",0.0
+B5,66,guidance_demand,5,20,0,0.45342005679481906,0.9201352000236511,"year, quarter, customers, revenue, gas, power, operating, higher, fuel, costs, new, winter",0.0
+B5,67,unclassified,0,20,3,0.48434355886358965,,"thank, questions, just, question, operator, follow, queue, limit, analysts, thanks, ask, open",0.0
+B5,68,margin_supply,6,20,0,0.17158349689684416,0.6446630954742432,"year, growth, quarter, going, thank, revenue, business, 2020, results, good, inflation, line",0.0
+B5,69,guidance_demand,4,20,0,0.3666623968827097,0.8263088464736938,"year, think, 2021, tax, 2022, thank, expect, 2020, growth, earnings, just, really",0.0
+B5,70,clinical,6,20,0,0.544066017552426,0.8951997756958008,"think, pandemic, going, people, ve, care, travel, new, telehealth, just, like, question",0.0
+B5,71,margin_supply,3,20,0,0.44991226196289064,0.6880051493644714,"quarter, customers, stores, new, customer, sce, million, year, team, care, energy, rate",0.0
+B5,72,clinical,5,20,0,0.7384420294510691,0.9755357503890991,"covid, just, quarter, think, utilization, year, costs, kind, baseline, going, sort, levels",0.0
+B5,73,credit,12,20,0,0.5928919741981908,0.991191565990448,"year, ratio, loss, quarter, points, accident, think, cat, lines, business, basis, property",0.0
+B5,74,unclassified,0,20,0,0.6600267912212171,,"thank, forward, look, look forward, ll, quarter, talking, joining, year, today, forward talking, care",0.0
+B5,75,margin_supply,7,20,1,0.3392039248817845,0.9470598101615906,"think, capital, just, like, cost, million, billion, year, business, ve, ll, kind",0.0
+B5,76,margin_supply,7,20,0,0.4732025146484375,0.9658312797546387,"quarter, year, ugg, sales, brand, million, growth, inventory, expect, second, approximately, higher",0.0
+B5,77,margin_supply,5,20,0,0.5789749948601973,0.9776872992515564,"sustainability, packaging, year, diversity, communities, business, ve, equity, company, term, long term, long",0.0
+B5,78,margin_supply,18,20,0,0.6489511590254934,0.9984400868415833,"pricing, inflation, price, year, think, going, ve, just, market, say, good, cost",0.0
+B5,79,unclassified,0,20,0,0.4357058876439145,,"just, think, tax, know, impact, really, taxes, rate, okay, right, don, ve",0.0
+B5,80,clinical,4,20,1,0.6025767276161595,0.9257916808128357,"care, health, quarter, members, value, medicare, based, value based, medicare advantage, advantage, year, anthem",0.0
+B5,81,unclassified,0,20,0,0.2981088738692434,,"growth, year, think, ve, just, rate, going, question, share, yes, better, continue",0.0
+B5,82,margin_supply,7,20,0,0.6830041182668586,0.9610069990158081,"going, supply, capacity, think, quarter, just, demand, foundry, ll, year, customers, ve",0.0
+B5,83,unclassified,0,20,2,0.42635481984991774,,"climate, esg, risk, think, data, just, analytics, indices, asset, question, like, impact",0.0
+B5,84,guidance_demand,5,20,0,0.6271487587376645,0.9555585980415344,"year, sustainability, gas, energy, 2020, safety, report, continue, reduction, quarter, emissions, growth",0.0
+B5,85,guidance_demand,12,20,1,0.5279853820800782,0.9763709902763367,"capacity, demand, year, quarter, revenue, think, storage, mass, drives, mass capacity, growth, market",0.0
+B5,86,shareholder_cash,13,20,0,0.6894026906866776,0.9868285059928894,"just, think, going, ve, dividend, year, ll, quarter, good, cash, capital, point",0.0
+B5,87,guidance_demand,7,20,0,0.40994640149568257,0.9157050848007202,"quarter, cash, year, flow, cash flow, second, million, capital, second quarter, billion, growth, cloud",0.0
+B5,88,unclassified,0,20,0,0.7372059069181743,,"today, information, earnings, statements, financial, hp, forward, looking, forward looking, officer, chief, gaap",0.0
+B5,89,shareholder_cash,8,20,0,0.3021461085269326,0.9419023394584656,"ve, esg, year, quarter, know, growth, kind, going, financial, just, cash, performance",0.0
+B5,90,unclassified,0,20,0,0.5888017353258634,,"company, employees, team, thank, work, customers, business, ll, open, strong, questions, proud",0.0
+B5,91,unclassified,0,20,0,0.7866194875616777,,"going, think, don, vaccinated, people, question, testing, just, mandate, working, ll, know",0.0
+B5,92,shareholder_cash,6,20,0,0.5435897827148437,0.9378907680511475,"quarter, year, million, sales, growth, revenue, cash, 2020, compared, q3, issuance, share",0.0
+B5,93,unclassified,0,20,0,0.6299203973067434,,"crypto, really, think, just, digital, clients, space, currency, markets, thanks, market, private",0.0
+B5,94,guidance_demand,5,20,0,0.32181340267783715,0.8833694458007812,"think, really, business, just, growth, ve, year, going, capital, strong, look, terms",0.0
+B5,95,margin_supply,6,20,0,0.28418980648643094,0.8626077175140381,"think, year, just, going, capital, billion, growth, got, ve, good, really, come",0.0
+B5,96,margin_supply,5,20,0,0.3039280138517681,0.8672995567321777,"year, million, think, quarter, going, time, really, inventory, just, second, revenue, cost",0.0
+B5,97,guidance_demand,4,20,4,0.35937230963456,0.9044959545135498,"quarter, year, thank, growth, good, health, clients, ve, second, strong, look, new",0.0
+B5,98,margin_supply,4,20,0,0.43412314967105264,0.9135822653770447,"think, going, just, market, supply, year, ve, strong, demand, don, look, kind",0.0
+B5,99,unclassified,0,20,1,0.2539004877993935,,"thank, year, million, billion, going, sales, quarter, new, like, good, bye, approximately",0.0
+B5,100,unclassified,0,20,1,0.563350476716694,,"marketing, think, really, commerce, just, going, people, know, hosts, airbnb, new, year",0.0
+B5,101,unclassified,0,20,1,0.7508490311472039,,"paramount, sports, content, new, news, cbs, streaming, service, experience, world, entertainment, shows",0.0
+B5,102,clinical,5,20,0,0.27427852028294614,0.7270065546035767,"thank, thanks, just, today, think, ve, morning, good, appreciate, time, great, question",0.0
+B5,103,margin_supply,4,20,0,0.5946267378957648,0.934465765953064,"pandemic, revenue, covid, year, business, company, continue, customers, million, 19, covid 19, quarter",0.0
+B5,104,margin_supply,9,20,1,0.5386990998920641,0.9700403809547424,"just, service, customers, inventory, customer, think, capacity, distribution, going, drivers, really, supply",0.0
+B5,105,guidance_demand,6,20,0,0.31833054391961346,0.9098954200744629,"think, billion, going, million, year, 2022, thank, just, thanks, question, people, kind",0.0
+B5,106,unclassified,0,20,0,0.3253242091128701,,"quarter, year, business, going, think, 2021, ve, half, start, really, ll, operator",0.0
+B5,107,unclassified,0,20,0,0.44790023000616774,,"think, just, china, europe, business, quarter, really, markets, ve, outside, kind, market",0.0
+B5,108,shareholder_cash,3,20,0,0.2525366130628084,0.6257286667823792,"year, growth, revenue, business, really, million, think, quarter, 2021, question, organic, ve",0.0
+B5,109,margin_supply,4,20,2,0.302436667994449,0.6803430318832397,"digital, year, adobe, quarter, stimulus, growth, strong, new, world, people, inflation, business",0.0
+B5,110,margin_supply,7,20,0,0.3854856792249178,0.9094448089599609,"quarter, year, compliance, service, business, demand, growth, customers, operating, continue, network, new",0.0
+B5,111,unclassified,0,20,0,0.39183972007349915,,"think, going, ve, just, really, like, people, thank, know, market, time, right",0.0
+B5,112,margin_supply,4,20,0,0.3568396317331414,0.8522421717643738,"year, new, ve, going, continue, stores, 2021, focused, way, expect, ll, things",0.0
+B5,113,shareholder_cash,3,20,1,0.639579291092722,0.9095888733863831,"year, quarter, systems, space, sales, air, program, billion, intelligence, growth, programs, segment",0.0
+B5,114,guidance_demand,7,20,0,0.5978883442125822,0.9683229327201843,"growth, year, sales, strong, organic, quarter, demand, revenue, increased, business, double, digit",0.0
+B5,115,shareholder_cash,19,20,0,0.6705194573653371,0.9991358518600464,"million, billion, share, year, quarter, cash, capital, dividend, shares, debt, approximately, 2021",0.0
+B5,116,margin_supply,5,20,0,0.3362771285207648,0.8329697847366333,"2021, year, construction, quarter, new, monster, business, 2022, costar, autodesk, launched, design",0.0
+B5,117,unclassified,0,20,1,0.5274212485865543,,"year, tubi, quarter, subscribers, growth, million, revenue, twitter, year year, just, loopnet, time",0.0
+B5,118,guidance_demand,11,20,0,0.5629781622635691,0.9779946208000183,"travel, booking, quarter, bookings, people, year, customers, 2019, business, demand, revenue, brands",0.0
+B5,119,guidance_demand,4,20,4,0.5244946529990748,0.9381154775619507,"think, just, teams, business, ve, year, really, people, clients, digital, work, growth",0.0
+B5,120,credit,13,20,0,0.692470349763569,0.9936880469322205,"quarter, year, loans, million, lower, net, loan, basis, credit, margin, income, balances",0.0
+B5,121,unclassified,0,20,0,0.6511403937088815,,"square, feet, square feet, 000, 000 square, quarter, space, think, just, year, new, market",0.0
+B5,122,unclassified,0,20,0,0.6010271975868626,,"quarter, million, ebitda, business, 2019, second, vegas, regional, las, las vegas, revenues, sports",0.0
+B5,123,guidance_demand,5,20,1,0.40046916760896384,0.911929190158844,"year, quarter, infrastructure, growth, company, state, plan, customers, debt, billion, employees, continue",0.0
+B5,124,guidance_demand,4,20,0,0.6192730953818874,0.9644461870193481,"year, think, corn, demand, crop, going, good, just, ve, strong, sales, brazil",0.0
+B5,125,guidance_demand,8,20,3,0.5585441187808388,0.9642910957336426,"year, demand, growth, revenue, gigawatts, market, energy, storage, quarter, expect, 2021, 2020",0.0
+B5,126,guidance_demand,4,20,0,0.7896241840563323,0.9733478426933289,"statements, gaap, today, financial, measures, earnings, results, morning, forward, looking, forward looking, release",0.0
+B5,127,margin_supply,5,20,4,0.3482509412263569,0.9127947092056274,"customers, new, growth, commerce, data, products, platform, sales, just, home, customer, smart",0.0
