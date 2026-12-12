@@ -1,0 +1,3 @@
+method,repeats,real_gain,higher_or_equal,right_tail_share,mean_changed_share,mean_coverage,singleton_groups
+degrees,199,0.0008599176341903583,0,0.005,0.9714635700970704,4853.0,0
+industry,199,0.0008599176341903583,0,0.005,0.870597596176425,4853.0,147

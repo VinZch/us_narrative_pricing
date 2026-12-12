@@ -1,0 +1,417 @@
+branch,sector_or_all,year,n,issuers,market_cap_n,median_log_mcap,rd_prior_available_n,strict_sue_available_n,time_suspect_n
+gpu_aligned,all,,9210,566,7869,24.17855073591325,2558,800,282
+gpu_aligned,Basic Materials,2021.0,92,23,84,24.199345208198714,47,6,0
+gpu_aligned,Basic Materials,2022.0,92,23,85,24.161665270431048,48,6,1
+gpu_aligned,Basic Materials,2023.0,91,23,85,24.177717232211116,47,5,0
+gpu_aligned,Basic Materials,2024.0,88,22,85,24.237316873695153,47,7,0
+gpu_aligned,Basic Materials,2025.0,44,22,43,24.069378865221914,24,4,3
+gpu_aligned,Communication Services,2021.0,95,21,36,24.44333963459868,11,11,7
+gpu_aligned,Communication Services,2022.0,96,21,36,23.925917253320787,11,9,6
+gpu_aligned,Communication Services,2023.0,92,22,36,23.854240059284756,12,8,6
+gpu_aligned,Communication Services,2024.0,83,20,30,24.783759785473052,12,6,2
+gpu_aligned,Communication Services,2025.0,42,19,14,25.81583759198074,6,3,2
+gpu_aligned,Consumer Cyclical,2021.0,261,70,216,23.794483012543814,29,17,13
+gpu_aligned,Consumer Cyclical,2022.0,252,65,214,23.624571338847467,31,21,8
+gpu_aligned,Consumer Cyclical,2023.0,238,63,204,23.669935851043803,32,25,11
+gpu_aligned,Consumer Cyclical,2024.0,238,62,206,23.761945013294504,35,29,4
+gpu_aligned,Consumer Cyclical,2025.0,98,59,87,23.884288182704285,16,11,1
+gpu_aligned,Consumer Defensive,2021.0,145,38,95,24.577427215577494,11,4,4
+gpu_aligned,Consumer Defensive,2022.0,150,38,101,24.601125220445713,12,7,1
+gpu_aligned,Consumer Defensive,2023.0,147,39,95,24.557798722734372,12,7,2
+gpu_aligned,Consumer Defensive,2024.0,148,39,93,24.512723164019658,12,9,0
+gpu_aligned,Consumer Defensive,2025.0,59,36,38,24.568442993627656,5,3,3
+gpu_aligned,Energy,2021.0,100,28,74,24.024236695447065,8,10,1
+gpu_aligned,Energy,2022.0,94,26,73,24.448501303742898,5,14,0
+gpu_aligned,Energy,2023.0,90,24,74,24.462673955137248,4,15,1
+gpu_aligned,Energy,2024.0,88,23,82,24.517304399156156,4,15,2
+gpu_aligned,Energy,2025.0,44,22,41,24.532076415413293,2,8,4
+gpu_aligned,Financial Services,2021.0,275,72,230,24.11093986651558,4,19,13
+gpu_aligned,Financial Services,2022.0,277,71,235,24.19896200977119,4,15,10
+gpu_aligned,Financial Services,2023.0,273,70,239,24.221839343976193,4,13,5
+gpu_aligned,Financial Services,2024.0,266,69,236,24.44891274648433,4,15,5
+gpu_aligned,Financial Services,2025.0,127,66,115,24.586775878293114,2,5,3
+gpu_aligned,Healthcare,2021.0,245,64,213,24.605909461095226,156,22,17
+gpu_aligned,Healthcare,2022.0,252,66,226,24.469386393029907,166,15,14
+gpu_aligned,Healthcare,2023.0,257,65,231,24.450042959080662,169,23,13
+gpu_aligned,Healthcare,2024.0,253,65,231,24.43075144982976,170,13,5
+gpu_aligned,Healthcare,2025.0,122,64,113,24.27053212555755,80,4,4
+gpu_aligned,Industrials,2021.0,300,77,283,24.097962107604314,55,19,6
+gpu_aligned,Industrials,2022.0,292,76,282,24.06893912314515,58,11,2
+gpu_aligned,Industrials,2023.0,290,74,280,24.170568715590456,62,15,6
+gpu_aligned,Industrials,2024.0,292,75,277,24.387884009594917,66,11,1
+gpu_aligned,Industrials,2025.0,138,73,134,24.452390108525478,36,7,3
+gpu_aligned,Real Estate,2021.0,129,33,113,23.79242234940439,4,21,9
+gpu_aligned,Real Estate,2022.0,126,33,112,23.89199369844587,4,25,2
+gpu_aligned,Real Estate,2023.0,123,31,111,23.76333555343328,4,21,1
+gpu_aligned,Real Estate,2024.0,126,32,113,23.85769961455298,4,20,0
+gpu_aligned,Real Estate,2025.0,62,31,56,23.91926742881985,2,11,1
+gpu_aligned,Technology,2021.0,356,90,297,24.195821172785955,229,40,34
+gpu_aligned,Technology,2022.0,340,87,300,24.21910686180116,235,33,14
+gpu_aligned,Technology,2023.0,334,85,294,24.229329225753517,231,41,11
+gpu_aligned,Technology,2024.0,316,81,285,24.401492828794662,229,36,7
+gpu_aligned,Technology,2025.0,137,79,129,24.37166105004183,97,17,3
+gpu_aligned,Unknown,2021.0,4,1,0,,0,0,0
+gpu_aligned,Unknown,2022.0,4,1,0,,0,0,0
+gpu_aligned,Unknown,2023.0,1,1,0,,0,0,0
+gpu_aligned,Utilities,2021.0,112,29,108,23.83377952254412,0,17,2
+gpu_aligned,Utilities,2022.0,116,30,110,23.95526832567792,0,15,3
+gpu_aligned,Utilities,2023.0,120,30,116,23.90052669893209,0,15,3
+gpu_aligned,Utilities,2024.0,119,30,116,23.968212578449545,0,15,3
+gpu_aligned,Utilities,2025.0,59,30,57,24.06762715697169,0,6,0
+retained,all,,9045,565,7869,24.17855073591325,2558,800,270
+retained,Basic Materials,2021.0,88,22,84,24.199345208198714,47,6,0
+retained,Basic Materials,2022.0,89,23,85,24.161665270431048,48,6,1
+retained,Basic Materials,2023.0,88,23,85,24.177717232211116,47,5,0
+retained,Basic Materials,2024.0,85,22,85,24.237316873695153,47,7,0
+retained,Basic Materials,2025.0,43,22,43,24.069378865221914,24,4,3
+retained,Communication Services,2021.0,78,20,36,24.44333963459868,11,11,4
+retained,Communication Services,2022.0,78,20,36,23.925917253320787,11,9,3
+retained,Communication Services,2023.0,79,21,36,23.854240059284756,12,8,4
+retained,Communication Services,2024.0,72,20,30,24.783759785473052,12,6,2
+retained,Communication Services,2025.0,36,18,14,25.81583759198074,6,3,2
+retained,Consumer Cyclical,2021.0,259,70,216,23.794483012543814,29,17,13
+retained,Consumer Cyclical,2022.0,251,65,214,23.624571338847467,31,21,8
+retained,Consumer Cyclical,2023.0,237,63,204,23.669935851043803,32,25,11
+retained,Consumer Cyclical,2024.0,235,62,206,23.761945013294504,35,29,4
+retained,Consumer Cyclical,2025.0,98,59,87,23.884288182704285,16,11,1
+retained,Consumer Defensive,2021.0,131,37,95,24.577427215577494,11,4,3
+retained,Consumer Defensive,2022.0,138,37,101,24.601125220445713,12,7,1
+retained,Consumer Defensive,2023.0,134,37,95,24.557798722734372,12,7,2
+retained,Consumer Defensive,2024.0,135,37,93,24.512723164019658,12,9,0
+retained,Consumer Defensive,2025.0,54,33,38,24.568442993627656,5,3,3
+retained,Energy,2021.0,99,28,74,24.024236695447065,8,10,1
+retained,Energy,2022.0,94,26,73,24.448501303742898,5,14,0
+retained,Energy,2023.0,89,24,74,24.462673955137248,4,15,1
+retained,Energy,2024.0,88,23,82,24.517304399156156,4,15,2
+retained,Energy,2025.0,43,22,41,24.532076415413293,2,8,4
+retained,Financial Services,2021.0,270,72,230,24.11093986651558,4,19,11
+retained,Financial Services,2022.0,276,71,235,24.19896200977119,4,15,10
+retained,Financial Services,2023.0,273,70,239,24.221839343976193,4,13,5
+retained,Financial Services,2024.0,266,69,236,24.44891274648433,4,15,5
+retained,Financial Services,2025.0,127,66,115,24.586775878293114,2,5,3
+retained,Healthcare,2021.0,244,64,213,24.605909461095226,156,22,17
+retained,Healthcare,2022.0,252,66,226,24.469386393029907,166,15,14
+retained,Healthcare,2023.0,257,65,231,24.450042959080662,169,23,13
+retained,Healthcare,2024.0,252,65,231,24.43075144982976,170,13,5
+retained,Healthcare,2025.0,122,64,113,24.27053212555755,80,4,4
+retained,Industrials,2021.0,299,77,283,24.097962107604314,55,19,6
+retained,Industrials,2022.0,291,76,282,24.06893912314515,58,11,2
+retained,Industrials,2023.0,289,74,280,24.170568715590456,62,15,6
+retained,Industrials,2024.0,291,75,277,24.387884009594917,66,11,1
+retained,Industrials,2025.0,138,73,134,24.452390108525478,36,7,3
+retained,Real Estate,2021.0,129,33,113,23.79242234940439,4,21,9
+retained,Real Estate,2022.0,126,33,112,23.89199369844587,4,25,2
+retained,Real Estate,2023.0,123,31,111,23.76333555343328,4,21,1
+retained,Real Estate,2024.0,125,32,113,23.85769961455298,4,20,0
+retained,Real Estate,2025.0,62,31,56,23.91926742881985,2,11,1
+retained,Technology,2021.0,353,90,297,24.195821172785955,229,40,34
+retained,Technology,2022.0,340,87,300,24.21910686180116,235,33,14
+retained,Technology,2023.0,334,85,294,24.229329225753517,231,41,11
+retained,Technology,2024.0,313,81,285,24.401492828794662,229,36,6
+retained,Technology,2025.0,137,79,129,24.37166105004183,97,17,3
+retained,Unknown,2021.0,4,1,0,,0,0,0
+retained,Unknown,2022.0,4,1,0,,0,0,0
+retained,Unknown,2023.0,1,1,0,,0,0,0
+retained,Utilities,2021.0,112,29,108,23.83377952254412,0,17,2
+retained,Utilities,2022.0,116,30,110,23.95526832567792,0,15,3
+retained,Utilities,2023.0,120,30,116,23.90052669893209,0,15,3
+retained,Utilities,2024.0,119,30,116,23.968212578449545,0,15,3
+retained,Utilities,2025.0,59,30,57,24.06762715697169,0,6,0
+paired_change,all,,6361,533,5604,24.20358140527197,1840,579,147
+paired_change,Basic Materials,2022.0,66,22,63,24.161665270431048,35,6,0
+paired_change,Basic Materials,2023.0,87,22,84,24.17885902316231,46,5,0
+paired_change,Basic Materials,2024.0,84,21,84,24.23960767347547,46,7,0
+paired_change,Basic Materials,2025.0,43,22,43,24.069378865221914,24,4,3
+paired_change,Communication Services,2022.0,58,20,27,23.830817794330024,8,7,2
+paired_change,Communication Services,2023.0,77,20,36,23.854240059284756,12,8,3
+paired_change,Communication Services,2024.0,67,19,27,25.48254702620117,12,5,2
+paired_change,Communication Services,2025.0,36,18,14,25.81583759198074,6,3,2
+paired_change,Consumer Cyclical,2022.0,185,63,159,23.597429644480744,23,18,6
+paired_change,Consumer Cyclical,2023.0,231,62,199,23.696053202007956,32,25,10
+paired_change,Consumer Cyclical,2024.0,231,62,203,23.766237324792716,34,29,4
+paired_change,Consumer Cyclical,2025.0,97,58,87,23.884288182704285,16,11,1
+paired_change,Consumer Defensive,2022.0,97,35,73,24.572887273152308,9,6,1
+paired_change,Consumer Defensive,2023.0,127,36,92,24.547958411625764,12,7,2
+paired_change,Consumer Defensive,2024.0,130,36,91,24.512723164019658,12,9,0
+paired_change,Consumer Defensive,2025.0,51,31,35,24.59732776184458,3,3,2
+paired_change,Energy,2022.0,68,23,53,24.472778725426167,3,11,0
+paired_change,Energy,2023.0,87,23,72,24.484821931827753,4,14,1
+paired_change,Energy,2024.0,84,23,78,24.517304399156156,4,14,2
+paired_change,Energy,2025.0,43,22,41,24.532076415413293,2,8,4
+paired_change,Financial Services,2022.0,205,69,175,24.183220436088185,3,14,8
+paired_change,Financial Services,2023.0,272,70,238,24.223717891195708,4,13,5
+paired_change,Financial Services,2024.0,265,68,236,24.44891274648433,4,15,5
+paired_change,Financial Services,2025.0,127,66,115,24.586775878293114,2,5,3
+paired_change,Healthcare,2022.0,183,64,164,24.436910687302976,119,12,8
+paired_change,Healthcare,2023.0,255,65,230,24.438408992736917,168,23,12
+paired_change,Healthcare,2024.0,247,65,227,24.43075144982976,168,13,5
+paired_change,Healthcare,2025.0,122,64,113,24.27053212555755,80,4,4
+paired_change,Industrials,2022.0,214,73,208,24.041008386368862,43,8,2
+paired_change,Industrials,2023.0,287,73,279,24.16607180854901,62,15,5
+paired_change,Industrials,2024.0,287,74,275,24.381169456582846,66,11,1
+paired_change,Industrials,2025.0,136,72,132,24.43540858558777,36,7,3
+paired_change,Real Estate,2022.0,92,32,82,23.877461178407636,3,19,1
+paired_change,Real Estate,2023.0,123,31,111,23.76333555343328,4,21,1
+paired_change,Real Estate,2024.0,122,32,110,23.850721761102356,4,20,0
+paired_change,Real Estate,2025.0,62,31,56,23.91926742881985,2,11,1
+paired_change,Technology,2022.0,252,85,223,24.234890110451104,175,26,10
+paired_change,Technology,2023.0,334,85,294,24.229329225753517,231,41,11
+paired_change,Technology,2024.0,308,81,280,24.39739741004425,227,36,6
+paired_change,Technology,2025.0,135,77,127,24.356711801712525,96,17,3
+paired_change,Unknown,2022.0,3,1,0,,0,0,0
+paired_change,Unknown,2023.0,1,1,0,,0,0,0
+paired_change,Utilities,2022.0,85,30,81,23.983770936863763,0,12,2
+paired_change,Utilities,2023.0,119,30,115,23.908385905007183,0,15,3
+paired_change,Utilities,2024.0,118,30,116,23.968212578449545,0,15,3
+paired_change,Utilities,2025.0,58,29,56,24.041847844021383,0,6,0
+formation_with_calibration,all,,6345,529,5593,24.20702012468617,1830,582,144
+formation_with_calibration,Basic Materials,2022.0,66,22,63,24.161665270431048,35,6,0
+formation_with_calibration,Basic Materials,2023.0,87,22,84,24.17885902316231,46,5,0
+formation_with_calibration,Basic Materials,2024.0,84,21,84,24.23960767347547,46,7,0
+formation_with_calibration,Basic Materials,2025.0,42,21,42,24.074546010286657,23,4,3
+formation_with_calibration,Communication Services,2022.0,57,19,27,23.830817794330024,8,7,1
+formation_with_calibration,Communication Services,2023.0,78,20,36,23.854240059284756,12,8,3
+formation_with_calibration,Communication Services,2024.0,69,20,30,24.783759785473052,12,6,2
+formation_with_calibration,Communication Services,2025.0,36,18,14,25.81583759198074,6,3,2
+formation_with_calibration,Consumer Cyclical,2022.0,186,63,160,23.59703558431743,23,18,6
+formation_with_calibration,Consumer Cyclical,2023.0,236,62,204,23.669935851043803,32,25,11
+formation_with_calibration,Consumer Cyclical,2024.0,231,61,203,23.766237324792716,33,29,4
+formation_with_calibration,Consumer Cyclical,2025.0,96,58,85,23.884288182704285,16,11,1
+formation_with_calibration,Consumer Defensive,2022.0,95,34,69,24.64080894835977,9,6,1
+formation_with_calibration,Consumer Defensive,2023.0,131,35,94,24.547958411625764,12,7,2
+formation_with_calibration,Consumer Defensive,2024.0,128,35,89,24.520931255569,12,9,0
+formation_with_calibration,Consumer Defensive,2025.0,54,33,38,24.568442993627656,5,3,3
+formation_with_calibration,Energy,2022.0,66,23,51,24.5057134119337,3,11,0
+formation_with_calibration,Energy,2023.0,88,23,73,24.468112143237136,4,15,1
+formation_with_calibration,Energy,2024.0,81,22,75,24.574513406306433,4,15,2
+formation_with_calibration,Energy,2025.0,43,22,41,24.532076415413293,2,8,4
+formation_with_calibration,Financial Services,2022.0,194,67,168,24.191091222929686,3,14,5
+formation_with_calibration,Financial Services,2023.0,269,69,236,24.230434346906428,4,13,5
+formation_with_calibration,Financial Services,2024.0,264,68,235,24.456692895035957,4,15,5
+formation_with_calibration,Financial Services,2025.0,125,65,113,24.569978612014022,2,5,3
+formation_with_calibration,Healthcare,2022.0,179,62,160,24.541642886046443,117,12,8
+formation_with_calibration,Healthcare,2023.0,250,64,226,24.438408992736917,164,23,12
+formation_with_calibration,Healthcare,2024.0,250,64,230,24.431025827541543,169,13,5
+formation_with_calibration,Healthcare,2025.0,120,63,111,24.293868329253737,78,4,4
+formation_with_calibration,Industrials,2022.0,213,72,207,24.019814229338923,42,8,2
+formation_with_calibration,Industrials,2023.0,287,73,279,24.16607180854901,61,15,5
+formation_with_calibration,Industrials,2024.0,284,73,276,24.38968905376327,65,11,1
+formation_with_calibration,Industrials,2025.0,137,73,133,24.445251184099256,35,7,3
+formation_with_calibration,Real Estate,2022.0,92,32,82,23.877461178407636,3,19,1
+formation_with_calibration,Real Estate,2023.0,123,31,111,23.76333555343328,4,21,1
+formation_with_calibration,Real Estate,2024.0,121,31,109,23.86175947434058,4,20,0
+formation_with_calibration,Real Estate,2025.0,62,31,56,23.91926742881985,2,11,1
+formation_with_calibration,Technology,2022.0,252,85,222,24.20202027518585,173,26,10
+formation_with_calibration,Technology,2023.0,334,85,294,24.229329225753517,231,41,11
+formation_with_calibration,Technology,2024.0,313,81,285,24.401492828794662,229,36,6
+formation_with_calibration,Technology,2025.0,137,79,129,24.37166105004183,97,17,3
+formation_with_calibration,Unknown,2022.0,3,1,0,,0,0,0
+formation_with_calibration,Unknown,2023.0,1,1,0,,0,0,0
+formation_with_calibration,Utilities,2022.0,84,29,81,23.983770936863763,0,12,1
+formation_with_calibration,Utilities,2023.0,119,30,115,23.892667492856994,0,15,3
+formation_with_calibration,Utilities,2024.0,119,30,116,23.968212578449545,0,15,3
+formation_with_calibration,Utilities,2025.0,59,30,57,24.06762715697169,0,6,0
+formation_holdout,all,,4858,526,4303,24.24128774246356,1414,443,109
+formation_holdout,Basic Materials,2023.0,87,22,84,24.17885902316231,46,5,0
+formation_holdout,Basic Materials,2024.0,84,21,84,24.23960767347547,46,7,0
+formation_holdout,Basic Materials,2025.0,42,21,42,24.074546010286657,23,4,3
+formation_holdout,Communication Services,2023.0,78,20,36,23.854240059284756,12,8,3
+formation_holdout,Communication Services,2024.0,69,20,30,24.783759785473052,12,6,2
+formation_holdout,Communication Services,2025.0,36,18,14,25.81583759198074,6,3,2
+formation_holdout,Consumer Cyclical,2023.0,236,62,204,23.669935851043803,32,25,11
+formation_holdout,Consumer Cyclical,2024.0,231,61,203,23.766237324792716,33,29,4
+formation_holdout,Consumer Cyclical,2025.0,96,58,85,23.884288182704285,16,11,1
+formation_holdout,Consumer Defensive,2023.0,131,35,94,24.547958411625764,12,7,2
+formation_holdout,Consumer Defensive,2024.0,128,35,89,24.520931255569,12,9,0
+formation_holdout,Consumer Defensive,2025.0,54,33,38,24.568442993627656,5,3,3
+formation_holdout,Energy,2023.0,88,23,73,24.468112143237136,4,15,1
+formation_holdout,Energy,2024.0,81,22,75,24.574513406306433,4,15,2
+formation_holdout,Energy,2025.0,43,22,41,24.532076415413293,2,8,4
+formation_holdout,Financial Services,2023.0,269,69,236,24.230434346906428,4,13,5
+formation_holdout,Financial Services,2024.0,264,68,235,24.456692895035957,4,15,5
+formation_holdout,Financial Services,2025.0,125,65,113,24.569978612014022,2,5,3
+formation_holdout,Healthcare,2023.0,250,64,226,24.438408992736917,164,23,12
+formation_holdout,Healthcare,2024.0,250,64,230,24.431025827541543,169,13,5
+formation_holdout,Healthcare,2025.0,120,63,111,24.293868329253737,78,4,4
+formation_holdout,Industrials,2023.0,287,73,279,24.16607180854901,61,15,5
+formation_holdout,Industrials,2024.0,284,73,276,24.38968905376327,65,11,1
+formation_holdout,Industrials,2025.0,137,73,133,24.445251184099256,35,7,3
+formation_holdout,Real Estate,2023.0,123,31,111,23.76333555343328,4,21,1
+formation_holdout,Real Estate,2024.0,121,31,109,23.86175947434058,4,20,0
+formation_holdout,Real Estate,2025.0,62,31,56,23.91926742881985,2,11,1
+formation_holdout,Technology,2023.0,334,85,294,24.229329225753517,231,41,11
+formation_holdout,Technology,2024.0,313,81,285,24.401492828794662,229,36,6
+formation_holdout,Technology,2025.0,137,79,129,24.37166105004183,97,17,3
+formation_holdout,Unknown,2023.0,1,1,0,,0,0,0
+formation_holdout,Utilities,2023.0,119,30,115,23.892667492856994,0,15,3
+formation_holdout,Utilities,2024.0,119,30,116,23.968212578449545,0,15,3
+formation_holdout,Utilities,2025.0,59,30,57,24.06762715697169,0,6,0
+market_matched,all,,8548,518,7869,24.17855073591325,2558,800,229
+market_matched,Basic Materials,2021.0,84,21,84,24.199345208198714,47,6,0
+market_matched,Basic Materials,2022.0,85,22,85,24.161665270431048,48,6,1
+market_matched,Basic Materials,2023.0,85,22,85,24.177717232211116,47,5,0
+market_matched,Basic Materials,2024.0,85,22,85,24.237316873695153,47,7,0
+market_matched,Basic Materials,2025.0,43,22,43,24.069378865221914,24,4,3
+market_matched,Communication Services,2021.0,61,16,36,24.44333963459868,11,11,4
+market_matched,Communication Services,2022.0,64,16,36,23.925917253320787,11,9,2
+market_matched,Communication Services,2023.0,65,17,36,23.854240059284756,12,8,3
+market_matched,Communication Services,2024.0,60,17,30,24.783759785473052,12,6,1
+market_matched,Communication Services,2025.0,30,15,14,25.81583759198074,6,3,1
+market_matched,Consumer Cyclical,2021.0,244,66,216,23.794483012543814,29,17,13
+market_matched,Consumer Cyclical,2022.0,245,62,214,23.624571338847467,31,21,8
+market_matched,Consumer Cyclical,2023.0,232,61,204,23.669935851043803,32,25,11
+market_matched,Consumer Cyclical,2024.0,234,61,206,23.761945013294504,35,29,4
+market_matched,Consumer Cyclical,2025.0,98,59,87,23.884288182704285,16,11,1
+market_matched,Consumer Defensive,2021.0,124,35,95,24.577427215577494,11,4,2
+market_matched,Consumer Defensive,2022.0,131,35,101,24.601125220445713,12,7,1
+market_matched,Consumer Defensive,2023.0,125,34,95,24.557798722734372,12,7,2
+market_matched,Consumer Defensive,2024.0,125,34,93,24.512723164019658,12,9,0
+market_matched,Consumer Defensive,2025.0,51,31,38,24.568442993627656,5,3,3
+market_matched,Energy,2021.0,79,22,74,24.024236695447065,8,10,1
+market_matched,Energy,2022.0,77,21,73,24.448501303742898,5,14,0
+market_matched,Energy,2023.0,75,20,74,24.462673955137248,4,15,1
+market_matched,Energy,2024.0,82,21,82,24.517304399156156,4,15,1
+market_matched,Energy,2025.0,41,21,41,24.532076415413293,2,8,4
+market_matched,Financial Services,2021.0,247,64,230,24.11093986651558,4,19,8
+market_matched,Financial Services,2022.0,252,65,235,24.19896200977119,4,15,6
+market_matched,Financial Services,2023.0,255,64,239,24.221839343976193,4,13,4
+market_matched,Financial Services,2024.0,253,65,236,24.44891274648433,4,15,4
+market_matched,Financial Services,2025.0,122,63,115,24.586775878293114,2,5,3
+market_matched,Healthcare,2021.0,226,59,213,24.605909461095226,156,22,16
+market_matched,Healthcare,2022.0,238,62,226,24.469386393029907,166,15,12
+market_matched,Healthcare,2023.0,243,62,231,24.450042959080662,169,23,12
+market_matched,Healthcare,2024.0,243,63,231,24.43075144982976,170,13,4
+market_matched,Healthcare,2025.0,118,62,113,24.27053212555755,80,4,4
+market_matched,Industrials,2021.0,291,75,283,24.097962107604314,55,19,4
+market_matched,Industrials,2022.0,290,75,282,24.06893912314515,58,11,2
+market_matched,Industrials,2023.0,288,73,280,24.170568715590456,62,15,5
+market_matched,Industrials,2024.0,285,73,277,24.387884009594917,66,11,1
+market_matched,Industrials,2025.0,138,73,134,24.452390108525478,36,7,3
+market_matched,Real Estate,2021.0,117,30,113,23.79242234940439,4,21,5
+market_matched,Real Estate,2022.0,116,30,112,23.89199369844587,4,25,1
+market_matched,Real Estate,2023.0,115,29,111,23.76333555343328,4,21,1
+market_matched,Real Estate,2024.0,117,30,113,23.85769961455298,4,20,0
+market_matched,Real Estate,2025.0,58,29,56,23.91926742881985,2,11,1
+market_matched,Technology,2021.0,320,82,297,24.195821172785955,229,40,24
+market_matched,Technology,2022.0,324,82,300,24.21910686180116,235,33,14
+market_matched,Technology,2023.0,318,81,294,24.229329225753517,231,41,11
+market_matched,Technology,2024.0,307,79,285,24.401492828794662,229,36,5
+market_matched,Technology,2025.0,135,78,129,24.37166105004183,97,17,3
+market_matched,Utilities,2021.0,108,28,108,23.83377952254412,0,17,2
+market_matched,Utilities,2022.0,110,29,110,23.95526832567792,0,15,1
+market_matched,Utilities,2023.0,116,29,116,23.90052669893209,0,15,3
+market_matched,Utilities,2024.0,116,29,116,23.968212578449545,0,15,3
+market_matched,Utilities,2025.0,57,29,57,24.06762715697169,0,6,0
+legacy_common,all,,6622,511,6101,24.203323613151216,1994,614,149
+legacy_common,Basic Materials,2022.0,84,21,84,24.162521451568303,47,6,1
+legacy_common,Basic Materials,2023.0,84,21,84,24.17885902316231,46,5,0
+legacy_common,Basic Materials,2024.0,85,22,85,24.237316873695153,47,7,0
+legacy_common,Basic Materials,2025.0,43,22,43,24.069378865221914,24,4,3
+legacy_common,Communication Services,2022.0,64,16,36,23.925917253320787,11,9,2
+legacy_common,Communication Services,2023.0,64,16,36,23.854240059284756,12,8,2
+legacy_common,Communication Services,2024.0,60,17,30,24.783759785473052,12,6,1
+legacy_common,Communication Services,2025.0,30,15,14,25.81583759198074,6,3,1
+legacy_common,Consumer Cyclical,2022.0,245,62,214,23.624571338847467,31,21,8
+legacy_common,Consumer Cyclical,2023.0,232,61,204,23.669935851043803,32,25,11
+legacy_common,Consumer Cyclical,2024.0,232,61,205,23.766237324792716,34,29,4
+legacy_common,Consumer Cyclical,2025.0,98,59,87,23.884288182704285,16,11,1
+legacy_common,Consumer Defensive,2022.0,128,34,98,24.595147701676517,12,7,1
+legacy_common,Consumer Defensive,2023.0,125,34,95,24.557798722734372,12,7,2
+legacy_common,Consumer Defensive,2024.0,123,34,92,24.51682720979433,12,9,0
+legacy_common,Consumer Defensive,2025.0,51,31,38,24.568442993627656,5,3,3
+legacy_common,Energy,2022.0,77,21,73,24.448501303742898,5,14,0
+legacy_common,Energy,2023.0,74,19,73,24.468112143237136,4,15,1
+legacy_common,Energy,2024.0,81,21,81,24.528156568038504,4,15,1
+legacy_common,Energy,2025.0,41,21,41,24.532076415413293,2,8,4
+legacy_common,Financial Services,2022.0,250,65,235,24.19896200977119,4,15,6
+legacy_common,Financial Services,2023.0,254,64,238,24.223717891195708,4,13,4
+legacy_common,Financial Services,2024.0,252,64,236,24.44891274648433,4,15,4
+legacy_common,Financial Services,2025.0,122,63,115,24.586775878293114,2,5,3
+legacy_common,Healthcare,2022.0,235,61,223,24.45807637813513,163,15,12
+legacy_common,Healthcare,2023.0,242,62,230,24.452599517670773,168,23,12
+legacy_common,Healthcare,2024.0,242,62,230,24.431025827541543,169,13,4
+legacy_common,Healthcare,2025.0,118,62,113,24.27053212555755,80,4,4
+legacy_common,Industrials,2022.0,290,75,282,24.06893912314515,58,11,2
+legacy_common,Industrials,2023.0,288,73,280,24.170568715590456,62,15,5
+legacy_common,Industrials,2024.0,284,73,276,24.38968905376327,65,11,1
+legacy_common,Industrials,2025.0,137,73,133,24.445251184099256,35,7,3
+legacy_common,Real Estate,2022.0,116,30,112,23.89199369844587,4,25,1
+legacy_common,Real Estate,2023.0,115,29,111,23.76333555343328,4,21,1
+legacy_common,Real Estate,2024.0,116,30,112,23.858427468734227,4,20,0
+legacy_common,Real Estate,2025.0,58,29,56,23.91926742881985,2,11,1
+legacy_common,Technology,2022.0,324,82,300,24.21910686180116,235,33,14
+legacy_common,Technology,2023.0,318,81,294,24.229329225753517,231,41,11
+legacy_common,Technology,2024.0,307,79,285,24.401492828794662,229,36,5
+legacy_common,Technology,2025.0,135,78,129,24.37166105004183,97,17,3
+legacy_common,Utilities,2022.0,109,28,109,23.934839101675045,0,15,1
+legacy_common,Utilities,2023.0,116,29,116,23.90052669893209,0,15,3
+legacy_common,Utilities,2024.0,116,29,116,23.968212578449545,0,15,3
+legacy_common,Utilities,2025.0,57,29,57,24.06762715697169,0,6,0
+new_common_train_pool,all,,5608,496,5172,24.21271826264939,1696,533,121
+new_common_train_pool,Basic Materials,2022.0,42,21,42,24.159795439071353,24,4,0
+new_common_train_pool,Basic Materials,2023.0,84,21,84,24.17885902316231,46,5,0
+new_common_train_pool,Basic Materials,2024.0,84,21,84,24.23960767347547,46,7,0
+new_common_train_pool,Basic Materials,2025.0,42,21,42,24.074546010286657,23,4,3
+new_common_train_pool,Communication Services,2022.0,32,16,18,23.799294357955503,6,4,0
+new_common_train_pool,Communication Services,2023.0,64,16,36,23.854240059284756,12,8,2
+new_common_train_pool,Communication Services,2024.0,57,17,30,24.783759785473052,12,6,1
+new_common_train_pool,Communication Services,2025.0,30,15,14,25.81583759198074,6,3,1
+new_common_train_pool,Consumer Cyclical,2022.0,122,61,107,23.570663222707324,16,11,5
+new_common_train_pool,Consumer Cyclical,2023.0,232,61,204,23.669935851043803,32,25,11
+new_common_train_pool,Consumer Cyclical,2024.0,230,60,203,23.766237324792716,33,29,4
+new_common_train_pool,Consumer Cyclical,2025.0,96,58,85,23.884288182704285,16,11,1
+new_common_train_pool,Consumer Defensive,2022.0,61,32,47,24.64080894835977,6,4,0
+new_common_train_pool,Consumer Defensive,2023.0,124,33,94,24.547958411625764,12,7,2
+new_common_train_pool,Consumer Defensive,2024.0,120,32,89,24.520931255569,12,9,0
+new_common_train_pool,Consumer Defensive,2025.0,51,31,38,24.568442993627656,5,3,3
+new_common_train_pool,Energy,2022.0,37,19,35,24.5057134119337,2,8,0
+new_common_train_pool,Energy,2023.0,74,19,73,24.468112143237136,4,15,1
+new_common_train_pool,Energy,2024.0,75,20,75,24.574513406306433,4,15,1
+new_common_train_pool,Energy,2025.0,41,21,41,24.532076415413293,2,8,4
+new_common_train_pool,Financial Services,2022.0,120,61,114,24.191091222929686,2,9,2
+new_common_train_pool,Financial Services,2023.0,251,63,236,24.230434346906428,4,13,4
+new_common_train_pool,Financial Services,2024.0,251,64,235,24.456692895035957,4,15,4
+new_common_train_pool,Financial Services,2025.0,120,62,113,24.569978612014022,2,5,3
+new_common_train_pool,Healthcare,2022.0,114,58,108,24.485805316927802,79,8,4
+new_common_train_pool,Healthcare,2023.0,238,61,226,24.438408992736917,164,23,12
+new_common_train_pool,Healthcare,2024.0,242,62,230,24.431025827541543,169,13,4
+new_common_train_pool,Healthcare,2025.0,116,61,111,24.293868329253737,78,4,4
+new_common_train_pool,Industrials,2022.0,144,72,140,24.041008386368862,28,6,1
+new_common_train_pool,Industrials,2023.0,287,73,279,24.16607180854901,61,15,5
+new_common_train_pool,Industrials,2024.0,284,73,276,24.38968905376327,65,11,1
+new_common_train_pool,Industrials,2025.0,137,73,133,24.445251184099256,35,7,3
+new_common_train_pool,Real Estate,2022.0,58,29,56,23.859439236635275,2,10,0
+new_common_train_pool,Real Estate,2023.0,115,29,111,23.76333555343328,4,21,1
+new_common_train_pool,Real Estate,2024.0,113,29,109,23.86175947434058,4,20,0
+new_common_train_pool,Real Estate,2025.0,58,29,56,23.91926742881985,2,11,1
+new_common_train_pool,Technology,2022.0,160,81,148,24.20202027518585,117,18,8
+new_common_train_pool,Technology,2023.0,318,81,294,24.229329225753517,231,41,11
+new_common_train_pool,Technology,2024.0,307,79,285,24.401492828794662,229,36,5
+new_common_train_pool,Technology,2025.0,135,78,129,24.37166105004183,97,17,3
+new_common_train_pool,Utilities,2022.0,54,28,54,23.91421444498442,0,8,0
+new_common_train_pool,Utilities,2023.0,115,29,115,23.892667492856994,0,15,3
+new_common_train_pool,Utilities,2024.0,116,29,116,23.968212578449545,0,15,3
+new_common_train_pool,Utilities,2025.0,57,29,57,24.06762715697169,0,6,0
+new_common_holdout,all,,2762,490,2551,24.298386674614196,844,255,49
+new_common_holdout,Basic Materials,2024.0,84,21,84,24.23960767347547,46,7,0
+new_common_holdout,Basic Materials,2025.0,42,21,42,24.074546010286657,23,4,3
+new_common_holdout,Communication Services,2024.0,57,17,30,24.783759785473052,12,6,1
+new_common_holdout,Communication Services,2025.0,30,15,14,25.81583759198074,6,3,1
+new_common_holdout,Consumer Cyclical,2024.0,230,60,203,23.766237324792716,33,29,4
+new_common_holdout,Consumer Cyclical,2025.0,96,58,85,23.884288182704285,16,11,1
+new_common_holdout,Consumer Defensive,2024.0,120,32,89,24.520931255569,12,9,0
+new_common_holdout,Consumer Defensive,2025.0,51,31,38,24.568442993627656,5,3,3
+new_common_holdout,Energy,2024.0,75,20,75,24.574513406306433,4,15,1
+new_common_holdout,Energy,2025.0,41,21,41,24.532076415413293,2,8,4
+new_common_holdout,Financial Services,2024.0,251,64,235,24.456692895035957,4,15,4
+new_common_holdout,Financial Services,2025.0,120,62,113,24.569978612014022,2,5,3
+new_common_holdout,Healthcare,2024.0,242,62,230,24.431025827541543,169,13,4
+new_common_holdout,Healthcare,2025.0,116,61,111,24.293868329253737,78,4,4
+new_common_holdout,Industrials,2024.0,284,73,276,24.38968905376327,65,11,1
+new_common_holdout,Industrials,2025.0,137,73,133,24.445251184099256,35,7,3
+new_common_holdout,Real Estate,2024.0,113,29,109,23.86175947434058,4,20,0
+new_common_holdout,Real Estate,2025.0,58,29,56,23.91926742881985,2,11,1
+new_common_holdout,Technology,2024.0,307,79,285,24.401492828794662,229,36,5
+new_common_holdout,Technology,2025.0,135,78,129,24.37166105004183,97,17,3
+new_common_holdout,Utilities,2024.0,116,29,116,23.968212578449545,0,15,3
+new_common_holdout,Utilities,2025.0,57,29,57,24.06762715697169,0,6,0

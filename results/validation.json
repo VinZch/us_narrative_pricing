@@ -1,0 +1,21 @@
+{
+  "formation_calls": 4858,
+  "market_calls": 2762,
+  "split_checks": 68218,
+  "random_graphs": 398,
+  "checked": [
+    "keys",
+    "common support",
+    "states",
+    "probabilities",
+    "own and peer dates",
+    "Brier",
+    "RMSE",
+    "MAE",
+    "delta R2",
+    "label realization",
+    "surprise identity",
+    "placebo count and graph integrity"
+  ],
+  "future_mutation": "own history and peer inputs unchanged for earlier calls"
+}

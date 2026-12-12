@@ -1,0 +1,5 @@
+representation,atom,topic,topic_hits,top20_count,top20_ai,cosine_coherence,prototype_cosine,keywords,ai_weight,mean_contribution,mean_abs_quarter_change,correlation_atom_change_keyword_change
+B5,2,automation,7,20,9,0.6676862214740954,0.9770524501800536,"cloud, data, new, customer, security, power, teams, platform, industry, ai, design, 5g",0.45,0.27444053,0.12555833,0.2016364796481942
+B5,7,investment,3,20,9,0.7167857923005757,0.9521825313568116,"new, market, test, going, chip, etch, design, chips, innovation, think, logic, fusion",0.45,0.07391379,0.033260763,0.1795787937079077
+B5,46,ai_products,3,20,3,0.6210562455026727,0.9263148307800292,"visa, digital, pay, money, new, bank, direct, debit, payments, card, account, payment",0.15,0.014526684,0.009201224,-0.0199570001444309
+B5,47,automation,7,20,9,0.6950672350431744,0.986757755279541,"cloud, data, center, data center, customers, storage, software, security, year, service, ai, enterprise",0.45,0.09543114,0.037843894,0.1890987060859751

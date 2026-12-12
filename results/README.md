@@ -1,16 +1,15 @@
-# 实证图表
+# 课程版结果
 
-结果来自 [v0.2.0-rebuild](https://github.com/VinZch/us_narrative_pricing/releases/tag/v0.2.0-rebuild) 的 CPU 实证快照。变量、样本与统计口径见[实证报告](../docs/empirical-report.md)。
+以下对应 2026 年 12 月 12 日课程版。[正文](../docs/research-report.docx)说明样本、单位和结论。
 
-| 图 | 预览 | 矢量版 | 对应结果表 |
-| --- | --- | --- | --- |
-| 1　研究流程与样本漏斗 | [PNG](figures/figure_1_pipeline.png) | [PDF](figures/figure_1_pipeline.pdf) | [样本漏斗](tables/sample_funnel.csv) |
-| 2　叙事表征与主题 | [PNG](figures/figure_2_representation.png) | [PDF](figures/figure_2_representation.pdf) | [表征对照](tables/representation_comparison.csv) · [主题时序](tables/topic_quarters.csv) · [原子诊断](tables/narrative_atoms.csv) |
-| 3　同群扩散 | [PNG](figures/figure_3_diffusion.png) | [PDF](figures/figure_3_diffusion.pdf) | [网络对照](tables/network_comparison.csv) · [阶段参数](tables/hawkes_parameters.csv) |
-| 4　样本外文本定价 | [PNG](figures/figure_4_text_pricing.png) | [PDF](figures/figure_4_text_pricing.pdf) | [增量 R²](tables/forward_text_gain.csv) · [五分位](tables/text_quintiles.csv) · [场域差值](tables/text_prepared_qa.csv) |
-| 5　动态事件响应 | [PNG](figures/figure_5_dynamic.png) | [PDF](figures/figure_5_dynamic.pdf) | [逐日估计](tables/dynamic_response.csv) |
-| 6　六类模型 | [PNG](figures/figure_6_estimators.png) | [PDF](figures/figure_6_estimators.pdf) | [模型矩阵](tables/model_matrix.csv) |
-| 7　森林异质性 | [PNG](figures/figure_7_heterogeneity.png) | [PDF](figures/figure_7_heterogeneity.pdf) | [BLP/GATES](tables/blp_gates.csv) · [CLAN](tables/clan.csv) · [TreeSHAP](tables/treeshap.csv) |
-| 8　稳健性与证伪 | [PNG](figures/figure_8_robustness.png) | [PDF](figures/figure_8_robustness.pdf) | [稳健性矩阵](tables/robustness_matrix.csv) · [置换](tables/peer_quarter_permutation.csv) · [发布日期](tables/chatgpt_repricing.csv) |
+| 分析 | 主表 | 图 |
+| --- | --- | --- |
+| 样本覆盖 | [分支及支持量](tables/sample_branches.csv) | [样本分支](figures/01_sample_branches.png) |
+| 词典与稀疏语义 | [角色测量](tables/measurement_by_role.csv) · [企业内相关](tables/indicator_correlations.csv) · [人工支持](tables/human_support.csv) | [原子](figures/02_atoms.png) · [企业间与企业内](figures/03_measurement.png) |
+| 概率与强度 | [三状态](tables/state_rates.csv) · [形成对照](tables/formation_contrasts.csv) · [强度](tables/strength_metrics.csv) | [状态时序](figures/04_state.png) · [校准及误差](figures/05_calibration.png) |
+| 同群增量 | [真实图消融](tables/peer_ablation.csv) · [两套随机图](tables/network_placebo_summary.csv) | [结构诊断](figures/06_network.png) |
+| 市场反应 | [条件关联](tables/pricing_associations.csv) · [预测增量](tables/pricing_contrasts.csv) · [旧口径桥接](tables/pricing_bridge.csv) | [三窗系数](figures/07_market.png) · [逐周影响](figures/08_weekly.png) |
 
-[全部 CSV](tables/) · [原始运行指纹](cpu_manifest.json) · [分阶段复算](audit/replay_compare.log) · [结构和哈希复验](audit/checksum_verify.log) · [制图验收](audit/final_checks.json)
+[形成事件预测](state_predictions.parquet) · [三窗事件预测](market_predictions.parquet) · [时间折核对](market_split_audit.parquet) · [研究卡](research_card.json) · [正式程序检查](validation.json)
+
+结果表中标为旧 M5、Hawkes 或森林的行服务于正文的口径对照与失败诊断。

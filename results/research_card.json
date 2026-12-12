@@ -1,0 +1,76 @@
+{
+  "event_id": "ABNB:2023Q4",
+  "company": "Airbnb, Inc.",
+  "reporting_period": "2023Q4",
+  "call_date": "2024-02-13",
+  "prior_calls_oldest_first": "0000",
+  "last_own_call": "2023-11-01",
+  "probability": 0.05563141386800168,
+  "state": "S0",
+  "fit_cutoff": "2024-01-01",
+  "hit": 1,
+  "signal": 0.9443685861319984,
+  "keyword_per_1000": 28.037383177570092,
+  "sae_event": 0.4937717467546463,
+  "prepared_quote": "And third, there is a new platform shift with AI, and it will allow us to do things we never could have imagined.",
+  "qa_quote": "So we're not going to be building a large language model.",
+  "qa_time": "规则候选为未来战略表述，具体含义需结合问答上下文人工核查。",
+  "peer_last": "2024-02-08",
+  "peer_count": 9,
+  "peer_hit": 0.4242711303062511,
+  "peer_edges": [
+    {
+      "symbol": "BKNG",
+      "peer_date": "2023-11-02",
+      "weight": 0.15071736045506962
+    },
+    {
+      "symbol": "EXPE",
+      "peer_date": "2024-02-08",
+      "weight": 0.1430545445700276
+    },
+    {
+      "symbol": "HLT",
+      "peer_date": "2024-02-07",
+      "weight": 0.10567507166747657
+    },
+    {
+      "symbol": "HST",
+      "peer_date": "2023-11-02",
+      "weight": 0.09367993988513432
+    },
+    {
+      "symbol": "MAR",
+      "peer_date": "2023-11-02",
+      "weight": 0.09090937034365705
+    },
+    {
+      "symbol": "GDDY",
+      "peer_date": "2023-11-02",
+      "weight": 0.08561881823819814
+    },
+    {
+      "symbol": "LYV",
+      "peer_date": "2023-11-02",
+      "weight": 0.08127674899979118
+    },
+    {
+      "symbol": "CMCSA",
+      "peer_date": "2024-01-25",
+      "weight": 0.07181048123295354
+    },
+    {
+      "symbol": "UBER",
+      "peer_date": "2024-02-07",
+      "weight": 0.0714752914102517
+    }
+  ],
+  "market_day_zero": "2024-02-14",
+  "car_0_1": 0.0031847887323033647,
+  "end_0_1": "2024-02-15",
+  "sentences_prepared": 107,
+  "quote_block_shard": "chunks/f6417c6c5cb9023119f4/006528.npz",
+  "quote_block_row": 1791,
+  "quote_block_dims": 768,
+  "selection": "市场共同留出中，S0 后命中且包含准备稿明确句和问答未来指引候选，按 F3 概率升序、event_id 破同分。"
+}
